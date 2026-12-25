@@ -1,0 +1,20 @@
+"""Settings, read from environment variables (see .env.example)."""
+
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class Settings:
+    database_url: str = os.getenv(
+        "DATABASE_URL", "postgresql://filings:filings@localhost:5432/filings"
+    )
+    # Chunking. Annual-report paragraphs are long; ~400 tokens keeps one idea per
+    # chunk while leaving room for several chunks in the agent's context.
+    chunk_max_tokens: int = int(os.getenv("CHUNK_MAX_TOKENS", "400"))
+    chunk_overlap_tokens: int = int(os.getenv("CHUNK_OVERLAP_TOKENS", "60"))
+
+
+settings = Settings()

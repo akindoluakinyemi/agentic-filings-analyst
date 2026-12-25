@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "filings-agent"
+version = "0.2.0"
+description = "Agentic RAG analyst for company annual reports"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24",
+    "psycopg[binary]>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+addopts = "--doctest-modules -q"
+
+[tool.ruff]
+line-length = 100
