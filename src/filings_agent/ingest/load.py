@@ -82,3 +82,8 @@ def load_document(conn: psycopg.Connection, parsed: ParsedDoc, chunks: list[Chun
                        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)""",
                     cells,
                 )
+
+
+def refresh_stats(conn: psycopg.Connection) -> None:
+    """Recompute keyword-search word statistics after documents change."""
+    conn.execute("REFRESH MATERIALIZED VIEW lexeme_idf")

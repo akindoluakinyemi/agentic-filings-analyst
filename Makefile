@@ -1,4 +1,4 @@
-.PHONY: setup db reset-db test sample ingest psql down
+.PHONY: setup db reset-db migrate test sample ingest embed eval psql down
 
 setup:            ## create venv and install
 	python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
@@ -9,6 +9,9 @@ db:               ## start Postgres + pgvector
 reset-db:         ## wipe the database and recreate it from db/schema.sql
 	docker compose down -v && docker compose up -d --wait
 
+migrate:          ## apply db/schema.sql to an existing database (safe to re-run)
+	docker exec -i filings-db psql -q -U filings -d filings < db/schema.sql
+
 test:
 	.venv/bin/pytest
 
@@ -17,6 +20,12 @@ sample:           ## build a synthetic report in data/raw for a smoke test
 
 ingest:           ## parse every PDF in data/raw and load into Postgres
 	.venv/bin/python -m filings_agent.ingest data/raw --load
+
+embed:            ## embed new/changed chunks (EMBED_PROVIDER=bedrock by default)
+	.venv/bin/python -m filings_agent.embed
+
+eval:             ## retrieval metrics on eval/golden.jsonl
+	.venv/bin/python -m filings_agent.evaluate --show-misses
 
 psql:
 	docker exec -it filings-db psql -U filings -d filings

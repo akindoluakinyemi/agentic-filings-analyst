@@ -15,6 +15,10 @@ class Settings:
     # chunk while leaving room for several chunks in the agent's context.
     chunk_max_tokens: int = int(os.getenv("CHUNK_MAX_TOKENS", "400"))
     chunk_overlap_tokens: int = int(os.getenv("CHUNK_OVERLAP_TOKENS", "60"))
+    # Embeddings: "bedrock" (Titan Text Embeddings V2) or "hash" (offline, for tests/CI).
+    embed_provider: str = os.getenv("EMBED_PROVIDER", "bedrock")
+    embed_dim: int = int(os.getenv("EMBED_DIM", "1024"))  # must match chunks.embedding
+    aws_region: str = os.getenv("AWS_REGION", "eu-west-1")
 
 
 settings = Settings()

@@ -1,0 +1,2028 @@
+{
+  "embedder": "amazon.titan-embed-text-v2:0@1024",
+  "excluded": [],
+  "results": [
+    {
+      "mode": "keyword",
+      "filters": true,
+      "n": 32,
+      "hit@1": 0.5625,
+      "hit@5": 0.875,
+      "mrr@10": 0.6846354166666667,
+      "p50_ms": 8.762322999245953,
+      "p95_ms": 16.997516999254003,
+      "by_kind": {
+        "narrative": 1.0,
+        "numeric": 0.8260869565217391,
+        "paraphrase": 1.0
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p117 [BUSINESS OVERVIEW]",
+            "ryanair_2024 p121 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p189 [Government grants]"
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p53 [4. GROUP CEO PAY]",
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p40 [Labour Relations]"
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2024 p39 [By 2030 By 2030]",
+            "ryanair_2024 p52 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p105 [Targets]",
+            "ryanair_2024 p39 [Sustainable Aviation Fuel]",
+            "ryanair_2024 p9 [signatures from frustrated customers]"
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p5 [STAN McCARTHY]",
+            "ryanair_2024 p230 [24. Shareholder returns]",
+            "ryanair_2024 p15 [Share buybacks]"
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p222 [17. Staff numbers and costs]",
+            "ryanair_2024 p31 [Workforce]",
+            "ryanair_2024 p122 [LIQUIDITY AND CAPITAL RESOURCES]"
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p90 [INTRODUCTION]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p117 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2024 p90 [INTRODUCTION]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "paraphrase",
+          "rank": 5,
+          "top3": [
+            "ryanair_2024 p115 [Environmental Regulation]",
+            "ryanair_2024 p114 [Environmental Regulation]",
+            "ryanair_2024 p206 [Jet fuel and carbon credits price risk]"
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p172 [Appointment]",
+            "ryanair_2024 p105 [Climate Governance and Strategy]",
+            "ryanair_2024 p159 [Item 16A. Audit Committee Financial Expert]"
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p5 [STAN McCARTHY]",
+            "ryanair_2024 p63 [CAUTIONARY STATEMENT REGARDING FORWARD-LOOKING INFORMATION]",
+            "ryanair_2024 p7 [MICHAEL O'LEARY]"
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "narrative",
+          "rank": 2,
+          "top3": [
+            "ryanair_2024 p105 [Climate Governance and Strategy]",
+            "ryanair_2024 p113 [Environmental Regulation]",
+            "ryanair_2024 p72 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p210 [BUSINESS OVERVIEW]",
+            "ryanair_2025 p214 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p184 [INTRODUCTION]"
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2025 p208 [Consumer Protection]",
+            "ryanair_2025 p5 [2,600]",
+            "ryanair_2025 p10 [Conclusion]"
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "numeric",
+          "rank": 8,
+          "top3": [
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2025 p144 [(ii) Simplicity (GOV-3/E1-GOV-3*)]",
+            "ryanair_2025 p8 [Sales & Cost Leadership]"
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p317 [22. Commitments and contingencies Commitments]",
+            "ryanair_2025 p216 [LIQUIDITY AND CAPITAL RESOURCES]",
+            "ryanair_2025 p167 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p309 [13. Provisions]",
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2025 p14 [Share buybacks]"
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p229 [Dividend Policy]",
+            "ryanair_2025 p146 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2025 p9 [Fleet]"
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p8 [Sales & Cost Leadership]",
+            "ryanair_2025 p145 [3. PERFORMANCE]",
+            "ryanair_2025 p5 [2,600]"
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p107 [2. Metrics and targets]",
+            "ryanair_2025 p101 [Assessment of passenger engagement]",
+            "ryanair_2025 p189 [ROUTE SYSTEM, SCHEDULING AND FARES Route System and Scheduling]"
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p213 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p145 [3. PERFORMANCE]",
+            "ryanair_2025 p191 [AIRCRAFT Boeing Aircraft]"
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "numeric",
+          "rank": 6,
+          "top3": [
+            "ryanair_2026 p319 [17. Staff numbers and costs]",
+            "ryanair_2026 p259 [AUDIT AND NON-AUDIT FEES]",
+            "ryanair_2026 p312 [12. Deferred and current taxation]"
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p317 [16. Analysis of operating revenues and segmental analysis]",
+            "ryanair_2026 p288 [Taxation]",
+            "ryanair_2026 p312 [12. Deferred and current taxation]"
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p193 [STRATEGY]",
+            "ryanair_2026 p216 [Consumer Protection]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p80 [Gross Scopes 1, 2, 3 and total GHG emissions]"
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p193 [STRATEGY]",
+            "ryanair_2026 p105 [Processes for engaging with consumers and end-users about impacts]",
+            "ryanair_2026 p49 [Our strategy]"
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p13 [Dividend policy]",
+            "ryanair_2026 p326 [24. Shareholder returns]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p5 [PORT]",
+            "ryanair_2026 p153 [3. PERFORMANCE]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p152 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p333 [31.Amounts due to subsidiaries]",
+            "ryanair_2026 p224 [LIQUIDITY AND CAPITAL RESOURCES]",
+            "ryanair_2026 p304 [Credit risk]"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "vector",
+      "filters": true,
+      "n": 32,
+      "hit@1": 0.34375,
+      "hit@5": 0.78125,
+      "mrr@10": 0.5286830357142858,
+      "p50_ms": 76.97330349765252,
+      "p95_ms": 91.0882149983081,
+      "by_kind": {
+        "narrative": 1.0,
+        "numeric": 0.6956521739130435,
+        "paraphrase": 1.0
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "kind": "numeric",
+          "rank": 7,
+          "top3": [
+            "ryanair_2024 p121 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p68 [SELECTED FINANCIAL DATA]"
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "narrative",
+          "rank": 5,
+          "top3": [
+            "ryanair_2024 p11 [Conclusion]",
+            "ryanair_2024 p74 [Risks Related to the Company]",
+            "ryanair_2024 p117 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p39 [New Technology]",
+            "ryanair_2024 p74 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p39 [Sustainable Aviation Fuel]",
+            "ryanair_2024 p38 [THOMAS FOWLER]",
+            "ryanair_2024 p106 [Climate Governance and Strategy]"
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p138 [Share Buyback Program]",
+            "ryanair_2024 p137 [Share Buyback Program]",
+            "ryanair_2024 p138 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p133 [STAFF AND LABOR RELATIONS]",
+            "ryanair_2024 p12 [People]",
+            "ryanair_2024 p222 [17. Staff numbers and costs]"
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2024 p239 [Ancillary Revenue per booked passenger]",
+            "ryanair_2024 p239 [Ancillary Revenue per booked passenger]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "paraphrase",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p244 [FACTORS, OUR CO2 PER PASSENGER/]",
+            "ryanair_2024 p244 [65G CO2 PAX/KM]",
+            "ryanair_2024 p39 [By 2030 By 2030]"
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "narrative",
+          "rank": 2,
+          "top3": [
+            "ryanair_2024 p165 [Opinion]",
+            "ryanair_2024 p28 [1. AUDIT COMMITTEE]",
+            "ryanair_2024 p172 [Appointment]"
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p41 [of passenger rights claims answered within 14 days 100%]",
+            "ryanair_2024 p94 [STRATEGY]"
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "narrative",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p74 [Risks Related to the Company]",
+            "ryanair_2024 p227 [22. Commitments and contingencies Commitments]",
+            "ryanair_2024 p113 [Environmental Regulation]"
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "numeric",
+          "rank": 8,
+          "top3": [
+            "ryanair_2025 p212 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p214 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p322 [Company Balance sheet]"
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p210 [BUSINESS OVERVIEW]",
+            "ryanair_2025 p145 [3. PERFORMANCE]",
+            "ryanair_2025 p5 [2,600]"
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p213 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p10 [Conclusion]",
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]"
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p275 [Aircraft]",
+            "ryanair_2025 p191 [AIRCRAFT Boeing Aircraft]",
+            "ryanair_2025 p167 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p14 [Share buybacks]",
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p229 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2025 p14 [Dividend policy]"
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2025 p14 [Share buybacks]",
+            "ryanair_2025 p230 [TRADING MARKETS]"
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p189 [ROUTE SYSTEM, SCHEDULING AND FARES Route System and Scheduling]",
+            "ryanair_2025 p5 [2,600]",
+            "ryanair_2025 p8 [Sales & Cost Leadership]"
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p31 [Customers]",
+            "ryanair_2025 p6 [86%]",
+            "ryanair_2025 p145 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "numeric",
+          "rank": 10,
+          "top3": [
+            "ryanair_2025 p207 [Consumer Protection]",
+            "ryanair_2025 p168 [Risks Related to the Company]",
+            "ryanair_2025 p191 [AIRCRAFT Boeing Aircraft]"
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p275 [Consolidated Statement of Comprehensive Income]",
+            "ryanair_2026 p328 [Company Balance sheet]"
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p337 [Represents total operating costs excluding any exceptional items.]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p219 [BUSINESS OVERVIEW]",
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p152 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "numeric",
+          "rank": 10,
+          "top3": [
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p31 [Workforce (GOV-1*)]",
+            "ryanair_2026 p31 [Workforce (GOV-1*)]",
+            "ryanair_2026 p152 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p159 [10. SHAREHOLDERS\u2019 VOTES ON REMUNERATION REPORT]",
+            "ryanair_2026 p5 [PORT]",
+            "ryanair_2026 p156 [Change in remuneration of Directors]"
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p14 [Share buybacks]",
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2026 p326 [25. Post-balance sheet events]"
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p325 [23. Note to cash flow statement]",
+            "ryanair_2026 p329 [Company Statement of Cash Flows]",
+            "ryanair_2026 p277 [Consolidated Statement of Cash Flows]"
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p293 [5. Inventories]"
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "narrative",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p43 [FINANCIAL MATERIALITY]",
+            "ryanair_2026 p174 [Risks Related to the Company]",
+            "ryanair_2026 p304 [Credit risk]"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "filters": true,
+      "n": 32,
+      "hit@1": 0.59375,
+      "hit@5": 0.96875,
+      "mrr@10": 0.73125,
+      "p50_ms": 84.63802549886168,
+      "p95_ms": 92.63975299836602,
+      "by_kind": {
+        "narrative": 1.0,
+        "numeric": 0.9565217391304348,
+        "paraphrase": 1.0
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p121 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p68 [SELECTED FINANCIAL DATA]",
+            "ryanair_2024 p117 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p69 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2024 p74 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p10 [Fleet]",
+            "ryanair_2024 p39 [By 2030 By 2030]"
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p39 [Sustainable Aviation Fuel]",
+            "ryanair_2024 p105 [Targets]",
+            "ryanair_2024 p106 [Climate Governance and Strategy]"
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2024 p137 [Share Buyback Program]",
+            "ryanair_2024 p15 [Share buybacks]",
+            "ryanair_2024 p5 [STAN McCARTHY]"
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p222 [17. Staff numbers and costs]",
+            "ryanair_2024 p40 [Labour Relations]",
+            "ryanair_2024 p90 [INTRODUCTION]"
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "numeric",
+          "rank": 5,
+          "top3": [
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p239 [Ancillary Revenue per booked passenger]",
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2024 p69 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p39 [By 2030 By 2030]",
+            "ryanair_2024 p115 [Environmental Regulation]",
+            "ryanair_2024 p38 [THOMAS FOWLER]"
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p172 [Appointment]",
+            "ryanair_2024 p165 [Opinion]",
+            "ryanair_2024 p159 [Item 16A. Audit Committee Financial Expert]"
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "narrative",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p41 [of passenger rights claims answered within 14 days 100%]",
+            "ryanair_2024 p91 [STRATEGY]",
+            "ryanair_2024 p8 [The Environment]"
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p113 [Environmental Regulation]",
+            "ryanair_2024 p38 [THOMAS FOWLER]",
+            "ryanair_2024 p73 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p214 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p212 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p210 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "numeric",
+          "rank": 5,
+          "top3": [
+            "ryanair_2025 p5 [2,600]",
+            "ryanair_2025 p10 [Conclusion]",
+            "ryanair_2025 p210 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2025 p145 [3. PERFORMANCE]",
+            "ryanair_2025 p10 [Conclusion]"
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p167 [Risks Related to the Company]",
+            "ryanair_2025 p216 [LIQUIDITY AND CAPITAL RESOURCES]",
+            "ryanair_2025 p73 [Fleet Renewal (23% of the 27% intensity reduction)]"
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p14 [Share buybacks]",
+            "ryanair_2025 p309 [13. Provisions]",
+            "ryanair_2025 p229 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2025 p229 [Dividend Policy]"
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2025 p320 [24. Shareholder returns]"
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p8 [Sales & Cost Leadership]",
+            "ryanair_2025 p5 [2,600]",
+            "ryanair_2025 p145 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p31 [Customers]",
+            "ryanair_2025 p10 [Conclusion]",
+            "ryanair_2025 p185 [STRATEGY]"
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p191 [AIRCRAFT Boeing Aircraft]",
+            "ryanair_2025 p145 [3. PERFORMANCE]",
+            "ryanair_2025 p8 [Sales & Cost Leadership]"
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p313 [12. Deferred and current taxation]",
+            "ryanair_2026 p328 [Company Balance sheet]"
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p337 [Represents total operating costs excluding any exceptional items.]",
+            "ryanair_2026 p4 [FINANCIAL SUMMARY]",
+            "ryanair_2026 p337 [Represents total operating costs excluding any exceptional items.]"
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p219 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p31 [Workforce (GOV-1*)]",
+            "ryanair_2026 p31 [Workforce (GOV-1*)]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p5 [PORT]",
+            "ryanair_2026 p13 [Dividend policy]",
+            "ryanair_2026 p326 [24. Shareholder returns]"
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2026 p14 [Share buybacks]",
+            "ryanair_2026 p260 [Item 16E. Purchases of Equity Securities by the Issuer and Affiliated Purchasers]"
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p34 [Going Concern]",
+            "ryanair_2026 p5 [PORT]",
+            "ryanair_2026 p153 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p224 [LIQUIDITY AND CAPITAL RESOURCES]",
+            "ryanair_2026 p304 [Credit risk]",
+            "ryanair_2026 p174 [Risks Related to the Company]"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "keyword",
+      "filters": false,
+      "n": 32,
+      "hit@1": 0.25,
+      "hit@5": 0.75,
+      "mrr@10": 0.4262152777777778,
+      "p50_ms": 25.916335500369314,
+      "p95_ms": 43.28361400257563,
+      "by_kind": {
+        "narrative": 0.8,
+        "numeric": 0.7391304347826086,
+        "paraphrase": 0.75
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p117 [BUSINESS OVERVIEW]",
+            "ryanair_2024 p121 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p189 [Government grants]"
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "narrative",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p158 [PART I]",
+            "ryanair_2025 p65 [OpEx]",
+            "ryanair_2024 p53 [4. GROUP CEO PAY]"
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2024 p39 [By 2030 By 2030]",
+            "ryanair_2024 p52 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p69 [1. Impact, risk, and opportunity management]",
+            "ryanair_2024 p105 [Targets]",
+            "ryanair_2025 p198 [Targets]"
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2026 p326 [24. Shareholder returns]"
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p222 [17. Staff numbers and costs]",
+            "ryanair_2024 p31 [Workforce]",
+            "ryanair_2025 p124 [Social]"
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p90 [INTRODUCTION]",
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2025 p8 [Sales & Cost Leadership]"
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p10 [Conclusion]",
+            "ryanair_2025 p212 [FY25 COMPARED WITH FY24]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "paraphrase",
+          "rank": null,
+          "top3": [
+            "ryanair_2025 p208 [Consumer Protection]",
+            "ryanair_2026 p216 [Consumer Protection]",
+            "ryanair_2024 p115 [Environmental Regulation]"
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "narrative",
+          "rank": 4,
+          "top3": [
+            "ryanair_2026 p147 [Basis for conclusion]",
+            "ryanair_2026 p272 [Appointment]",
+            "ryanair_2025 p141 [Basis for conclusion]"
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p5 [STAN McCARTHY]",
+            "ryanair_2024 p63 [CAUTIONARY STATEMENT REGARDING FORWARD-LOOKING INFORMATION]",
+            "ryanair_2026 p9 [Competitiveness]"
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "narrative",
+          "rank": 9,
+          "top3": [
+            "ryanair_2026 p207 [Climate Governance and Strategy]",
+            "ryanair_2024 p105 [Climate Governance and Strategy]",
+            "ryanair_2025 p198 [Climate Governance and Strategy]"
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2025 p210 [BUSINESS OVERVIEW]",
+            "ryanair_2026 p219 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p9 [Competitiveness]",
+            "ryanair_2026 p216 [Consumer Protection]",
+            "ryanair_2025 p208 [Consumer Protection]"
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2024 p115 [Environmental Regulation]",
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]"
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "numeric",
+          "rank": 9,
+          "top3": [
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2026 p153 [3. PERFORMANCE]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p309 [13. Provisions]",
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2026 p314 [13. Provisions]"
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2026 p237 [OTHER FINANCIAL INFORMATION Legal Proceedings]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2026 p326 [24. Shareholder returns]"
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2025 p8 [Sales & Cost Leadership]"
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "paraphrase",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p153 [4. FY26 GROUP CEO PAY]",
+            "ryanair_2026 p111 [2. Metrics and targets]",
+            "ryanair_2025 p107 [2. Metrics and targets]"
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2024 p10 [Fleet]",
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "numeric",
+          "rank": 10,
+          "top3": [
+            "ryanair_2026 p319 [17. Staff numbers and costs]",
+            "ryanair_2026 p259 [AUDIT AND NON-AUDIT FEES]",
+            "ryanair_2025 p306 [12. Deferred and current taxation]"
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p317 [16. Analysis of operating revenues and segmental analysis]",
+            "ryanair_2025 p281 [Taxation]",
+            "ryanair_2026 p288 [Taxation]"
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "numeric",
+          "rank": 5,
+          "top3": [
+            "ryanair_2026 p193 [STRATEGY]",
+            "ryanair_2025 p185 [STRATEGY]",
+            "ryanair_2024 p92 [STRATEGY]"
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2025 p57 [Strategy]"
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p193 [STRATEGY]",
+            "ryanair_2026 p105 [Processes for engaging with consumers and end-users about impacts]",
+            "ryanair_2026 p49 [Our strategy]"
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2024 p14 [Dividend policy]",
+            "ryanair_2025 p14 [Dividend policy]",
+            "ryanair_2025 p320 [24. Shareholder returns]"
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "numeric",
+          "rank": 5,
+          "top3": [
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p5 [PORT]",
+            "ryanair_2025 p146 [3. PERFORMANCE]",
+            "ryanair_2026 p153 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p152 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "narrative",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p237 [31.Amounts due to subsidiaries]",
+            "ryanair_2025 p327 [31.Amounts due to subsidiaries]",
+            "ryanair_2026 p333 [31.Amounts due to subsidiaries]"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "vector",
+      "filters": false,
+      "n": 32,
+      "hit@1": 0.28125,
+      "hit@5": 0.59375,
+      "mrr@10": 0.40303819444444444,
+      "p50_ms": 82.69372149879928,
+      "p95_ms": 105.18092299753334,
+      "by_kind": {
+        "narrative": 0.2,
+        "numeric": 0.6521739130434783,
+        "paraphrase": 0.75
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2024 p121 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p68 [SELECTED FINANCIAL DATA]"
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "narrative",
+          "rank": 9,
+          "top3": [
+            "ryanair_2025 p169 [Risks Related to the Company]",
+            "ryanair_2024 p11 [Conclusion]",
+            "ryanair_2024 p74 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p39 [New Technology]",
+            "ryanair_2024 p74 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p39 [Sustainable Aviation Fuel]",
+            "ryanair_2024 p38 [THOMAS FOWLER]",
+            "ryanair_2025 p199 [Climate Governance and Strategy]"
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2024 p138 [Share Buyback Program]",
+            "ryanair_2026 p237 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "paraphrase",
+          "rank": 8,
+          "top3": [
+            "ryanair_2026 p98 [Methodologies and Assumptions]",
+            "ryanair_2025 p94 [Methodologies and Assumptions]",
+            "ryanair_2025 p93 [number of employees]"
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p335 [Ancillary Revenue per booked passenger]",
+            "ryanair_2024 p239 [Ancillary Revenue per booked passenger]",
+            "ryanair_2025 p329 [Ancillary Revenue per booked passenger]"
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p120 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "paraphrase",
+          "rank": 4,
+          "top3": [
+            "ryanair_2024 p244 [FACTORS, OUR CO2 PER PASSENGER/]",
+            "ryanair_2026 p59 [CO2 EMISSIONS (MT)]",
+            "ryanair_2024 p244 [65G CO2 PAX/KM]"
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "narrative",
+          "rank": 10,
+          "top3": [
+            "ryanair_2025 p257 [Report on the audit of the financial statements]",
+            "ryanair_2025 p261 [Report on the audit of the financial statements]",
+            "ryanair_2025 p262 [Report on the audit of the financial statements]"
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2025 p179 [Risks Related to the Airline Industry]",
+            "ryanair_2026 p187 [Risks Related to the Airline Industry]"
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "narrative",
+          "rank": null,
+          "top3": [
+            "ryanair_2025 p9 [Fleet]",
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p8 [Fleet]"
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2025 p212 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p214 [FY25 COMPARED WITH FY24]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p219 [BUSINESS OVERVIEW]",
+            "ryanair_2025 p210 [BUSINESS OVERVIEW]",
+            "ryanair_2025 p145 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p213 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p10 [Conclusion]",
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]"
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "numeric",
+          "rank": 5,
+          "top3": [
+            "ryanair_2025 p275 [Aircraft]",
+            "ryanair_2024 p10 [Fleet]",
+            "ryanair_2024 p183 [Aircraft]"
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p14 [Share buybacks]",
+            "ryanair_2026 p14 [Share buybacks]",
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]"
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2025 p14 [Dividend policy]"
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2024 p137 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p189 [ROUTE SYSTEM, SCHEDULING AND FARES Route System and Scheduling]",
+            "ryanair_2024 p95 [ROUTE SYSTEM, SCHEDULING AND FARES Route System and Scheduling]",
+            "ryanair_2025 p5 [2,600]"
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p31 [Customers]",
+            "ryanair_2024 p32 [Customers]",
+            "ryanair_2025 p6 [86%]"
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2024 p39 [New Technology]",
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2026 p8 [Fleet]"
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p275 [Consolidated Statement of Comprehensive Income]",
+            "ryanair_2026 p328 [Company Balance sheet]"
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p337 [Represents total operating costs excluding any exceptional items.]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2025 p331 [Represents total operating costs excluding any exceptional items.]"
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p219 [BUSINESS OVERVIEW]",
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p152 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p221 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p31 [Workforce (GOV-1*)]",
+            "ryanair_2025 p31 [Customers]",
+            "ryanair_2024 p32 [Customers]"
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2026 p159 [10. SHAREHOLDERS\u2019 VOTES ON REMUNERATION REPORT]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p14 [Share buybacks]",
+            "ryanair_2025 p14 [Share buybacks]",
+            "ryanair_2026 p237 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p325 [23. Note to cash flow statement]",
+            "ryanair_2026 p329 [Company Statement of Cash Flows]",
+            "ryanair_2026 p277 [Consolidated Statement of Cash Flows]"
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p293 [5. Inventories]"
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "narrative",
+          "rank": 9,
+          "top3": [
+            "ryanair_2024 p8 [BBB B A]",
+            "ryanair_2024 p73 [Risks Related to the Company]",
+            "ryanair_2024 p123 [LIQUIDITY AND CAPITAL RESOURCES]"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "filters": false,
+      "n": 32,
+      "hit@1": 0.28125,
+      "hit@5": 0.84375,
+      "mrr@10": 0.5099826388888888,
+      "p50_ms": 100.00907349603949,
+      "p95_ms": 129.98645000334363,
+      "by_kind": {
+        "narrative": 0.8,
+        "numeric": 0.8260869565217391,
+        "paraphrase": 1.0
+      },
+      "questions": [
+        {
+          "id": "q01",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p121 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p68 [SELECTED FINANCIAL DATA]",
+            "ryanair_2024 p117 [BUSINESS OVERVIEW]"
+          ]
+        },
+        {
+          "id": "q02",
+          "kind": "narrative",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p69 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]"
+          ]
+        },
+        {
+          "id": "q03",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2024 p10 [Fleet]"
+          ]
+        },
+        {
+          "id": "q04",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p39 [Sustainable Aviation Fuel]",
+            "ryanair_2024 p105 [Targets]",
+            "ryanair_2026 p206 [Targets]"
+          ]
+        },
+        {
+          "id": "q05",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2024 p5 [STAN McCARTHY]",
+            "ryanair_2025 p320 [24. Shareholder returns]"
+          ]
+        },
+        {
+          "id": "q06",
+          "kind": "paraphrase",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p222 [17. Staff numbers and costs]",
+            "ryanair_2024 p40 [Labour Relations]",
+            "ryanair_2026 p98 [Methodologies and Assumptions]"
+          ]
+        },
+        {
+          "id": "q07",
+          "kind": "numeric",
+          "rank": 8,
+          "top3": [
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]",
+            "ryanair_2024 p239 [Ancillary Revenue per booked passenger]",
+            "ryanair_2025 p329 [Ancillary Revenue per booked passenger]"
+          ]
+        },
+        {
+          "id": "q08",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2024 p52 [3. PERFORMANCE]",
+            "ryanair_2024 p69 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2024 p119 [FISCAL YEAR 2024 COMPARED WITH FISCAL YEAR 2023]"
+          ]
+        },
+        {
+          "id": "q09",
+          "kind": "paraphrase",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p78 [GHG Intensity based on net revenue]",
+            "ryanair_2024 p39 [By 2030 By 2030]",
+            "ryanair_2024 p115 [Environmental Regulation]"
+          ]
+        },
+        {
+          "id": "q10",
+          "kind": "narrative",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p272 [Appointment]",
+            "ryanair_2024 p172 [Appointment]",
+            "ryanair_2026 p258 [Item 16A. Audit Committee Financial Expert]"
+          ]
+        },
+        {
+          "id": "q11",
+          "kind": "narrative",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p7 [GROUP CEO REPORT]",
+            "ryanair_2024 p41 [of passenger rights claims answered within 14 days 100%]",
+            "ryanair_2024 p91 [STRATEGY]"
+          ]
+        },
+        {
+          "id": "q12",
+          "kind": "narrative",
+          "rank": 9,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p175 [Risks Related to the Company]",
+            "ryanair_2026 p215 [Consumer Protection]"
+          ]
+        },
+        {
+          "id": "q13",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2025 p214 [FY25 COMPARED WITH FY24]",
+            "ryanair_2025 p212 [FY25 COMPARED WITH FY24]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q14",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2025 p5 [2,600]",
+            "ryanair_2024 p52 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q15",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p163 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2026 p170 [SELECTED OPERATING AND OTHER DATA]",
+            "ryanair_2025 p145 [3. PERFORMANCE]"
+          ]
+        },
+        {
+          "id": "q16",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p10 [Fleet]",
+            "ryanair_2024 p72 [Risks Related to the Company]",
+            "ryanair_2025 p167 [Risks Related to the Company]"
+          ]
+        },
+        {
+          "id": "q17",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p14 [Share buybacks]",
+            "ryanair_2026 p14 [Share buybacks]",
+            "ryanair_2025 p229 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q18",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]",
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2024 p137 [Dividend Policy]"
+          ]
+        },
+        {
+          "id": "q19",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p229 [Share Buyback Program]",
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2025 p5 [CHAIRMAN\u2019S REPORT]"
+          ]
+        },
+        {
+          "id": "q20",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2025 p5 [2,600]",
+            "ryanair_2025 p8 [Sales & Cost Leadership]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q21",
+          "kind": "paraphrase",
+          "rank": 2,
+          "top3": [
+            "ryanair_2024 p91 [STRATEGY]",
+            "ryanair_2025 p31 [Customers]",
+            "ryanair_2026 p31 [Workforce (GOV-1*)]"
+          ]
+        },
+        {
+          "id": "q22",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2024 p8 [The Environment]",
+            "ryanair_2024 p10 [Fleet]",
+            "ryanair_2026 p8 [Fleet]"
+          ]
+        },
+        {
+          "id": "q23",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2025 p307 [12. Deferred and current taxation]",
+            "ryanair_2026 p313 [12. Deferred and current taxation]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]"
+          ]
+        },
+        {
+          "id": "q24",
+          "kind": "numeric",
+          "rank": null,
+          "top3": [
+            "ryanair_2026 p337 [Represents total operating costs excluding any exceptional items.]",
+            "ryanair_2025 p331 [Represents total operating costs excluding any exceptional items.]",
+            "ryanair_2026 p4 [FINANCIAL SUMMARY]"
+          ]
+        },
+        {
+          "id": "q25",
+          "kind": "numeric",
+          "rank": 1,
+          "top3": [
+            "ryanair_2026 p6 [Sales]",
+            "ryanair_2026 p219 [BUSINESS OVERVIEW]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q26",
+          "kind": "numeric",
+          "rank": 3,
+          "top3": [
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p220 [FY26 COMPARED WITH FY25]",
+            "ryanair_2026 p6 [Sales]"
+          ]
+        },
+        {
+          "id": "q27",
+          "kind": "paraphrase",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p31 [Customers]",
+            "ryanair_2026 p31 [Workforce (GOV-1*)]",
+            "ryanair_2026 p31 [Workforce (GOV-1*)]"
+          ]
+        },
+        {
+          "id": "q28",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2025 p320 [24. Shareholder returns]",
+            "ryanair_2026 p5 [PORT]",
+            "ryanair_2025 p14 [Dividend policy]"
+          ]
+        },
+        {
+          "id": "q29",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p237 [Share Buyback Program]",
+            "ryanair_2026 p14 [Share buybacks]",
+            "ryanair_2024 p138 [Share Buyback Program]"
+          ]
+        },
+        {
+          "id": "q30",
+          "kind": "numeric",
+          "rank": 4,
+          "top3": [
+            "ryanair_2026 p34 [Going Concern]",
+            "ryanair_2025 p146 [3. PERFORMANCE]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q31",
+          "kind": "numeric",
+          "rank": 2,
+          "top3": [
+            "ryanair_2026 p8 [Fleet]",
+            "ryanair_2026 p152 [3. PERFORMANCE]",
+            "ryanair_2026 p5 [PORT]"
+          ]
+        },
+        {
+          "id": "q32",
+          "kind": "narrative",
+          "rank": 3,
+          "top3": [
+            "ryanair_2024 p123 [LIQUIDITY AND CAPITAL RESOURCES]",
+            "ryanair_2026 p304 [Credit risk]",
+            "ryanair_2026 p224 [LIQUIDITY AND CAPITAL RESOURCES]"
+          ]
+        }
+      ]
+    }
+  ]
+}

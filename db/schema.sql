@@ -1,4 +1,4 @@
--- Filings agent schema.
+-- Filings agent schema. Idempotent: safe to re-run (`make migrate`) on an existing database.
 -- Text goes to `chunks` (hybrid search: pgvector + full-text).
 -- Tables go to `table_cells` so the agent can answer numeric questions with SQL
 -- instead of asking the LLM to read numbers out of prose.
@@ -27,13 +27,26 @@ CREATE TABLE IF NOT EXISTS chunks (
     section       TEXT,                      -- nearest heading above the chunk
     content       TEXT NOT NULL,
     token_count   INT  NOT NULL,
-    embedding     vector(1024),              -- Titan Text Embeddings v2 size; filled in week 2
+    embedding     vector(1024),              -- Titan Text Embeddings V2
+    embedding_model TEXT,                    -- which model made `embedding`; re-embed on change
     tsv           tsvector GENERATED ALWAYS AS (to_tsvector('english', content)) STORED
 );
 
+-- Columns added after v0.1 (ADD COLUMN IF NOT EXISTS keeps this file re-runnable as a migration).
+ALTER TABLE chunks ADD COLUMN IF NOT EXISTS embedding_model TEXT;
+
 CREATE INDEX IF NOT EXISTS chunks_filter_idx ON chunks (company, fiscal_year);
 CREATE INDEX IF NOT EXISTS chunks_tsv_idx    ON chunks USING GIN (tsv);
--- HNSW index is created in week 2, after embeddings exist.
+CREATE INDEX IF NOT EXISTS chunks_embedding_idx ON chunks USING hnsw (embedding vector_cosine_ops);
+
+-- Inverse document frequency per word, for keyword ranking. Postgres ranking
+-- (ts_rank) ignores how rare a word is, so "year" counted as much as "EBITDA".
+-- BM25-style IDF fixes that. Refreshed at the end of every ingest run.
+CREATE MATERIALIZED VIEW IF NOT EXISTS lexeme_idf AS
+SELECT word,
+       ln(1 + ((SELECT count(*) FROM chunks) - ndoc + 0.5) / (ndoc + 0.5)) AS idf
+FROM ts_stat('SELECT tsv FROM chunks');
+CREATE UNIQUE INDEX IF NOT EXISTS lexeme_idf_word ON lexeme_idf (word);
 
 CREATE TABLE IF NOT EXISTS doc_tables (
     table_id      TEXT PRIMARY KEY,          -- {doc_id}_p{page}_t{n}

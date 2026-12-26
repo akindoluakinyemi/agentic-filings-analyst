@@ -41,9 +41,9 @@ def main(argv: list[str] | None = None) -> int:
         import psycopg
 
         conn = psycopg.connect(settings.database_url, autocommit=True)
-        from .load import already_loaded, load_document
+        from .load import already_loaded, load_document, refresh_stats
 
-    failures = 0
+    failures = loaded = 0
     for pdf in pdfs:
         start = time.perf_counter()
         try:
@@ -70,6 +70,7 @@ def main(argv: list[str] | None = None) -> int:
 
             if conn:
                 load_document(conn, parsed, chunks)
+                loaded += 1
 
             log.info(
                 "%s: %d pages, %d chunks, %d tables in %.1fs",
@@ -81,6 +82,8 @@ def main(argv: list[str] | None = None) -> int:
             log.exception("failed on %s", pdf.name)
 
     if conn:
+        if loaded:
+            refresh_stats(conn)
         conn.close()
     return 1 if failures else 0
 

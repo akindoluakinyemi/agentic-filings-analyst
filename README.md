@@ -5,7 +5,7 @@ An agentic RAG analyst for company annual reports. Ask questions like
 answer with page-level citations, where every number comes from the filing
 itself, not from the model's memory.
 
-**Status:** Week 1 of 4. Ingestion pipeline done and validated on Ryanair's FY2024–FY2026 annual reports (900+ pages).
+**Status:** Week 2 of 4. Ingestion and hybrid retrieval done, measured on a 32-question golden set over Ryanair's FY2024–FY2026 annual reports (900+ pages).
 
 ## Architecture
 
@@ -44,7 +44,7 @@ Requires Python 3.11+ and Docker.
 ```bash
 make setup     # venv + install
 make db        # Postgres 16 + pgvector on localhost:5432
-make test      # 21 tests, builds its own sample PDF
+make test      # 54 tests; set TEST_DATABASE_URL to also run the end-to-end search test
 ```
 
 Add annual reports to `data/raw/`, named `<company>_<fiscal_year>.pdf`:
@@ -81,6 +81,63 @@ If you change `db/schema.sql`, run `make reset-db` and then `make ingest`.
 Parsed output is also written to `data/processed/<doc_id>/` as JSONL, which is
 handy for eyeballing what the parser did before anything touches the database.
 
+## Retrieval (week 2)
+
+```
+question ──► filter: company, fiscal year
+          ├─► keyword: Postgres full-text, ranked by IDF of matched words
+          └─► vector:  Titan Text Embeddings V2 (Bedrock) + pgvector HNSW
+                    ▼
+        reciprocal rank fusion ──► top-k chunks with page citations
+```
+
+| Decision | Why |
+|---|---|
+| Metadata filter before ranking | Embeddings can't tell FY2024 from FY2025; a hard filter can |
+| IDF-weighted keyword ranking | Postgres `ts_rank` ignores word rarity, so "year" counted as much as "buyback" |
+| Reciprocal rank fusion | Merges keyword and vector rankings without calibrating their scores |
+| Company/year/section prefixed to each chunk before embedding | A chunk saying "revenue rose 4%" still carries *whose* revenue and *when* |
+| `embedding_model` stored per chunk | Changing model re-embeds only what's stale; interrupted runs resume |
+| Offline `hash` embedder | Tests and CI run the full pipeline with no AWS account or cost |
+
+### Running it
+
+```bash
+aws configure            # access key for an IAM user allowed bedrock:InvokeModel, region eu-west-1
+make migrate             # adds embedding columns + keyword stats to an existing database
+make embed               # ~2,600 chunks, ~0.6M tokens, about $0.01 on Titan V2
+make eval                # metrics for keyword / vector / hybrid, filters on and off
+```
+
+### Evaluation method
+
+`eval/golden.jsonl` holds 32 questions written from the three reports: numeric facts,
+narrative ("why did Ryanair miss its traffic target?") and paraphrases that avoid the
+report's own wording ("how many people worked there?" → "Team Members at Period End").
+Each question lists regex `evidence` that must appear in a retrieved chunk, from the
+right company and report, for it to count. This checks that the answer is actually in
+what was retrieved, not just that a nearby page came back.
+
+Before scoring, every question is checked to be answerable from the stored chunks, so
+parsing gaps and search misses are never confused.
+
+### Results
+
+Offline baseline (`hash` embedder, which matches words, not meaning). Numbers are the
+share of questions with an evidence-bearing chunk at rank 1 / in the top 5:
+
+| Mode | Filters | hit@1 | hit@5 | MRR@10 | p50 latency |
+|---|---|---|---|---|---|
+| keyword (plain `ts_rank`) | on | 3% | 47% | 0.198 | 10 ms |
+| keyword (IDF-weighted) | on | **56%** | **88%** | **0.685** | 6 ms |
+| keyword (IDF-weighted) | off | 25% | 75% | 0.426 | 16 ms |
+| hybrid (hash vectors) | on | 38% | 66% | 0.512 | 12 ms |
+
+- IDF weighting took keyword hit@5 from 47% to 88%.
+- Company/year filters add 13 points of hit@5 and more than double hit@1.
+- Remaining keyword misses are vocabulary gaps ("passengers" vs "traffic"); that's what
+  semantic embeddings are for. Bedrock results: _run `make eval` and add them here._
+
 ## Project layout
 
 ```
@@ -94,7 +151,12 @@ src/filings_agent/
     numbers.py                   "(1,234.5)" → -1234.5, "(7)%" → (-7, %), rejects "97 28"
     load.py                      idempotent, per-document transactional load
     __main__.py                  CLI
-tests/                           synthetic report fixture + regression tests from real Ryanair tables
+  embed.py                       Bedrock Titan V2 + offline hash embedder; `python -m filings_agent.embed`
+  retrieve.py                    filters, keyword (IDF), vector, reciprocal rank fusion
+  evaluate.py                    hit@k / MRR / latency on the golden set
+eval/golden.jsonl                32 questions with evidence patterns
+.github/workflows/ci.yml         lint + tests, including end-to-end search on pgvector
+tests/                           synthetic report fixture, real-table regressions, retrieval tests
 ```
 
 ## Ingestion results (Ryanair FY2024 report, 244 pages)
@@ -113,6 +175,6 @@ The remaining year-less numbers are mostly tables where no year applies
 ## Roadmap
 
 - [x] **Week 1:** ingestion (parse, chunk, tables to SQL, Postgres)
-- [ ] **Week 2:** embeddings (Bedrock Titan v2), hybrid retrieval, golden question set from ESEF/XBRL figures, baseline metrics
+- [x] **Week 2:** embeddings (Bedrock Titan V2), hybrid retrieval, golden question set, baseline metrics
 - [ ] **Week 3:** LangGraph agent, tools (search, SQL, calculator), verifier
 - [ ] **Week 4:** AWS via Terraform (S3, SQS, Lambda, RDS, Bedrock), Streamlit UI, CI evals
