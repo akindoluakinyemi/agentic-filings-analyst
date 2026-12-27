@@ -22,8 +22,8 @@ jobs:
       # End-to-end test: ingest -> embed (offline hash embedder) -> hybrid search.
       TEST_DATABASE_URL: postgresql://filings:filings@localhost:5432/filings_test
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip

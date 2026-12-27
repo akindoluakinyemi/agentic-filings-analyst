@@ -5,7 +5,7 @@ An agentic RAG analyst for company annual reports. Ask questions like
 answer with page-level citations, where every number comes from the filing
 itself, not from the model's memory.
 
-**Status:** Week 2 of 4. Ingestion and hybrid retrieval done, measured on a 32-question golden set over Ryanair's FY2024–FY2026 annual reports (900+ pages).
+**Status:** Week 3 of 4. Ingestion, hybrid retrieval and a verified tool-using agent (LangGraph + Claude on Bedrock), evaluated on a golden set over Ryanair's FY2024–FY2026 annual reports (900+ pages).
 
 ## Architecture
 
@@ -44,7 +44,7 @@ Requires Python 3.11+ and Docker.
 ```bash
 make setup     # venv + install
 make db        # Postgres 16 + pgvector on localhost:5432
-make test      # 54 tests; set TEST_DATABASE_URL to also run the end-to-end search test
+make test      # 81 tests; set TEST_DATABASE_URL to also run the database tests
 ```
 
 Add annual reports to `data/raw/`, named `<company>_<fiscal_year>.pdf`:
@@ -123,20 +123,73 @@ parsing gaps and search misses are never confused.
 
 ### Results
 
-Offline baseline (`hash` embedder, which matches words, not meaning). Numbers are the
-share of questions with an evidence-bearing chunk at rank 1 / in the top 5:
+32 questions; a question counts if a chunk containing its evidence is at rank 1 / in the top 5.
 
 | Mode | Filters | hit@1 | hit@5 | MRR@10 | p50 latency |
 |---|---|---|---|---|---|
 | keyword (plain `ts_rank`) | on | 3% | 47% | 0.198 | 10 ms |
-| keyword (IDF-weighted) | on | **56%** | **88%** | **0.685** | 6 ms |
-| keyword (IDF-weighted) | off | 25% | 75% | 0.426 | 16 ms |
-| hybrid (hash vectors) | on | 38% | 66% | 0.512 | 12 ms |
+| keyword (IDF-weighted) | on | 56% | 88% | 0.685 | 9 ms |
+| vector (Titan V2) | on | 34% | 78% | 0.529 | 77 ms |
+| **hybrid (IDF + Titan V2, RRF)** | **on** | **59%** | **97%** | **0.731** | 85 ms |
+| hybrid | off | 28% | 84% | 0.510 | 100 ms |
 
 - IDF weighting took keyword hit@5 from 47% to 88%.
-- Company/year filters add 13 points of hit@5 and more than double hit@1.
-- Remaining keyword misses are vocabulary gaps ("passengers" vs "traffic"); that's what
-  semantic embeddings are for. Bedrock results: _run `make eval` and add them here._
+- Hybrid beats both parts: vector search is weak on exact figures (70% hit@5 on numeric
+  questions) but perfect on narrative and paraphrased ones; keyword is the reverse.
+- Company/year filters: +13 points hit@5 and double the hit@1.
+- Embedding all 2,575 chunks (675k tokens) cost $0.0135. Query latency is almost all
+  the Bedrock call that embeds the question; the database search takes under 10 ms.
+
+## Agent (week 3)
+
+```
+            ┌──────────── tool results ◄──────────┐
+            ▼                                      │
+  START ─► agent ──(tool calls)──────────────► tools: search_filings · lookup_table_values
+            │                                         calculate · list_documents
+            ├──(submit_answer)─► verify ──ok──────────────► answer + citations
+            │                      └─fail─► agent (one revision with feedback)
+            └──(step budget used)─► give up
+```
+
+Claude (Sonnet 5.5 via a Bedrock `eu.*` inference profile) plans by choosing tools; a
+LangGraph state machine enforces the rules around it.
+
+| Guardrail | How |
+|---|---|
+| Every claim is cited | Tools label evidence `S#` (passage), `T#` (table row), `C#` (calculation); answers must cite them |
+| Numbers can't be invented | The verifier checks every figure against the cited evidence, allowing display rounding and bn/m scaling; a failure goes back to the model once, then the answer is returned flagged |
+| No model-written SQL | `lookup_table_values` is a fixed parameterised query; the model only supplies search words and years |
+| No mental arithmetic | `calculate` evaluates expressions with an AST walker (no `eval`); results are citable |
+| No outside knowledge | Unanswerable questions (other companies, future years) must be declined with `found=false` |
+| Bounded cost | Hard step budget (8 model calls); token usage tracked per question |
+
+Real-data details the tools handle: Ryanair's US filing adds US-dollar convenience
+translations next to euro figures (labelled `currency: USD` and sorted last), and
+"percentage of revenue" tables print % only on their first row (the parser now marks the
+whole table as %, so "Staff costs | 11" isn't read as €11m).
+
+### Running it
+
+```bash
+make ask Q="How did Ryanair's profit after tax change from FY24 to FY26?"
+make eval-agent          # all 35 golden questions end to end, roughly $1 of Claude usage
+```
+
+### Answer evaluation
+
+`make eval-agent` runs the 32 answerable questions plus 3 the reports can't answer
+(easyJet's revenue, Ryanair's FY2030 profit, FY2015 revenue). Scoring is deterministic,
+with no LLM judge: an answer is correct if it matches the question's `answer_patterns`
+(e.g. `1\.92|1,917` for FY24 profit), or, for unanswerable questions, if the agent
+declined. *Grounded* means correct **and** every figure traced to a cited source.
+
+Patterns accept the reported value at any precision: FY24 ancillary growth passes as
+`11.8%` (computed from the income statement) or `12%` (the report's rounding). The first
+full run scored four exact, correct answers as wrong because the patterns only accepted
+the rounded form; the rule was then applied to every numeric question, not just those four.
+
+Results: _run `make eval-agent` and add them here._
 
 ## Project layout
 
@@ -153,8 +206,15 @@ src/filings_agent/
     __main__.py                  CLI
   embed.py                       Bedrock Titan V2 + offline hash embedder; `python -m filings_agent.embed`
   retrieve.py                    filters, keyword (IDF), vector, reciprocal rank fusion
-  evaluate.py                    hit@k / MRR / latency on the golden set
-eval/golden.jsonl                32 questions with evidence patterns
+  evaluate.py                    retrieval: hit@k / MRR / latency on the golden set
+  agent/
+    tools.py                     search, table lookup, calculator; evidence registry (S#/T#/C#)
+    verify.py                    citations exist + every figure backed by cited evidence
+    graph.py                     LangGraph state machine: agent ⇄ tools → verify
+    llm.py                       Bedrock Converse client; scripted model for tests
+    __main__.py                  `python -m filings_agent.agent "question"`
+  evaluate_agent.py              answer accuracy, grounding, refusals, tokens, cost
+eval/golden.jsonl                35 questions: evidence + answer patterns, 3 unanswerable
 .github/workflows/ci.yml         lint + tests, including end-to-end search on pgvector
 tests/                           synthetic report fixture, real-table regressions, retrieval tests
 ```
@@ -176,5 +236,5 @@ The remaining year-less numbers are mostly tables where no year applies
 
 - [x] **Week 1:** ingestion (parse, chunk, tables to SQL, Postgres)
 - [x] **Week 2:** embeddings (Bedrock Titan V2), hybrid retrieval, golden question set, baseline metrics
-- [ ] **Week 3:** LangGraph agent, tools (search, SQL, calculator), verifier
+- [x] **Week 3:** LangGraph agent, tools (search, table lookup, calculator), verifier, answer eval
 - [ ] **Week 4:** AWS via Terraform (S3, SQS, Lambda, RDS, Bedrock), Streamlit UI, CI evals

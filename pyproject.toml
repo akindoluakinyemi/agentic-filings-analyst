@@ -4,13 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "filings-agent"
-version = "0.3.0"
+version = "0.4.1"
 description = "Agentic RAG analyst for company annual reports"
 requires-python = ">=3.11"
 dependencies = [
     "pymupdf>=1.24",
     "psycopg[binary]>=3.1",
     "boto3>=1.34",
+    "langgraph>=0.2",
 ]
 
 [project.optional-dependencies]

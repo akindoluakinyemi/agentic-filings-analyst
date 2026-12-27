@@ -1,0 +1,1574 @@
+{
+  "model": "eu.anthropic.claude-sonnet-4-6",
+  "summary": {
+    "n": 35,
+    "accuracy": 0.9428571428571428,
+    "grounded": 0.9428571428571428,
+    "answerable_accuracy": 0.9375,
+    "verified_rate": 1.0,
+    "false_refusals": 0,
+    "unanswerable_declined": "3/3",
+    "mean_steps": 3.8,
+    "mean_tool_calls": 2.8,
+    "revisions": 5,
+    "p50_s": 5.939,
+    "p95_s": 14.136,
+    "tokens_in_per_q": 12100.342857142858,
+    "tokens_out_per_q": 563.7428571428571,
+    "by_kind": {
+      "narrative": "5/5",
+      "numeric": "21/23",
+      "paraphrase": "4/4",
+      "unanswerable": "3/3"
+    },
+    "usd_per_q": 0.04923288857142857,
+    "usd_total": 1.7231511
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "kind": "numeric",
+      "question": "What was Ryanair's profit after tax for fiscal year 2024?",
+      "expected": "€1.92bn",
+      "answer": "Ryanair's profit after tax for fiscal year 2024 was €1,917.1 million [T1], representing a 14% profit after tax margin [T2]. This is equivalent to approximately $2,068.7 million in USD [T7].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2024 annual report, p.68",
+          "text": "Profit/(loss) after taxation | column: 2024 | period: 2024 | value: € 1,917.1 | currency: EUR | table: SELECTED FINANCIAL DATA"
+        },
+        {
+          "id": "T2",
+          "citation": "Ryanair FY2024 annual report, p.119",
+          "text": "Profit/(loss) after taxation | column: 2024 | period: 2024 | value: 14 % | table: RESULTS OF OPERATIONS"
+        },
+        {
+          "id": "T7",
+          "citation": "Ryanair FY2024 annual report, p.68",
+          "text": "Profit/(loss) after taxation | column: 2024(a) | period: 2024 | value: $ 2,068.7 | currency: USD | table: SELECTED FINANCIAL DATA"
+        }
+      ],
+      "steps": 4,
+      "revisions": 1,
+      "tool_calls": 1,
+      "tools": [
+        "lookup_table_values"
+      ],
+      "input_tokens": 8915,
+      "output_tokens": 465,
+      "latency_ms": 4211
+    },
+    {
+      "id": "q02",
+      "kind": "narrative",
+      "question": "Why did Ryanair miss its 185 million passenger target in FY24?",
+      "expected": "Boeing delivery delays cut traffic to 183.7m",
+      "answer": "Ryanair missed its 185 million passenger target in FY24 because of Boeing 737-8200 \"Gamechanger\" delivery delays, finishing at 183.7 million passengers — a shortfall of 1.3 million [S1][S8][C1].\n\nThe FY24 annual report states explicitly in the CEO remuneration section: \"Actual traffic was below target at 183.7m primarily due to Boeing 737-8200 delivery delays\" [S8].\n\nKey details:\n- Ryanair took delivery of only 48 Boeing 737-8200 \"Gamechanger\" aircraft in FY24, fewer than planned, meaning it had fewer seats available to sell across its network [S1][S4].\n- The same delivery problems worsened into FY25, leaving the airline approximately 20 aircraft short for peak Summer 2024 and forcing a cut to its FY25 traffic target from 205 million down to 200 million [S1][S11].\n- Boeing delivery delays also contributed to higher operating costs in FY24, compounding the impact on the business [S6].\n- On the CEO bonus, Ryanair's Remuneration Committee awarded only 48% of the maximum bonus linked to the traffic growth metric (versus a possible 50%), directly reflecting the miss against the 185 million target [S8].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2024 annual report, p.8",
+          "text": "In FY24 we took delivery of 48 Boeing 737-8200 \"Gamechanger\" aircraft. Boeing delivery delays have left us approximately 20 aircraft short for peak Summer 2024, which has forced us to cut our traffic target from 205m to 200m in FY25. Our FY24 traffic was also impacted by delivery delays, although we did recover to deliver 183.7m passengers against our original target of 185m. We continue to work closely with Boeing and their new team in Seattle, led by Stephanie Pope, and we have agreed to take deliveries of Boeing 737 aircraft through the summer months of July, August and September and we hope that Boeing will deliver all 59 aircraft before the end of 2024. Our thoughts now turn to the 29 ‘‘Gamechanger’’ aircraft we are due to receive before Summer 2025, so that we can return to our planned 2025 traffic target of up to 215m guests.\n\nOver the last year we signed more SAF supply agreements in Italy, Austria, Germany, the UK and Spain, and we have now secured 10% of our SAF requirements for 2030. Our target is to get to 12.5%, and we are confident that we can meet these ambitious targets."
+        },
+        {
+          "id": "S8",
+          "citation": "Ryanair FY2024 annual report, p.53",
+          "text": "The Group CEO is the only Executive Director of the Board. Following a review of his performance, and that of the Group, in fiscal year 2024 (“FY24”) Remco awarded MOL a bonus of €588,000 (2023: €425,000).\n\n• Up to 50% of the total bonus was determined by reference to an FY24 traffic target of 185m passengers. Actual traffic was below target at 183.7m primarily due to Boeing 737-8200 delivery delays. The bonus award was calculated on a straight-line basis between the 170m threshold and the actual traffic achieved. Remco therefore awarded just 48% of the maximum bonus linked to traffic growth, an amount of €288,000;\n\n• Up to 25% of the total bonus was payable if the Group received an upgrade in its CDP rating from B to A-. 20% of the total was payable if the Company retained its B rating. 15% of the total was payable if the Company is rated at least B- by CDP. In February 2024, CDP upgraded Ryanair’s rating from B to A-, so a bonus of €150,000 (25%) was awarded; and\n\n• Up to 25% of the total bonus was payable if the Company’s CSAT score was, on average, 82.5% for the fiscal year. As Ryanair’s CSAT score for fiscal year 2024 was 85%, ahead of target, a bonus amount of €150,000 (25%) was awarded.\n\nBased on the performance achieved against the published targets described above, the formulaic outcome was a payment of €588,000, or 98% of the maximum bonus level. Remco considered the holistic performance of the business during the year, as well as the experience of the wider stakeholders, and determined that this formulaic outcome was appropriate in the circumstances and no further adjustment was required."
+        },
+        {
+          "id": "C1",
+          "citation": "calculation: 185 - 183.7",
+          "text": "Passenger shortfall vs 185m target (millions): 185 - 183.7 = 1.3"
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2024 annual report, p.52",
+          "text": "FY24 Highlights: • Traffic grew strongly (+9%) to 183.7m. • Revenue per passenger up 15% (average fare +21% & ancillary revenue +3%). • Fuel bill rose 32% (+€1.25bn) to €5.14bn. • ESG ratings upgraded (MSCI ‘A’ & CDP ‘A-‘) & strong 85% CSAT score achieved. • 146x Boeing 737-8200 “Gamechangers” in 584 fleet at March 2024. • 5 new bases and over 200 new routes opened for Summer 2024. • Fuel over 70% hedged for FY25 (locking-in significant price savings). • Maiden interim dividend (€0.175 per share) paid in February 2024. Final dividend (€0.178 per share) payable post AGM approval in Sept. • 300x Boeing 737-MAX-10 order underpins growth to 300m passengers (FY34) subject to Boeing deliveries.\n\nThe Ryanair Group reported FY24 PAT of €1.92bn (up 34%). Scheduled revenue increased 32% to €9.15bn. Traffic grew 9% to almost 184m while average fares rose 21% to just under €49.80, thanks to a record H1 and strong Easter traffic in late March, offset by softer than expected Q3 fares and load factors (following the sudden, but welcome, removal of Ryanair flights from many OTA pirate websites in early December 2023). Ancillary sales increased 12% to €4.3bn (approx. €23.40 per passenger). Total FY24 revenue therefore rose 25% to €13.44bn.\n\nOperating costs increased 24% to €11.38bn, primarily due to a 32% increase in fuel costs*, higher staff costs (including pay restoration, crew, engineering and handler pay rises, higher crewing ratios and pilot productivity pay as we improve operational resilience) and Boeing delivery delays."
+        },
+        {
+          "id": "S11",
+          "citation": "Ryanair FY2024 annual report, p.8",
+          "text": "In FY24 we took delivery of 48 Boeing 737-8200 \"Gamechanger\" aircraft. Boeing delivery delays have left us approximately 20 aircraft short for peak Summer 2024, which has forced us to cut our traffic target from 205m to 200m in FY25. Our FY24 traffic was also impacted by delivery delays, although we did recover to deliver 183.7m passengers against our original target of 185m. We continue to work closely with Boeing and their new team in Seattle, led by Stephanie Pope, and we have agreed to take deliveries of Boeing 737 aircraft through the summer months of July, August and September and we hope that Boeing will deliver all 59 aircraft before the end of 2024. Our thoughts now turn to the 29 ‘‘Gamechanger’’ aircraft we are due to receive before Summer 2025, so that we can return to our planned 2025 traffic target of up to 215m guests.\n\nOver the last year we signed more SAF supply agreements in Italy, Austria, Germany, the UK and Spain, and we have now secured 10% of our SAF requirements for 2030. Our target is to get to 12.5%, and we are confident that we can meet these ambitious targets."
+        },
+        {
+          "id": "S6",
+          "citation": "Ryanair FY2024 annual report, p.52",
+          "text": "Operating costs increased 24% to €11.38bn, primarily due to a 32% increase in fuel costs*, higher staff costs (including pay restoration, crew, engineering and handler pay rises, higher crewing ratios and pilot productivity pay as we improve operational resilience) and Boeing delivery delays.\n\nRyanair’s balance sheet remains one of the strongest in the industry with a BBB+ credit rating (both S&P and Fitch) and €4.12bn gross cash at year-end despite €2.4bn capital expenditure and well over €1bn debt repayments in FY24. Year-end net cash was €1.37bn (PY: €0.56bn), somewhat boosted by Boeing delivery delays. The Group’s owned Boeing 737 fleet (556 aircraft at March 2024) is fully unencumbered, which significantly widens Ryanair’s cost advantage over competitor airlines, many of whom are exposed to rising aircraft lease and financing costs.\n\nIn February 2024 CDP awarded Ryanair an ‘A-‘ climate rating (previously ‘B’), topping off a year of ESG upgrades including an industry leading MSCI ‘A’ rating (up from ‘BBB’), and retention of Sustainalytics ranking as Europe’s No.1 airline for ESG. The Group’s new aircraft and increasing use of SAF has positioned Ryanair as one of the EU’s most environmentally efficient major airlines. As noted above, in FY24 the Group took delivery of 48x Boeing 737- 8200 “Gamechangers” (4% more seats, 16% less fuel & CO2 and up to 50% quieter) and retrofitted winglets on over 25% of its Boeing 737-800NG fleet (target 409 by 2026), reducing fuel burn by 1.5% and noise by 6%. Additionally, the Group expanded its SAF partnerships and remains on track to achieve its ambitious 2030 goal of powering 12.5% of Ryanair’s flights with SAF (with 10% supply already secured)."
+        }
+      ],
+      "steps": 5,
+      "revisions": 1,
+      "tool_calls": 3,
+      "tools": [
+        "search_filings",
+        "search_filings",
+        "calculate"
+      ],
+      "input_tokens": 33783,
+      "output_tokens": 1427,
+      "latency_ms": 12084
+    },
+    {
+      "id": "q03",
+      "kind": "numeric",
+      "question": "How many Gamechanger aircraft did Ryanair take delivery of in FY24?",
+      "expected": "48 Boeing 737-8200s",
+      "answer": "Ryanair took delivery of 48 Boeing 737-8200 \"Gamechanger\" aircraft in FY24 [S1][S3][S5]. These deliveries brought Ryanair's total Boeing 737-8200 \"Gamechanger\" fleet to 146 aircraft at year end [S3][S5]. However, Boeing delivery delays meant Ryanair was approximately 20 aircraft short for peak Summer 2024, contributing to a reduction in its FY25 traffic target from 205 million to 200 million passengers [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2024 annual report, p.8",
+          "text": "In FY24 we took delivery of 48 Boeing 737-8200 \"Gamechanger\" aircraft. Boeing delivery delays have left us approximately 20 aircraft short for peak Summer 2024, which has forced us to cut our traffic target from 205m to 200m in FY25. Our FY24 traffic was also impacted by delivery delays, although we did recover to deliver 183.7m passengers against our original target of 185m. We continue to work closely with Boeing and their new team in Seattle, led by Stephanie Pope, and we have agreed to take deliveries of Boeing 737 aircraft through the summer months of July, August and September and we hope that Boeing will deliver all 59 aircraft before the end of 2024. Our thoughts now turn to the 29 ‘‘Gamechanger’’ aircraft we are due to receive before Summer 2025, so that we can return to our planned 2025 traffic target of up to 215m guests.\n\nOver the last year we signed more SAF supply agreements in Italy, Austria, Germany, the UK and Spain, and we have now secured 10% of our SAF requirements for 2030. Our target is to get to 12.5%, and we are confident that we can meet these ambitious targets."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2024 annual report, p.39",
+          "text": "(From a 2022 base)\n\n(From a 2022 base)\n\nRyanair continually focuses on improving its environmental efficiency. During FY24, the Group’s carbon intensity improved to 65g CO2 per pax/km from 66g CO2 per pax/km in FY23 despite continued ATC disruption, including a record number of French ATC strikes. A key factor in this reduction was the delivery of 48 new Boeing 737-8200 “Gamechanger” aircraft bringing the total Boeing 737-8200 “Gamechanger” fleet to 146 at year end.\n\nFollowing last year’s agreement with Aviation Partners Boeing, 25% of our owned Boeing 737-800NG fleet have been retrofitted with split scimitar winglet technology to date. These winglets reduce carbon emissions and fuel burn by approximately 1.5%, while lowering take off noise by 6.5% and decreasing NOx emissions by 8%. The Group is on track to install a further 100 winglets in the next maintenance cycle.\n\nThese initiatives demonstrate Ryanair’s commitment to new aircraft technology that will contribute 32% to Ryanair’s Pathway to Net Zero. For more information, please see page 12 of our 2024 Sustainability Report – 'Aviation with Purpose'."
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2024 annual report, p.39",
+          "text": "Investment in the latest technology aircraft is key to Ryanair’s decarbonisation.\n\nDuring the past year, Ryanair took delivery of a further 48 Boeing 737-8200 “Gamechanger” aircraft, bringing Ryanair’s fleet of Boeing 737-8200 “Gamechanger” fleet to 146 at year end. These aircraft carry 4% more passengers but burn 16% less fuel, reduce emissions by 16% and are up to 50% quieter."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 9619,
+      "output_tokens": 540,
+      "latency_ms": 5029
+    },
+    {
+      "id": "q04",
+      "kind": "numeric",
+      "question": "What share of its flights does the group aim to power with sustainable aviation fuel by 2030?",
+      "expected": "12.5%",
+      "answer": "Ryanair Group aims to power 12.5% of its flights with Sustainable Aviation Fuel (SAF) by 2030 [S3][S4]. This target is expected to result in an effective reduction in carbon intensity of 13.5% compared to a 2023 baseline [S1][S2]. As of the FY2024 report, the Group had already secured access to 80% of this 2030 SAF goal through agreements with suppliers including Shell and Enilive [S6].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2025 annual report, p.198",
+          "text": "• Achieving net carbon zero by 2050, as set out below; • Reduce CO2 per passenger/kilometer to c.50 grams by 2031, with this target conforming with the Science Based Targets Initiative’s (“SBTi”) aviation decarbonization pathway; • Power 12.5% of our flights with Sustainable Aviation Fuel (SAF) by 2030; and • Retain, or improve, the Group’s strong CDP climate protection rating (currently “A-“). Achievements • Becoming the first Airline Group to publish its CO2 statistics monthly in FY19; • Investing billions of euro in new fuel and noise efficient aircraft; • Commercial SAF partnerships with Enilive, Neste, OMV, Repsol and Shell; • Industry leading MSCI ‘A’ rating and CDP ‘A-‘ rating; • Rated No.1 Large Cap global airline for ESG by Sustainalytics; • Extended our Sustainable Aviation Research Centre partnership with Trinity College Dublin to 2030; and • At least quarterly reporting to the Audit Committee and Board, to oversee delivery of ambitious environmental goals.\n\nRyanair manages its impact on the environment and lowers CO2 emissions by operating a young fleet, achieving high load factors and efficient fuel burn. These enable Ryanair to minimize fuel and energy consumption and reduce noise pollution."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2026 annual report, p.206",
+          "text": " Achieving net carbon zero by 2050, as set out below;  Reduce CO2 per passenger/kilometer to c.50 grams by 2031, with this target conforming with the Science Based Targets Initiative’s (“SBTi”) aviation decarbonization pathway;  Power 12.5% of our flights with Sustainable Aviation Fuel (SAF) by 2030; and  Retain, or improve, the Group’s strong CDP climate protection rating (currently “A“). Achievements\n\n Becoming the first Airline Group to publish its CO2 statistics monthly in FY19;  Investing billions of euro in new fuel and noise efficient aircraft;  Commercial SAF partnerships with Enilive, Neste, OMV, Repsol and Shell;  Industry leading MSCI ‘A’ rating and CDP ‘A‘ rating;  Rated No.1 Large Cap global airline for ESG by Sustainalytics;  Extended our Sustainable Aviation Research Centre partnership with Trinity College Dublin to 2030; and  At least quarterly reporting to the Audit Committee and Board, to oversee delivery of ambitious environmental goals.\n\nRyanair manages its impact on the environment and lowers CO2 emissions by operating a young fleet, achieving high load factors and efficient fuel burn. These enable Ryanair to minimize fuel and energy consumption and reduce noise pollution."
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, p.73",
+          "text": "SAF avoids the generation of new carbon emissions from fossil fuels and minimises global warming. Rather than being refined from petroleum, SAF is produced from sustainable sources like waste oils (from biological origin), agricultural residues or non-fossil CO2. SAF can reduce lifecycle GHG emissions by up to 80%. The Group has a public target that 12.5% of jet fuel use in 2030 is from SAF expecting to result in an effective reduction in carbon intensity of 13.5% compared to a 2023 baseline.\n\nThe EU wide ReFuel EU Aviation mandates require jet fuel suppliers to use a 20% SAF blend by 2035. As such, the Group expects, following discussions with our key fuel suppliers, that there will be sufficient excess SAF supply in the market as jet fuel producers scale up to this 20% mandate level.\n\nSAF is produced using renewable feedstock, such as biomass, waste, or CO2, instead of the fossil-based feedstock used for conventional petroleum jet fuels. Lifecycle GHG emissions, also known as the carbon intensity (“CI”) of petroleum jet fuels, are estimated at 84.5 gCO2e/MJ, of which 87% is combustion emissions. On the other hand, biomass derived SAFs have low Cis compared to petroleum jet fuels, primarily because carbon emissions from combustion of biomass and SAFs released during fuel production and fuel combustion are offset by carbon uptake during biomass growth."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, p.76",
+          "text": "SAF avoids the generation of new carbon emissions from fossil fuels and minimises global warming. Rather than being refined from petroleum, SAF is produced from sustainable sources like waste oils (from biological origin), agricultural residues or non-fossil CO2. SAF can reduce lifecycle GHG emissions by up to 80%. The Group has a public target that 12.5% of jet fuel use in 2030 is from SAF expecting to result in an effective reduction in carbon intensity of 13.5% compared to a 2023 baseline.\n\nThe EU wide ReFuel EU Aviation mandates require jet fuel suppliers to use a 20% SAF blend by 2035. As such, the Group expects, following discussions with our key fuel suppliers, that there will be sufficient excess SAF supply in the market as jet fuel producers scale up to this 20% mandate level.\n\nSAF is produced using renewable feedstock, such as biomass, waste, or CO2, instead of the fossil-based feedstock used for conventional petroleum jet fuels. Lifecycle GHG emissions, also known as the carbon intensity (“CI”) of petroleum jet fuels, are estimated at 84.5 gCO2e/MJ, of which 87% is combustion emissions. On the other hand, biomass derived SAFs have low CIs compared to petroleum jet fuels, primarily because carbon emissions from combustion of biomass and SAFs released during fuel production and fuel combustion are offset by carbon uptake during biomass growth.\n\nRYANAIR GROUP ANNUAL REPORT 2026"
+        },
+        {
+          "id": "S6",
+          "citation": "Ryanair FY2024 annual report, pp.39-40",
+          "text": "Considerable progress was made in reaching the Group’s 2030 goal of powering 12.5% of flights with SAF. In March 2024, Ryanair announced its first uplift of SAF at the Group’s largest base, Stansted. This formed part of the purchase of 1,000 tonnes of SAF at Stansted in fiscal year 2024 and the first from Ryanair’s fiscal year 2023 SAF agreement with Shell. During the year, Ryanair also signed an agreement with Enilive to secure up to 100,000 tonnes of SAF to power flights in Italy from 2025 to 2030.\n\nAt Ryanair’s 2023 AGM Shareholders unanimously approved the purchase of up to 300 Boeing 737- MAX-10 aircraft (including 150 firm orders and 150 options). These aircraft have 39 more seats than our fleet of Boeing 737-800NGs, but their new LEAP engine technology delivers 20% lower fuel consumption, 20% less CO2 emissions and 50% lower noise emissions.\n\nRyanair has now secured access to 80% of its ambitious 2030 goal. Both SAF agreements are important parts of Ryanair’s Pathway to Net Zero, where SAF is predicted to account for 34% of emissions reduction. For more information, please see page 12 of our 2024 Sustainability Report – 'Aviation with Purpose'.\n\nRyanair purchases 1,000 tonnes of SAF from Shell in Stansted (UK)"
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 7478,
+      "output_tokens": 329,
+      "latency_ms": 3973
+    },
+    {
+      "id": "q05",
+      "kind": "numeric",
+      "question": "How large was the share buyback the board approved in May 2024?",
+      "expected": "€700m",
+      "answer": "In May 2024, Ryanair's Board approved a €700m share buyback programme [S2][S4]. The programme commenced on May 21, 2024, and was subsequently completed in August 2024 [S8]. It covered both Ordinary Shares and Ordinary Shares underlying ADRs [S7]. When completed, it brought total funds returned to Ryanair shareholders since 2008 to over €7.8bn [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2024 annual report, p.15",
+          "text": "There were no share buybacks in the year ended March 31, 2024 (2023: nil). Subsequent to the year-end the Board approved a €700m share buyback programme which commenced on May 21, 2024."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2024 annual report, p.5",
+          "text": "Dear Shareholder,\n\nOur Board’s strategy, as Ryanair recovers from Covid, was to prioritise pay restoration and multi-year pay increases for our people, something which has now been delivered. Secondly, in a higher interest rate environment, we plan to pay down our remaining debt as it matures between now and 2026, while financing aircraft capital expenditure from internal resources. Closely aligned to this is the Group’s policy to prioritise growth opportunities to drive shareholder value while maintaining a strong balance sheet and investment grade rating. In line with this Capital Allocation Policy, Ryanair paid a maiden interim dividend of €0.175 per share in February, with a final dividend of €0.178 per share payable after 2024 AGM approval in September. From FY25 onwards, under the Group’s Dividend Policy, approximately 25% of prior-year PAT (adjusted for non-recurring gains or losses) will be returned to shareholders by way of ordinary dividend. Additionally, in May 2024, your Board approved a €700m share buyback. This buyback, when complete, will increase funds returned by Ryanair to shareholders since 2008 to over €7.8bn.\n\nDuring fiscal year 2024 (FY24) we encountered significant challenges. Top amongst these were the continuing war in Ukraine which disrupted our CEE traffic, the Israel-Hamas conflict, ongoing Boeing delivery delays which limited our growth (reducing FY24 traffic from a target of 185m to 183.7m), over 60 days of ATC strikes (leading to multiple flight cancellations and delays) and a significant (+32%) increase in our fuel bill*.\n\nDespite these challenges, and the very competitive environment in which we operate, the Ryanair Group performed well. FY24 highlights include:"
+        },
+        {
+          "id": "S8",
+          "citation": "Ryanair FY2025 annual report, pp.183-184",
+          "text": "Increased costs for possible future ADR and share repurchases. As the Group’s Ordinary Shares have historically traded at a discount to the Group’s ADRs (listed on the NASDAQ Stock Market (“NASDAQ”)), the inclusion of ADRs in buyback programs may result in increased costs in performing share buybacks. Since FY08 the Company has repurchased shares as follows:\n\nThe Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) in May 2024, which was subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024 and was subsequently completed in April 2025. See “Item 8. Financial Information—Other Financial Information—Share Buyback Program”.\n\nThere is no guarantee that the Company’s current Central Securities Depository (“CSD”) will provide equivalent functionality to the Company’s previous CSD, which may adversely impact the Company and/or holders of ADRs and/or interests in Ordinary Shares. Ireland does not have a domestic CSD, and Irish issuers, including Ryanair Holdings, whose shares are traded on Euronext Dublin have historically relied on CREST. CREST is a system which facilitated the recording of ownership and effecting transfers of shares in Irish incorporated companies, operated by Euroclear UK & Ireland (“EUI”) and authorized as a CSD in the United Kingdom.\n\nEU issuers are required by EU Regulation 909/2014 (“EU CSD Regulation”) to use a CSD authorized in an EU Member State. One of the consequences of Brexit is therefore that the CREST system is no longer authorized to act as a CSD for Irish securities. This is because EUI became a third country CSD following Brexit and is no longer authorized to passport its services into Ireland pursuant to European law."
+        },
+        {
+          "id": "S7",
+          "citation": "Ryanair FY2025 annual report, p.229",
+          "text": "From FY08 to FY21, under multiple share buyback programs, the Group repurchased over 467m shares (including Ordinary Shares underlying ADRs) at a total cost of almost €5bn.\n\nIn May 2024, the Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024. Under these two programs, the Company bought back approximately 77m shares at a total cost of just under €1.5bn during FY25. Repurchased shares during FY25 were equivalent to approximately 7% of the Company’s issued share capital at March 31, 2024. All shares purchased under the share buyback program are cancelled.\n\nSee “Item 9. The Offer and Listing—Trading Markets” below for further information regarding share buybacks."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 9042,
+      "output_tokens": 426,
+      "latency_ms": 4465
+    },
+    {
+      "id": "q06",
+      "kind": "paraphrase",
+      "question": "How many people worked for Ryanair at the end of fiscal 2024?",
+      "expected": "27,076 team members",
+      "answer": "At the end of fiscal year 2024, Ryanair had over 27,000 employees. The company recruited more than 4,000 new team members during the year across its five Group airlines, bringing the year-end headcount to over 27,000 highly skilled, well-paid aviation professionals [S1][S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2024 annual report, pp.40-41",
+          "text": "At the outset of the Covid-19 pandemic, Ryanair and its union partners negotiated agreements to protect crew jobs via temporary pay cuts which were to be gradually restored from 2022 to 2025. In FY23, Ryanair brought forward the full restoration of pay for all crews covered by these agreements – demonstrating our strategy, that as our business recovered from Covid-19, pay restoration and multiyear pay agreements would be a priority for our people. These long-term pay agreements with the vast majority of our people have\n\nnow delivered restored pay 28 months earlier than previously agreed and will continue to deliver annual pay increases out to 2026.\n\nRyanair has an ongoing commitment to improving customer satisfaction across the customer journey and this is measured by regular post-flight Customer Satisfaction (\"CSAT”) surveys and online “mysterypassenger” checks. Ryanair continues to achieve industry leading results, surpassing ambitious internal targets. Thanks to Ryanair’s strong Summer 2023 operational resilience, FY24's CSAT score was 85% (ahead of our 82.5% target), despite the widespread disruption caused by continued French ATC strikes and the UK NATS system failure.\n\nLast year, we recruited over 4,000 new team members increasing the Group's year end headcount to over 27,000 highly skilled, well-paid, aviation professionals. For a full update on our Labour Relations please see page 23 of our 2024 Sustainability Report – 'Aviation with Purpose'."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2024 annual report, pp.9-10",
+          "text": "We continue to develop our Social Programmes. Last year we concluded multi-year pay agreements with most of our union partners and employee groups. We also recruited more than 4,000 new members to the Ryanair team through our 5 Group airlines, and promoted more than 2,000 aviation professionals which secures our high quality supply of talent through the airline. A significant development this year was the\n\nExtending our SAF research partnership - Trinity Collge Dublin, 2024."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 9568,
+      "output_tokens": 399,
+      "latency_ms": 3751
+    },
+    {
+      "id": "q07",
+      "kind": "numeric",
+      "question": "By how much did ancillary revenue grow in fiscal 2024?",
+      "expected": "12%, to €4.30bn",
+      "answer": "Ryanair's ancillary revenue grew by €453.8 million, or approximately 11.8%, in fiscal 2024 [C1][C2]. It rose from €3,844.9M in FY2023 [T4] to €4,298.7M in FY2024 [T2]. As a share of total revenues, ancillary revenues represented 32% in FY2024 [T1], down slightly from 36% in FY2023 [T3], reflecting that scheduled (ticket) revenues grew at a faster pace over the same period.",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "C1",
+          "citation": "calculation: 4298.7 - 3844.9",
+          "text": "Ancillary revenue absolute growth FY2024: 4298.7 - 3844.9 = 453.8"
+        },
+        {
+          "id": "C2",
+          "citation": "calculation: (4298.7 - 3844.9) / 3844.9 * 100",
+          "text": "Ancillary revenue % growth FY2024: (4298.7 - 3844.9) / 3844.9 * 100 = 11.802648"
+        },
+        {
+          "id": "T4",
+          "citation": "Ryanair FY2024 annual report, p.174",
+          "text": "Ancillary revenues | column: 2023 | period: 2023 | value: 3,844.9 | table: Consolidated Income Statement"
+        },
+        {
+          "id": "T2",
+          "citation": "Ryanair FY2024 annual report, p.174",
+          "text": "Ancillary revenues | column: 2024 €M €M €M | period: 2024 | value: 4,298.7 | currency: EUR | table: Consolidated Income Statement"
+        },
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2024 annual report, p.119",
+          "text": "Ancillary revenues | column: 2024 | period: 2024 | value: 32 % | table: RESULTS OF OPERATIONS"
+        },
+        {
+          "id": "T3",
+          "citation": "Ryanair FY2024 annual report, p.119",
+          "text": "Ancillary revenues | column: 2023 | period: 2023 | value: 36 % | table: RESULTS OF OPERATIONS"
+        }
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 10912,
+      "output_tokens": 790,
+      "latency_ms": 6418
+    },
+    {
+      "id": "q08",
+      "kind": "numeric",
+      "question": "What was the average fare in FY2024?",
+      "expected": "c.€49.80",
+      "answer": "Ryanair's average booked passenger fare in FY2024 was €49.78 [T1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2024 annual report, p.69",
+          "text": "Average Booked Passenger Fare (€) | column: 2024 | period: 2024 | value: 49.78 | table: SELECTED OPERATING AND OTHER DATA"
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7194,
+      "output_tokens": 325,
+      "latency_ms": 3563
+    },
+    {
+      "id": "q09",
+      "kind": "paraphrase",
+      "question": "How did the airline's carbon emissions per passenger kilometre change in FY24?",
+      "expected": "Improved to 65g CO2 per pax/km from 66g",
+      "answer": "Ryanair's carbon emissions per passenger kilometre improved in FY24, falling from 66g CO2 per pax/km in FY23 to 65g CO2 per pax/km in FY24 [S2] — a reduction of approximately 1.5% [C2]. This was achieved despite continued ATC disruption, including a record number of French ATC strikes [S2].\n\nKey drivers of the reduction were:\n- Delivery of 48 new Boeing 737-8200 \"Gamechanger\" aircraft, bringing the total fleet of that type to 146 by year-end [S2].\n- High load factors of 94% in FY24, which help lower per-passenger emissions [S4].\n- Continued retrofitting of split scimitar winglets on Boeing 737-800NG aircraft (25% of the owned fleet retrofitted to date), reducing fuel burn and carbon emissions by approximately 1.5% per aircraft [S2].\n\nOn a calendar-year basis, Ryanair's CO2 per passenger also improved, falling to 0.082 tCO2 in calendar year 2023 from 0.085 tCO2 in calendar year 2022 [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2024 annual report, p.39",
+          "text": "(From a 2022 base)\n\n(From a 2022 base)\n\nRyanair continually focuses on improving its environmental efficiency. During FY24, the Group’s carbon intensity improved to 65g CO2 per pax/km from 66g CO2 per pax/km in FY23 despite continued ATC disruption, including a record number of French ATC strikes. A key factor in this reduction was the delivery of 48 new Boeing 737-8200 “Gamechanger” aircraft bringing the total Boeing 737-8200 “Gamechanger” fleet to 146 at year end.\n\nFollowing last year’s agreement with Aviation Partners Boeing, 25% of our owned Boeing 737-800NG fleet have been retrofitted with split scimitar winglet technology to date. These winglets reduce carbon emissions and fuel burn by approximately 1.5%, while lowering take off noise by 6.5% and decreasing NOx emissions by 8%. The Group is on track to install a further 100 winglets in the next maintenance cycle.\n\nThese initiatives demonstrate Ryanair’s commitment to new aircraft technology that will contribute 32% to Ryanair’s Pathway to Net Zero. For more information, please see page 12 of our 2024 Sustainability Report – 'Aviation with Purpose'."
+        },
+        {
+          "id": "C2",
+          "citation": "calculation: (65 - 66) / 66 * 100",
+          "text": "% change in carbon intensity FY24 vs FY23: (65 - 66) / 66 * 100 = -1.515152"
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2024 annual report, p.114",
+          "text": "(including lease handbacks), while the remainder will facilitate disciplined traffic growth to approximately 300m passengers per annum by fiscal year 2034.\n\nIn addition, Ryanair has distinctive operational characteristics that management believes help reduce the Company’s impact on the environment. In particular, Ryanair:\n\n• operates with a high-seat density of 189 seats on the Boeing 737-800NGs and 197 on the Boeing 737-8200 aircraft. This is in contrast to the 162 seats and two-class configuration of the Boeing 737-800 aircraft used by traditional network airlines, reducing fuel burn and emissions per passenger/kilometer. The Lauda A320 fleet has a high density of 180 seats; • has reduced per passenger/Km emissions through high load factors (94% in fiscal year 2024); • achieves quick turn-around times, thus reducing fuel burn and emissions when aircraft are on the ground; • provides mainly direct services as opposed to connecting flights, in order to limit the need for passengers to transfer at main hubs and thus reduces the number of take-offs and landings per journey from four to two, reducing fuel burn and emissions per journey; and • has minimal scheduled late-night departures of aircraft, reducing the impact of noise emissions."
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2024 annual report, p.115",
+          "text": "On January 1, 2021, a UK ETS replaced the UK’s participation in the EU ETS (in principle covering UK domestic flights and flights from the UK to the EU, while EU ETS still applies on flights from the EU to the UK, regardless of the nationality of the operating carrier). This scheme contains many consistent features with the concurrent EU ETS. Airlines have been granted allowances under the scheme with a subsequent deduction in allocated free EU ETS allowances. These were distributed in proportion to UK ETS activity based on historical “revenue tonne kilometre”. The UK has announced it plans to phase out the free CO2 allowances from 2026.\n\nCarbon Offsetting. On October 6, 2016, the CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) agreement was agreed between 191 ICAO countries. The CORSIA scheme uses market-based environmental policy instruments (carbon credits) to offset CO2 emissions above the 2019 levels, starting from 2021 to 2023, and above 85% of 2019 levels from 2024 to 2035. The scheme is voluntary for ICAO countries until 2026. As of June 2024, 126 out of 191 countries decided to participate. Ryanair takes its environmental responsibilities seriously and intends to continue to improve its environmental efficiency and to minimize emissions. Under Regulation 7 of The UK Companies Act 2006 (Strategic Report and Directors’ Report) Regulations 2013, Ryanair is obliged to state its annual quantity of emissions in tons of carbon dioxide equivalent. Ryanair’s EU and UK Emissions Trading Scheme monitoring, reporting and allowance surrender obligations are mandated on a calendar year basis. During calendar year 2023, the Ryanair Group emitted 15.0m tCO2 (calendar 2022: 13.6m tCO2), which equates to 0.082 tCO2 (calendar 2022: 0.085) per passenger "
+        }
+      ],
+      "steps": 6,
+      "revisions": 0,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 21476,
+      "output_tokens": 1075,
+      "latency_ms": 9602
+    },
+    {
+      "id": "q10",
+      "kind": "narrative",
+      "question": "Which firm audits the group's financial statements?",
+      "expected": "PricewaterhouseCoopers (PwC)",
+      "answer": "Ryanair's group financial statements are audited by PricewaterhouseCoopers (\"PwC\"), based in Dublin, Ireland (PCAOB Auditor Firm ID: 01366) [S7]. PwC was appointed as independent auditor in FY23 and continues in office in accordance with the provisions of Section 383(2) of the Companies Act 2014 [S9].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S7",
+          "citation": "Ryanair FY2025 annual report, p.251",
+          "text": "The Company’s Board of Directors has determined that Geoff Doherty qualifies as “Audit Committee financial expert” within the meaning of Item 16A of Form 20-F. Mr. Doherty is independent for purposes of the listing rules of NASDAQ. Item 16B. Code of Ethics\n\nThe Company has adopted a broad Code of Business Conduct and Ethics and an Anti-bribery and Corruption (“ABAC”) policy that meets the requirements for a “code of ethics” as defined in Item 16B of Form 20-F. The Code of Business Conduct and Ethics and the ABAC policy applies to the Company’s Group CEO, Group CFO, Chief Accounting Officer, controller and persons performing similar functions, as well as to all of the Company’s other officers, Directors and employees. The Code of Business Conduct and Ethics and ABAC policy is available on Ryanair’s website at https://investor.ryanair.com (information appearing on the website is not incorporated by reference into this Annual Report). The Company has not made any amendment to, or granted any waiver from, the provisions of this Code of Business Conduct and Ethics or the ABAC policy that apply to its Group CEO, Group CFO, Chief Accounting Officer, controller or persons performing similar functions during its most recently completed fiscal year. Item 16C. Principal Accountant Fees and Services\n\nOur independent registered public accounting firm is PricewaterhouseCoopers (“PwC”), Dublin, Ireland, PCAOB Auditor Firm ID: 01366."
+        },
+        {
+          "id": "S9",
+          "citation": "Ryanair FY2025 annual report, p.15",
+          "text": "The auditor, PricewaterhouseCoopers (“PwC”), who were appointed in FY23, will continue in office in accordance with the provisions of Section 383(2) of the Companies Act 2014.\n\nAs required under Section 381(1)(b) of the Companies Act 2014, a resolution authorising the Directors to determine the remuneration of the auditor will be proposed at the 2025 AGM."
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 13799,
+      "output_tokens": 409,
+      "latency_ms": 4683
+    },
+    {
+      "id": "q11",
+      "kind": "narrative",
+      "question": "How many days of air traffic control strikes disrupted flights during FY24?",
+      "expected": "Over 60 days",
+      "answer": "During Ryanair's FY24, the company suffered over 60 days of air traffic control (ATC) strikes, predominantly French ATC strikes, which caused thousands of flight cancellations and delays for millions of passengers [S3]. Despite these unprecedented ATC disruptions, approximately 87% of Ryanair's flights still arrived at their destination on time [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2024 annual report, p.8",
+          "text": "We continue to campaign for EU ATC reform.Last year we suffered over 60 days of (mainly French) ATC strikes, which caused thousands of flight cancellations and delays for millions of Europe’s citizens. These cancellations of overflights could be avoided through minimum service legislation which currently protects 100% of overflights in Spain, Italy and Greece. The EU Commission must insist that France protects 100% of overflights during national ATC strikes. Sadly, France continues to protect mainly French flights at the expense of overflights, which is an indefensible failure of Europe’s single market. Commission President, Ursula von der Leyen, has failed to take action to defend the single market and we again call on her to do so. The solution is simple, protect overflights during national ATC strikes, as this would eliminate"
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2024 annual report, p.41",
+          "text": "In FY24 Ryanair revamped our operations control centers (“OCC”), adopting a bridge structure that includes representatives from all sections of the operation. This team includes members from our Customer Service Department who represent the customer on the day of travel, specifically representing their needs in the event of a disruption. We continue to deliver industry leading On Time Performance (“OTP”). During FY24, despite unprecedented ATC disruptions, approximately 87% of the Group’s flights arrived at their destination on time."
+        }
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "search_filings",
+        "list_documents"
+      ],
+      "input_tokens": 5399,
+      "output_tokens": 323,
+      "latency_ms": 3952
+    },
+    {
+      "id": "q12",
+      "kind": "narrative",
+      "question": "What does the MAX-10 aircraft order mean for long-term passenger growth?",
+      "expected": "300 MAX-10s underpin growth to 300m passengers a year by FY34",
+      "answer": "Ryanair's order for up to 300 Boeing 737 MAX-10 aircraft is the central driver of its plan to grow from 208 million passengers today to over 300 million passengers per annum by FY34, an increase of 92 million passengers [C1, S1, T1].\n\nKey details of the order and its passenger growth implications:\n\n- Scale of order: In May 2023, Ryanair signed the \"2023 Boeing Contract\" to purchase up to 300 Boeing 737 MAX-10 aircraft (150 firm orders, 150 subject to option) for delivery between 2027 and 2033 [S3]. This is expected to grow the total narrowbody fleet to approximately 800 aircraft [S8].\n\n- Seat capacity uplift: Each MAX-10 seats 228 passengers, which is 39 seats (21%) more than existing Boeing 737NG aircraft and 20% more seats than those aircraft [S1, S9]. This directly boosts capacity per flight without proportionally increasing costs.\n\n- Fleet replacement vs. net growth: Up to 50% of the order is expected to replace older aircraft and lease handbacks (around 150 aircraft), while the remaining half facilitates the disciplined net traffic growth to 300 million passengers by FY34 [S4].\n\n- Phased growth ramp-up: In the early years of the order (from 2027), only about 15 aircraft per year will be delivered, requiring some adjustment to near-term growth. From FY30 onward, deliveries ramp up to as many as 50 aircraft annually, at which point Ryanair expects to add approximately 15 million guests per year — putting it on track to hit the 300 million target by FY34 [S1].\n\n- Cost efficiency enabling lower fares: The MAX-10 burns around 20% less fuel and emits 50% less noise than the Boeing 737NG [S4, S6]. Ryanair intends to pass on these cost savings via lower fares, stimulating demand to fill the additional 39 seats per flight and securing profitable growth [S1, S6].\n\n- Risks acknowledged: Ryanair notes there is no assurance the 300 million passenger target will be met, and that if traffic growth fails to keep pace with fleet expansion, the airline could face overcapacity pressures [S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "C1",
+          "citation": "calculation: 300 - 208",
+          "text": "Additional passengers needed from FY26 to FY34 target (millions): 300 - 208 = 92"
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2026 annual report, p.8",
+          "text": "We hope, with 20% more seats, these new MAX-10 aircraft will deliver lower unit costs in the areas of staffing, ownership & maintenance, airport & handling, and sales & marketing, and will further widen the unit cost advantage Ryanair enjoys over all other airline competitors. We will need this cost advantage as we must pass on lower fares to stimulate and fill these additional 39 seats per flight. We are confident that the combination of B737 “Gamechangers” and MAX-10s will give Ryanair a step change in efficiency, lower costs, and therefore profitability, for the next decade as we grow from 208m passengers to over 300m passengers in 2034.The timing of these new aircraft deliveries will need some adjustment to our passenger growth over the earlier years of this order when we only receive 15 aircraft p.a. However, from FY30 onward, when we start taking to up 50 aircraft annually, we expect to deliver traffic growth of 15m guests p.a., leaving us well placed to hit our target of 300m passengers by FY34.\n\nRYANAIR GROUP ANNUAL REPORT 2026"
+        },
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Revenue Passengers Booked (millions) | column: 2026 | period: 2026 | value: 208 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2026 annual report, p.174",
+          "text": "The Company will incur significant costs acquiring new aircraft and any instability in the credit and capital markets could negatively impact Ryanair’s ability to obtain financing on acceptable terms. Ryanair’s continued growth is dependent upon its ability to acquire additional aircraft to meet additional capacity needs and to replace older aircraft. Ryanair had 647 aircraft in its operating fleet at March 31, 2026 following delivery of all 210 Boeing 737-8200 aircraft, pursuant to a contract with Boeing (the “2014 Boeing Contract”).\n\nIn May 2023, Ryanair announced that it had entered into a purchase agreement with Boeing (the “2023 Boeing Contract”) to purchase up to 300 Boeing 737 MAX-10 series aircraft (of which 150 are firm orders and 150 are subject to an option exercisable at Ryanair’s discretion) for delivery between 2027 to 2033 (inclusive). This agreement was approved by the Company’s shareholders at its September 2023 AGM.\n\nRyanair expects to have approximately 800 narrow-body aircraft in its fleet following delivery of the Boeing 737 MAX-10 aircraft, allowing for expected disposals of older aircraft, including lease returns over the period and Boeing’s ability to fulfil the 2023 Boeing Contract. For additional information on the Company’s aircraft fleet and expansion plans, see “— Disruptions in the aircraft and/or engine maintenance supply chain could adversely affect our operations,” and “Item 4. Information on the Company—Aircraft” and “Item 5. Operating and Financial Review and Prospects—Liquidity and Capital Resources”. There can be no assurance that this planned expansion will not outpace the growth of passenger traffic on Ryanair’s routes or that traffic growth will not prove to be greater than the expanded fleet can accommodate. In either case, such "
+        },
+        {
+          "id": "S8",
+          "citation": "Ryanair FY2026 annual report, p.174",
+          "text": "The Company will incur significant costs acquiring new aircraft and any instability in the credit and capital markets could negatively impact Ryanair’s ability to obtain financing on acceptable terms. Ryanair’s continued growth is dependent upon its ability to acquire additional aircraft to meet additional capacity needs and to replace older aircraft. Ryanair had 647 aircraft in its operating fleet at March 31, 2026 following delivery of all 210 Boeing 737-8200 aircraft, pursuant to a contract with Boeing (the “2014 Boeing Contract”).\n\nIn May 2023, Ryanair announced that it had entered into a purchase agreement with Boeing (the “2023 Boeing Contract”) to purchase up to 300 Boeing 737 MAX-10 series aircraft (of which 150 are firm orders and 150 are subject to an option exercisable at Ryanair’s discretion) for delivery between 2027 to 2033 (inclusive). This agreement was approved by the Company’s shareholders at its September 2023 AGM.\n\nRyanair expects to have approximately 800 narrow-body aircraft in its fleet following delivery of the Boeing 737 MAX-10 aircraft, allowing for expected disposals of older aircraft, including lease returns over the period and Boeing’s ability to fulfil the 2023 Boeing Contract. For additional information on the Company’s aircraft fleet and expansion plans, see “— Disruptions in the aircraft and/or engine maintenance supply chain could adversely affect our operations,” and “Item 4. Information on the Company—Aircraft” and “Item 5. Operating and Financial Review and Prospects—Liquidity and Capital Resources”. There can be no assurance that this planned expansion will not outpace the growth of passenger traffic on Ryanair’s routes or that traffic growth will not prove to be greater than the expanded fleet can accommodate. In either case, such "
+        },
+        {
+          "id": "S9",
+          "citation": "Ryanair FY2026 annual report, p.198",
+          "text": "As of March 31, 2026, the Company had a fleet of 621 Boeing 737 aircraft which are currently operated by Buzz, Malta Air, Ryanair DAC and Ryanair UK. The fleet includes 210 Boeing 737-8200 “Gamechanger” aircraft, each having 197 seats, 410 Boeing 737-800 “Next Generation” (“NG”) aircraft, each having 189 seats and 1 Boeing 737-700.\n\nUnder the terms of the 2023 Boeing Contract, Ryanair agreed to purchase up to 300 Boeing 737 MAX-10 series aircraft (of which 150 are firm orders and 150 are subject to an option exercisable at Ryanair’s discretion) in the period from calendar 2027 to 2033 inclusive. It is a short-to-medium range aircraft and, for Ryanair’s specified configuration, will seat 228 passengers (39 (21%) more than the Group’s existing Boeing 737NGs). The Boeing 737 MAX-10 also offers significantly improved fuel, carbon and noise efficiencies compared to the Boeing 737NG, with approximately 20% lower fuel and CO2 emissions and up to 50% less noise. The Basic Price (equivalent to a standard list price for an aircraft of this type) for each of the Boeing 737 MAX-10 series aircraft is approximately U.S.$135m. Net of basic credits, the value of the 150 firm Boeing 737 MAX-10 aircraft under the 2023 Boeing Contract is approximately U.S.$10.6bn. Boeing has granted Ryanair certain price concessions as part of the 2023 Boeing Contract. As a result, the \"effective price\" (the purchase price of the New Aircraft net of discounts received from Boeing) of each Boeing 737 MAX-10 will be significantly below the Basic Price mentioned above. The effective price applies to all Boeing 737 MAX-10s due for delivery from calendar 2027.\n\nFor additional details on the Boeing contracts, scheduled aircraft deliveries and related expenditures and their financing, see “Item 5. Operating and "
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2026 annual report, p.215",
+          "text": "In May 2023, Ryanair signed an agreement with Boeing to purchase up to 300 Boeing 737 MAX-10 aircraft (including 150 firm orders and 150 aircraft subject to option) for delivery between 2027 and 2033. This agreement was approved by Shareholders at the Company’s 2023 AGM. These aircraft have 228 seats and are fitted with CFM-LEAP-1B engines, which reduce fuel consumption by up to approximately 20% compared to the Boeing 737NG and reduce noise emissions by approximately 50%. It is expected that up to 50% of this order will replace older aircraft in the fleet (including lease handbacks), while the remainder will facilitate disciplined traffic growth to approximately 300m passengers per annum by FY34.\n\nIn addition, Ryanair has distinctive operational characteristics that management believes help reduce the Company’s impact on the environment. In particular, Ryanair:\n\n operates with a high seat density of 189 seats on the Boeing 737NG and 197 seats on the Boeing 737-8200 aircraft. This is in contrast to the 162 seats and two-class configuration of the Boeing 737-800 aircraft used by traditional network airlines, reducing fuel burn and emissions per passenger-kilometer. The Lauda A320 fleet has a high density of 180 seats;  has reduced per passenger-kilometer emissions through high load factors (94% in FY26);  achieves quick turn-around times, thus reducing fuel burn and emissions when aircraft are on the ground;  provides direct services as opposed to connecting flights, in order to limit the need for passengers to transfer at main hubs and thus reduces the number of take-offs and landings per journey from four to two, reducing fuel burn and emissions per journey; and  has minimal scheduled late-night departures of aircraft, reducing the impact of noise emissions.\n\nRYAN"
+        },
+        {
+          "id": "S6",
+          "citation": "Ryanair FY2025 annual report, p.9",
+          "text": "Our next challenge is the certification and delivery of our 300 Boeing MAX-10 orderbook. Boeing remain hopeful that these aircraft will be certified before the end of 2025, well in advance of our first 15 MAX- 10 deliveries in spring 2027. It is critical to our cost efficiency and our planned growth to 300m guests, that these aircraft deliver in a timely manner, in line with our contracted delivery dates. Since each of these aircraft can accommodate 228 seats (20% more than our current Boeing 737-800s) but burn 20% less fuel, they offer Ryanair a structural further cost efficiency over our competitor airlines, and we intend to pass on these considerable savings via lower fares to our guests, which will, we believe, secure further controlled, profitable growth to 300m passengers by 2034."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, pp.175-176",
+          "text": "Residual value of the fleet. At March 31, 2026 Ryanair operated 647 aircraft (27 of which are leased) and has a purchase contract in place in respect of up to 300 Boeing 737 MAX-10 aircraft (of which 150 are firm orders and 150 are subject to an option exercisable at Ryanair’s discretion) for delivery between 2027 to 2033 (inclusive). Over the course of the 2023 Boeing Contract order, Ryanair expects to dispose or handback approximately 150 aircraft as part of its ongoing fleet management strategy. Although under the terms of the 2023 Boeing Contract, Ryanair shall purchase the new aircraft at substantial discounts to the basic price for Boeing 737 MAX-10 aircraft, there can be no certainty that there will be demand for the new aircraft capacity or that Ryanair will be able to sell aircraft profitably at the time of\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\ndisposal. Failure by Ryanair to dispose of an appropriate number of aircraft could have an adverse effect on Ryanair’s financial condition.\n\nThe Company’s growth may expose it to risks. Ryanair’s operations have grown rapidly since it pioneered the low-fares operating model in Europe in the early 1990s. Ryanair intends to continue to expand its fleet and add new destinations and additional flights. Following shareholder approval of the 2023 Boeing Contract at the Company’s AGM in September 2023, Ryanair increased its passenger targets to approximately 300m passengers per annum by FY34. However, no assurance can be given that this target will be met. If growth in passenger traffic and Ryanair’s revenues do not keep pace with the planned expansion of its fleet, Ryanair could suffer from overcapacity and its results of operations and financial condition (including its ability to fund scheduled purchases of the new aircraft and"
+        }
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings",
+        "lookup_table_values",
+        "calculate"
+      ],
+      "input_tokens": 26336,
+      "output_tokens": 1008,
+      "latency_ms": 15164
+    },
+    {
+      "id": "q13",
+      "kind": "numeric",
+      "question": "What was Ryanair's profit after tax in FY25?",
+      "expected": "€1.61bn",
+      "answer": "Ryanair's profit after tax in FY25 (year ended 31 March 2025) was €1,612 million [T1], representing a net margin of 12% [T2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2025 annual report, p.4",
+          "text": "Profit After Tax | column: Mar 31, 2025 €‘m | period: 2025 | value: 1,612 | currency: EUR | table: FINANCIAL SUMMARY"
+        },
+        {
+          "id": "T2",
+          "citation": "Ryanair FY2025 annual report, p.212",
+          "text": "Profit after taxation | column: 2025 | period: 2025 | value: 12 % | table: RESULTS OF OPERATIONS"
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "lookup_table_values"
+      ],
+      "input_tokens": 6079,
+      "output_tokens": 284,
+      "latency_ms": 4681
+    },
+    {
+      "id": "q14",
+      "kind": "numeric",
+      "question": "How many passengers did Ryanair carry in FY25?",
+      "expected": "A record 200m",
+      "answer": "Ryanair carried 200 million revenue passengers in FY25 [T1], a record milestone representing 9% growth compared to 184 million passengers in FY24 [T4][S2]. This made Ryanair the first European airline to carry 200 million guests in a single year and the world's largest low-fare airline by passenger traffic [S1][S5].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2025 annual report, p.163",
+          "text": "Revenue Passengers Booked (millions) | column: 2025 | period: 2025 | value: 200 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T4",
+          "citation": "Ryanair FY2025 annual report, p.163",
+          "text": "Revenue Passengers Booked (millions) | column: 2024 | period: 2024 | value: 184 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, pp.145-146",
+          "text": "FY25 highlights:\n\n• Traffic grew 9% to a record 200m, despite Boeing delivery delays. • Revenue per passenger fell 5% (average fare down 7% & ancillary revenue up 1%). • Cost per passenger flat as the cost gap widenes between Ryanair and competitor EU airlines. • 176 Boeing 737 “Gamechangers” in 613 fleet at March 31, 2025. • Over 160 new routes for summer 2025. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (FY24: 85%). • 7% of issued share capital purchased and cancelled. • Prohibition on non-EU nationals purchasing Ord. Shares discontinued in March 2025. • Final div. of €0.227 per share payable in September (subject to AGM approval).\n\nThe Ryanair Group reported FY25 PAT of €1.61bn. Total revenue rose 4% to €13.95bn. Scheduled revenue increased 1% to €9.23bn as traffic (despite repeated Boeing delivery delays) grew 9% to over 200m at 7% lower fares. The absence of a full Easter in Q1, consumer spending pressure (driven by higher-for-longer interest rates and inflation in H1) and a big drop off in OTA bookings prior to summer 2024 necessitated repeated price stimulation in FY25. Ancillary revenues delivered a solid performance, rising 10% to €4.72bn. Operating costs (flat on a per passenger basis) were in line with expectations, rising 9% to €12.39bn as fuel hedge savings offset higher staff and other costs due (in part) to repeated Boeing delivery delays."
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, pp.5-6",
+          "text": "Despite the above challenges, the Ryanair Group performed well and reported over €1.61bn PAT. Notable FY25 achievements include:\n\n• Ryanair became the first European airline to carry 200m guests in one year. • Cost per passenger was flat as the cost gap widens to competitor EU airlines. • 176 Boeing 737 “Gamechangers” in our 613 aircraft fleet at year-end. • Over 160 new routes (total 2,600) for summer 2025. • 7% of issued share capital purchased and cancelled. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (PY: 85%).\n\nBetween September 2024 and March 2025, in anticipation of reaching the threshold of 50% of issued share capital being held by EU nationals, Ryanair carried out a review of its ownership and control restrictions (including engagement with shareholders and regulators) with a view to varying its approach in a manner that continues to ensure compliance with\n\nEU Reg. 1008/2008. Once the 50% threshold was reached, your Board, taking into account feedback from regulators and investors representing a significant majority of Ryanair’s issued share capital, resolved on 7 March 2025 that it is in the best interest of Ryanair and our shareholders as a whole to discontinue the prohibition on non-EU nationals acquiring Ryanair’s Ordinary Shares with immediate effect and continue to apply voting restrictions on non-EU nationals. Consequently, both EU and non-EU nationals can now invest in Ryanair Holdings plc via Ordinary Shares listed on Euronext Dublin and/or Depository Shares listed on Nasdaq."
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2025 annual report, p.10",
+          "text": "Carrying 200m guests in a full year marks FY25 as a historic milestone for Ryanair. We are now the world’s largest low fare airline by passenger traffic, having overtaken our great mentor Southwest Airlines. We could not have reached this milestone if we hadn’t reduced air fares last year by 7%. Lower fares and lower costs are the key formula which underpins our profitable growth. We remain immensely proud of the friendly, reliable and above all safety-first service, delivered by our 26,000 talented aviation professionals, who operated over 1m scheduled flights in FY25, with record customer satisfaction (“CSAT”) scores and industry leading resilience and punctuality.\n\nOver the last 12 months our 200m guests have saved over €700m compared to our prior year fares. We also calculate that they saved over €6bn, compared to the average fares charged by our \"low fare\" competitors in Europe. We hope over the next decade to buy 300 more Boeing MAX-10 aircraft, to grow to 300m guests p.a, to create approx 10,000 new jobs for highly paid aviation professionals, and that Ryanair will continue to be an engine for growth, efficiency, and consumer savings across Europe for the benefit of our guests, our people and our shareholders. We sincerely hope that all current shareholders will continue to invest in, support, and share the benefit of Ryanair’s ambitious and exciting growth plans for the next decade.\n\nBest wishes,"
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 12960,
+      "output_tokens": 425,
+      "latency_ms": 5939
+    },
+    {
+      "id": "q15",
+      "kind": "numeric",
+      "question": "By how much did average fares fall in fiscal 2025?",
+      "expected": "7%",
+      "answer": "In Ryanair's fiscal year 2025 (ended 31 March 2025), average booked passenger fares fell by approximately 7%, dropping €3.68 from €49.78 in FY24 [T2] to €46.10 in FY25 [T1][C1][C2].\n\nThe decline was driven by several factors: the absence of a full Easter in Q1, consumer spending pressure from higher-for-longer interest rates and inflation in H1, and a significant drop in OTA bookings ahead of summer 2024, which together necessitated repeated price stimulation throughout the year [S2]. Despite the lower fares, traffic grew 9% to a record 200 million passengers [S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T2",
+          "citation": "Ryanair FY2025 annual report, p.163",
+          "text": "Average Booked Passenger Fare (€) | column: 2024 | period: 2024 | value: 49.78 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2025 annual report, p.163",
+          "text": "Average Booked Passenger Fare (€) | column: 2025 | period: 2025 | value: 46.10 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "C1",
+          "citation": "calculation: (46.10 - 49.78) / 49.78 * 100",
+          "text": "Average fare change FY25 vs FY24 %: (46.10 - 49.78) / 49.78 * 100 = -7.392527"
+        },
+        {
+          "id": "C2",
+          "citation": "calculation: 49.78 - 46.10",
+          "text": "Average fare absolute decline FY25 vs FY24 (€): 49.78 - 46.10 = 3.68"
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, pp.145-146",
+          "text": "FY25 highlights:\n\n• Traffic grew 9% to a record 200m, despite Boeing delivery delays. • Revenue per passenger fell 5% (average fare down 7% & ancillary revenue up 1%). • Cost per passenger flat as the cost gap widenes between Ryanair and competitor EU airlines. • 176 Boeing 737 “Gamechangers” in 613 fleet at March 31, 2025. • Over 160 new routes for summer 2025. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (FY24: 85%). • 7% of issued share capital purchased and cancelled. • Prohibition on non-EU nationals purchasing Ord. Shares discontinued in March 2025. • Final div. of €0.227 per share payable in September (subject to AGM approval).\n\nThe Ryanair Group reported FY25 PAT of €1.61bn. Total revenue rose 4% to €13.95bn. Scheduled revenue increased 1% to €9.23bn as traffic (despite repeated Boeing delivery delays) grew 9% to over 200m at 7% lower fares. The absence of a full Easter in Q1, consumer spending pressure (driven by higher-for-longer interest rates and inflation in H1) and a big drop off in OTA bookings prior to summer 2024 necessitated repeated price stimulation in FY25. Ancillary revenues delivered a solid performance, rising 10% to €4.72bn. Operating costs (flat on a per passenger basis) were in line with expectations, rising 9% to €12.39bn as fuel hedge savings offset higher staff and other costs due (in part) to repeated Boeing delivery delays."
+        }
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "search_filings",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 18659,
+      "output_tokens": 809,
+      "latency_ms": 11606
+    },
+    {
+      "id": "q16",
+      "kind": "numeric",
+      "question": "How many aircraft were in the fleet at the end of March 2025?",
+      "expected": "613",
+      "answer": "Ryanair had 613 aircraft in its fleet at the end of March 2025 [S1][S2][S3]. Of those, 176 were Boeing 737 \"Gamechangers\" [S5], and 27 were leased aircraft (26 leased Airbus A320s in the Lauda Europe fleet and 1 leased Boeing 737 in the Ryanair DAC fleet) [S6]. Despite Boeing delivery delays, Ryanair took delivery of 30 new Boeing 737 Gamechangers during FY25 to reach that total, and hopes to grow the fleet to 647 by March 2026 [S3].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, p.167",
+          "text": "The Company will incur significant costs acquiring new aircraft and any instability in the credit and capital markets could negatively impact Ryanair’s ability to obtain financing on acceptable terms. Ryanair’s continued growth is dependent upon its ability to acquire additional aircraft to meet additional capacity needs and to replace older aircraft. Ryanair had 613 aircraft in its operating fleet at March 31, 2025 and expects to receive an additional 34 Boeing 737-8200 aircraft before the end of FY26, pursuant to a contract with the Boeing Company (“Boeing,” and such contract inclusive of subsequent amendments, the “2014 Boeing Contract”).\n\nIn May 2023, Ryanair announced that it had entered into a purchase agreement with Boeing (the “2023 Boeing Contract”) to purchase up to 300 Boeing 737 MAX-10 series aircraft (of which 150 are firm orders and 150 are subject to an option exercisable at Ryanair’s discretion) for delivery between 2027 to 2033 (inclusive). This agreement was approved by Company’s shareholders at its AGM on September 14, 2023."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, p.168",
+          "text": "Residual value of the fleet. At March 31, 2025 Ryanair operated 613 aircraft (27 of which are leased), has a purchase contract in place in respect of an additional 34 Boeing 737-8200 “Gamechanger” aircraft pursuant to the 2014 Boeing Contract, and a purchase order in respect of up to 300 Boeing 737 MAX-10 aircraft (of which 150 are firm orders and 150 are subject to an option exercisable at Ryanair’s discretion) for delivery between 2027 to 2033 (inclusive). Over the course of the 2023 Boeing Contract order, Ryanair plans to dispose and handback approximately 150 aircraft as part of its ongoing fleet management strategy. Although under the terms of the 2023 Boeing Contract, Ryanair shall purchase the new aircraft at substantial discounts to the basic price for Boeing 737 MAX-10 aircraft, there can be no certainty that there will be demand for the new aircraft capacity or that Ryanair will be able to sell aircraft profitably at the time of disposal. Failure by Ryanair to dispose of an appropriate number of aircraft could have an adverse effect on Ryanair’s financial condition.\n\nThe Company’s growth may expose it to risks. Ryanair’s operations have grown rapidly since it pioneered the lowfares operating model in Europe in the early 1990s. Ryanair intends to continue to expand its fleet and add new destinations and additional flights. Following shareholder approval of the 2023 Boeing Contract at the Company’s AGM"
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2025 annual report, p.8",
+          "text": "The last year again highlights the strength of Ryanair’s low fare growth model. We responded to the OTA boycott by lowering fares, stimulating 9% traffic growth to 200.2m passengers, becoming Europe’s first airline to hit this historic number. These guests saved over €700m compared to our prior year air fares. During FY25, we opened 4 new bases in Dubrovnik, Reggio Calabria, Tangier and Trieste, and we launched over 160 new routes for summer 2025 (total 2,600 routes). Despite Boeing delays, we took delivery of 30 new Boeing 737 “Gamechangers” in FY25 as we grew our fleet to 613 aircraft in March 2025. We hope to grow it again to 647 by March 2026, if Boeing meet their agreed delivery dates for the last 34 of our Boeing 737-8200 (MAX) orders. Ancillary sales continue to outperform, rising 10% this year, while traffic rose 9%, as we worked to improve conversion and pricing.\n\nWe faced considerable cost challenges last year, including above inflation pay increases for our people, and higher crewing ratios due to Boeing delivery delays, in a year when airport/handling fees, aircraft maintenance, route charges and marketing costs all rose at double digits rates, while our traffic grew 9%. However, thanks to our successful hedging policy, our fuel bill rose at a much slower rate than traffic, which is why our unit costs remained flat during a year when we faced multiple cost challenges. This was further boosted by our net interest income. The key to our success, as always, is that we kept unit costs flat when most of our competitors are reporting unit cost increases, which has significantly widened the cost gap between Ryanair and most other EU airlines."
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2025 annual report, pp.5-6",
+          "text": "Despite the above challenges, the Ryanair Group performed well and reported over €1.61bn PAT. Notable FY25 achievements include:\n\n• Ryanair became the first European airline to carry 200m guests in one year. • Cost per passenger was flat as the cost gap widens to competitor EU airlines. • 176 Boeing 737 “Gamechangers” in our 613 aircraft fleet at year-end. • Over 160 new routes (total 2,600) for summer 2025. • 7% of issued share capital purchased and cancelled. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (PY: 85%).\n\nBetween September 2024 and March 2025, in anticipation of reaching the threshold of 50% of issued share capital being held by EU nationals, Ryanair carried out a review of its ownership and control restrictions (including engagement with shareholders and regulators) with a view to varying its approach in a manner that continues to ensure compliance with\n\nEU Reg. 1008/2008. Once the 50% threshold was reached, your Board, taking into account feedback from regulators and investors representing a significant majority of Ryanair’s issued share capital, resolved on 7 March 2025 that it is in the best interest of Ryanair and our shareholders as a whole to discontinue the prohibition on non-EU nationals acquiring Ryanair’s Ordinary Shares with immediate effect and continue to apply voting restrictions on non-EU nationals. Consequently, both EU and non-EU nationals can now invest in Ryanair Holdings plc via Ordinary Shares listed on Euronext Dublin and/or Depository Shares listed on Nasdaq."
+        },
+        {
+          "id": "S6",
+          "citation": "Ryanair FY2025 annual report, p.216",
+          "text": "At March 31, 2025, Ryanair had 26 leased Airbus A320 aircraft in the Lauda Europe fleet and 1 leased Boeing 737 aircraft in the Ryanair DAC fleet. As a result, Ryanair operates, but does not own, these aircraft, which were leased to provide flexibility for the aircraft delivery program. Ryanair has no right or obligation to acquire these aircraft at the end of the relevant lease terms. All 27 leases are U.S. dollar-denominated and require Ryanair to make fixed rental payments and, following the adoption of IFRS 16 are shown as lease liabilities on the Group’s balance sheet (with related right of use assets also recognized).\n\nSince, under each of the Group’s leases, the Group has a commitment to maintain the relevant aircraft, an accounting provision is made during the lease term for this obligation based on estimated future costs of major airframe checks, engine maintenance checks and restitution of major life limited parts by making appropriate charges to the income statement calculated by reference to the number of hours or cycles operated during the year.\n\nRyanair currently has a corporate rating of BBB+ (stable) from both S&P and Fitch Ratings and a €6bn EMTN program. Ryanair issued €0.85bn in unsecured Eurobonds with a 5-year tenor at a coupon of 2.875% in September 2020, and €1.20bn in unsecured Eurobonds with a 5-year tenor at a coupon of 0.875% in May 2021 under this program. All of these issuances are guaranteed by Ryanair Holdings. The Company used the proceeds from these issuances for general corporate purposes."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 9965,
+      "output_tokens": 512,
+      "latency_ms": 6762
+    },
+    {
+      "id": "q17",
+      "kind": "numeric",
+      "question": "What proportion of issued share capital was repurchased and cancelled in FY25?",
+      "expected": "7% (over 77m shares)",
+      "answer": "In Ryanair's FY25 (year ended 31 March 2025), approximately 7% of the Company's issued share capital was repurchased and cancelled [S1][S2][S4]. This amounted to over 77 million ordinary shares bought back at a total cost of approximately €1.5bn [S2][S4], under two programmes: a €700m buyback completed in August 2024 and a follow-on €800m buyback launched in late August 2024 [S1]. Substantially all of the repurchased shares were cancelled at 31 March 2025, with the balance cancelled after year-end [S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, p.229",
+          "text": "From FY08 to FY21, under multiple share buyback programs, the Group repurchased over 467m shares (including Ordinary Shares underlying ADRs) at a total cost of almost €5bn.\n\nIn May 2024, the Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024. Under these two programs, the Company bought back approximately 77m shares at a total cost of just under €1.5bn during FY25. Repurchased shares during FY25 were equivalent to approximately 7% of the Company’s issued share capital at March 31, 2024. All shares purchased under the share buyback program are cancelled.\n\nSee “Item 9. The Offer and Listing—Trading Markets” below for further information regarding share buybacks."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, p.14",
+          "text": "In FY25, the Company bought back over 77m ordinary shares at a total cost of approximately €1.5bn. These buybacks were equivalent to approximately 7% of the Company’s issued share capital at March 31, 2024. Substantially all of these repurchased shares were cancelled at March 31, 2025, with the balance cancelled after year end.\n\nThere were no share buybacks in the year ended March 31, 2024."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2025 annual report, p.5",
+          "text": "I WANT TO THANK OUR DEDICATED TEAM OF 26,000 AVIATION PROFESSIONALS, MANAGEMENT AND MY BOARD COLLEAGUES FOR THEIR HARD WORK OVER THE PAST YEAR.\n\nStan McCarthy, Chairman\n\nDear Shareholder,\n\nIn May 2024 your Board approved the recommencement of share buybacks. During FY25, Ryanair purchased and cancelled 7% of its issued share capital (over 77m shares) and has now retired almost 36% of issued share capital since 2008. In line with the Group’s Capital Allocation Policy, €0.40 dividends per share were paid in FY25 and the Board has declared a final dividend of €0.227 per share (subject to AGM approval in September). Over the coming year, the Group plans to continue paying down maturing debt (including an €850m bond this September and €1.2bn in May 2026) and to fund capex from internal resources. Your Board, however, remains committed to shareholder returns and recently approved a follow-on €750m share buyback which will likely run over the next 6-12 months.\n\nFiscal year 2025 (\"FY25\") was a year of significant challenges, but also success, for the Ryanair Group. The continuing wars in Ukraine and the Middle East disrupted traffic and heightened fuel volatility. European airlines suffered record ATC delays and cancellations, especially during peak summer months, due to ATC staff shortages, poor rostering and equipment failures. Repeated Boeing delivery delays meant that we had to cut our FY25 traffic from an original target of 205m to 200m and our earnings were also adversely impacted by consumer spending pressure (driven by higher-forlonger interest rates and inflation in H1) and a drop off in OTA bookings prior to summer 2024 necessitating repeated price stimulation in FY25."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7233,
+      "output_tokens": 462,
+      "latency_ms": 6216
+    },
+    {
+      "id": "q18",
+      "kind": "numeric",
+      "question": "What final dividend per share was declared for FY25?",
+      "expected": "€0.227 per share",
+      "answer": "Ryanair's Board declared a final dividend of €0.227 per share for FY25, subject to AGM approval in September 2025 [S2][S3][S4]. This was in addition to the interim dividend of €0.223 per share paid in February 2025, bringing the total ordinary dividend paid/declared in FY25 to €0.40 per share [S1][S5].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, p.229",
+          "text": "Under the Group’s current dividend policy, Ryanair plans to return approximately 25% of prior-year Profit After Tax (adjusted for non-recurring gains or losses) by way of ordinary dividend to our shareholders. An ordinary dividend of €0.223 per share was paid in February 2025 and a final dividend of €0.227 per share was declared (payable after 2025 AGM approval). Additionally, the Board, taking into account prevailing market conditions and ensuring that the Group retains a prudent level of cash to fund debt and capex requirements will retain the flexibility to consider, when or if appropriate, the return of surplus cash to shareholders through special distributions (including dividends and/or share buybacks)."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2025 annual report, p.320",
+          "text": "An interim dividend of approx. €0.223 per share was paid in February 2025 (February 2024: €0.175). The Board is recommending the payment of a final dividend of €0.227 per share, subject to AGM approval in September 2025 (September 2024: €0.178).\n\nThe Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) in May 2024, which was subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024, of which approximately 98% was completed at March 31, 2025.\n\nThere were no shareholder returns during FY23. 25. Post-balance sheet events\n\nIn April 2025 the Company bought back approximately 1m ordinary shares, completing the €800m share buyback program. In May 2025, the Board approved a follow-on €750m share buyback program (including Ordinary Shares underlying ADRs), which will likely run for the next 6 – 12 months."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2025 annual report, p.14",
+          "text": "Details of the Company’s dividend policy are disclosed on page 229.\n\nAn interim dividend of €0.223 per share was paid in February 2025 (2024: €0.175). The Board is recommending the payment of a final dividend of €0.227 per share, subject to AGM approval, in September 2025 (2024: €0.178)."
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, p.5",
+          "text": "I WANT TO THANK OUR DEDICATED TEAM OF 26,000 AVIATION PROFESSIONALS, MANAGEMENT AND MY BOARD COLLEAGUES FOR THEIR HARD WORK OVER THE PAST YEAR.\n\nStan McCarthy, Chairman\n\nDear Shareholder,\n\nIn May 2024 your Board approved the recommencement of share buybacks. During FY25, Ryanair purchased and cancelled 7% of its issued share capital (over 77m shares) and has now retired almost 36% of issued share capital since 2008. In line with the Group’s Capital Allocation Policy, €0.40 dividends per share were paid in FY25 and the Board has declared a final dividend of €0.227 per share (subject to AGM approval in September). Over the coming year, the Group plans to continue paying down maturing debt (including an €850m bond this September and €1.2bn in May 2026) and to fund capex from internal resources. Your Board, however, remains committed to shareholder returns and recently approved a follow-on €750m share buyback which will likely run over the next 6-12 months.\n\nFiscal year 2025 (\"FY25\") was a year of significant challenges, but also success, for the Ryanair Group. The continuing wars in Ukraine and the Middle East disrupted traffic and heightened fuel volatility. European airlines suffered record ATC delays and cancellations, especially during peak summer months, due to ATC staff shortages, poor rostering and equipment failures. Repeated Boeing delivery delays meant that we had to cut our FY25 traffic from an original target of 205m to 200m and our earnings were also adversely impacted by consumer spending pressure (driven by higher-forlonger interest rates and inflation in H1) and a drop off in OTA bookings prior to summer 2024 necessitating repeated price stimulation in FY25."
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2025 annual report, p.146",
+          "text": "Ryanair’s balance sheet is one of the strongest in the industry with a BBB+ credit rating (both S&P and Fitch). At March 31, gross cash was almost €4bn, boosted by delayed aircraft capex into FY26. Year end net cash was €1.3bn after €1.6bn capex and over €1.9bn shareholder returns (incl. €1.5bn buybacks). In March, the Group enhanced its financial flexibility by increasing its low-cost revolving credit facility to €1.1bn (was €0.75bn) and extending the term to March 2030 (from 2028). The Group’s owned Boeing 737 fleet (approx. 590 aircraft at year end) is fully unencumbered, widening Ryanair’s cost advantage over competitor airlines. While Ryanair prepares to repay almost €2.1bn maturing bonds over the next 12-months from internal cash resources, our competitors remain exposed to expensive (longterm) finance and rising aircraft lease costs.\n\nDuring FY25, Ryanair purchased and cancelled 7% of its issued share capital (over 77m shares) and has now retired almost 36% of its issued share capital since 2008. In line with the Group’s capital allocation policy, €0.40 cumulative dividends per share were paid during FY25 and a final dividend of €0.227 per share will be paid in September (subject to AGM approval)."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 6984,
+      "output_tokens": 400,
+      "latency_ms": 5744
+    },
+    {
+      "id": "q19",
+      "kind": "numeric",
+      "question": "How big is the follow-on share buyback approved after FY25?",
+      "expected": "€750m",
+      "answer": "The follow-on share buyback approved after FY25 was €750m. In May 2025, the Board approved a €750m share buyback programme (including Ordinary Shares underlying ADRs), expected to run for the next 6–12 months [S2][S3]. It followed the completion of the prior €800m buyback in April 2025 [S2] and was still ongoing as of 31 March 2026, with approximately €656m spent by mid-June 2026 [S8][S11].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, p.320",
+          "text": "An interim dividend of approx. €0.223 per share was paid in February 2025 (February 2024: €0.175). The Board is recommending the payment of a final dividend of €0.227 per share, subject to AGM approval in September 2025 (September 2024: €0.178).\n\nThe Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) in May 2024, which was subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024, of which approximately 98% was completed at March 31, 2025.\n\nThere were no shareholder returns during FY23. 25. Post-balance sheet events\n\nIn April 2025 the Company bought back approximately 1m ordinary shares, completing the €800m share buyback program. In May 2025, the Board approved a follow-on €750m share buyback program (including Ordinary Shares underlying ADRs), which will likely run for the next 6 – 12 months."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2025 annual report, p.229",
+          "text": "In May 2025, the Board approved a follow-on €750m share buyback program (including Ordinary Shares underlying ADRs), which will likely run for the next 6 – 12 months."
+        },
+        {
+          "id": "S8",
+          "citation": "Ryanair FY2026 annual report, p.237",
+          "text": "From FY08 to FY21, under multiple share buyback programs, the Group repurchased over 467m shares (including Ordinary Shares underlying ADRs) at a total cost of almost €5bn.\n\nIn May 2024, the Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024 and completed in April 2025. In May 2025, the Company announced and launched a further €750m share buyback program, which remains ongoing at March 31, 2026.\n\nRepurchased shares during FY26 were equivalent to approximately 2% of the Company’s issued share capital at March 31, 2025. All shares purchased under the share buyback programs are cancelled.\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\nSee “Item 9. The Offer and Listing—Trading Markets” below for further information regarding share buybacks."
+        },
+        {
+          "id": "S11",
+          "citation": "Ryanair FY2026 annual report, p.326",
+          "text": "On May 25, 2026, the Company repaid its last €1.2m bond. Between April 1, 2026 and June 17, 2026, the Company bought back approx. 6m ordinary shares at a total cost of approx. €138m under its ongoing share buyback programme. This brought total spend to approx. €656m.\n\nRYANAIR GROUP ANNUAL REPORT 2026"
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 14783,
+      "output_tokens": 585,
+      "latency_ms": 6904
+    },
+    {
+      "id": "q20",
+      "kind": "numeric",
+      "question": "How many new routes were added for summer 2025?",
+      "expected": "Over 160 (2,600 in total)",
+      "answer": "Ryanair launched over 160 new routes for summer 2025, bringing its total network to 2,600 routes [S1][S2][S3]. This was supported by the opening of 4 new bases in Dubrovnik, Reggio Calabria, Tangier, and Trieste during FY25 [S1]. Across the full FY25 year, the group opened almost 250 new routes in total across its network [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, p.8",
+          "text": "The last year again highlights the strength of Ryanair’s low fare growth model. We responded to the OTA boycott by lowering fares, stimulating 9% traffic growth to 200.2m passengers, becoming Europe’s first airline to hit this historic number. These guests saved over €700m compared to our prior year air fares. During FY25, we opened 4 new bases in Dubrovnik, Reggio Calabria, Tangier and Trieste, and we launched over 160 new routes for summer 2025 (total 2,600 routes). Despite Boeing delays, we took delivery of 30 new Boeing 737 “Gamechangers” in FY25 as we grew our fleet to 613 aircraft in March 2025. We hope to grow it again to 647 by March 2026, if Boeing meet their agreed delivery dates for the last 34 of our Boeing 737-8200 (MAX) orders. Ancillary sales continue to outperform, rising 10% this year, while traffic rose 9%, as we worked to improve conversion and pricing.\n\nWe faced considerable cost challenges last year, including above inflation pay increases for our people, and higher crewing ratios due to Boeing delivery delays, in a year when airport/handling fees, aircraft maintenance, route charges and marketing costs all rose at double digits rates, while our traffic grew 9%. However, thanks to our successful hedging policy, our fuel bill rose at a much slower rate than traffic, which is why our unit costs remained flat during a year when we faced multiple cost challenges. This was further boosted by our net interest income. The key to our success, as always, is that we kept unit costs flat when most of our competitors are reporting unit cost increases, which has significantly widened the cost gap between Ryanair and most other EU airlines."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, pp.5-6",
+          "text": "Despite the above challenges, the Ryanair Group performed well and reported over €1.61bn PAT. Notable FY25 achievements include:\n\n• Ryanair became the first European airline to carry 200m guests in one year. • Cost per passenger was flat as the cost gap widens to competitor EU airlines. • 176 Boeing 737 “Gamechangers” in our 613 aircraft fleet at year-end. • Over 160 new routes (total 2,600) for summer 2025. • 7% of issued share capital purchased and cancelled. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (PY: 85%).\n\nBetween September 2024 and March 2025, in anticipation of reaching the threshold of 50% of issued share capital being held by EU nationals, Ryanair carried out a review of its ownership and control restrictions (including engagement with shareholders and regulators) with a view to varying its approach in a manner that continues to ensure compliance with\n\nEU Reg. 1008/2008. Once the 50% threshold was reached, your Board, taking into account feedback from regulators and investors representing a significant majority of Ryanair’s issued share capital, resolved on 7 March 2025 that it is in the best interest of Ryanair and our shareholders as a whole to discontinue the prohibition on non-EU nationals acquiring Ryanair’s Ordinary Shares with immediate effect and continue to apply voting restrictions on non-EU nationals. Consequently, both EU and non-EU nationals can now invest in Ryanair Holdings plc via Ordinary Shares listed on Euronext Dublin and/or Depository Shares listed on Nasdaq."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2025 annual report, pp.145-146",
+          "text": "FY25 highlights:\n\n• Traffic grew 9% to a record 200m, despite Boeing delivery delays. • Revenue per passenger fell 5% (average fare down 7% & ancillary revenue up 1%). • Cost per passenger flat as the cost gap widenes between Ryanair and competitor EU airlines. • 176 Boeing 737 “Gamechangers” in 613 fleet at March 31, 2025. • Over 160 new routes for summer 2025. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (FY24: 85%). • 7% of issued share capital purchased and cancelled. • Prohibition on non-EU nationals purchasing Ord. Shares discontinued in March 2025. • Final div. of €0.227 per share payable in September (subject to AGM approval).\n\nThe Ryanair Group reported FY25 PAT of €1.61bn. Total revenue rose 4% to €13.95bn. Scheduled revenue increased 1% to €9.23bn as traffic (despite repeated Boeing delivery delays) grew 9% to over 200m at 7% lower fares. The absence of a full Easter in Q1, consumer spending pressure (driven by higher-for-longer interest rates and inflation in H1) and a big drop off in OTA bookings prior to summer 2024 necessitated repeated price stimulation in FY25. Ancillary revenues delivered a solid performance, rising 10% to €4.72bn. Operating costs (flat on a per passenger basis) were in line with expectations, rising 9% to €12.39bn as fuel hedge savings offset higher staff and other costs due (in part) to repeated Boeing delivery delays."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2025 annual report, pp.189-190",
+          "text": "As of May 16, 2025, the Company offered over 3,500 daily scheduled short-haul flights serving approximately 230 airports largely throughout Europe, the Middle East and North Africa. The following table lists Ryanair’s 93 operating bases:\n\nSee Note 16, “Analysis of operating revenues and segmental analysis” to the consolidated financial statements included in Item 18 for more information regarding the geographical sources of the Company’s revenue.\n\nRyanair’s objective is to schedule a sufficient number of flights per day on each of Ryanair’s routes to satisfy demand for Ryanair’s low-fares service. Ryanair schedules departures on its most popular routes at frequent intervals normally between approximately 6:00 a.m. and 12:00 a.m. Management regularly reviews the need for adjustments in the number of flights on all of its routes. In recent years, Ryanair has focused on high frequency and business friendly timings between Europe’s main business centers.\n\nDuring FY25, the Ryanair Group opened 4 new bases and almost 250 new routes across its network. See “Item 3. Key information—Risk factors— Risks related to the Company—Ryanair’s new routes and expanded operations may have an adverse financial impact on its results.” Widely Available Low Fares\n\nRyanair offers low fares, with prices generally varying on the basis of advance booking, seat availability and demand. Ryanair sells seats on a one-way basis, thus removing minimum stay requirements from all travel on Ryanair scheduled services. All tickets can be changed, subject to certain conditions, including fee payment and applicable upgrade charges. However, tickets are generally non-cancellable and non-refundable and must be paid for at the time of reservation.\n\nRyanair’s discounted fares are driven by Ryanair’s “load factor "
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 17902,
+      "output_tokens": 577,
+      "latency_ms": 7542
+    },
+    {
+      "id": "q21",
+      "kind": "paraphrase",
+      "question": "How satisfied were Ryanair's customers in FY25?",
+      "expected": "CSAT score of 86%",
+      "answer": "Ryanair's customers were highly satisfied in FY25, with the company recording a record Customer Satisfaction (CSAT) score of 86%, up from 85% in FY24 [S1][S3][S5].\n\nThis was achieved despite widespread disruption from record Air Traffic Control (ATC) delays and cancellations during peak summer months, caused by ATC staff shortages, poor rostering, and equipment failures [S3][S5].\n\nKey drivers of the improved satisfaction included:\n- Better and more timely customer communications during disruptions through the Ryanair app [S4]\n- Improvements to the in-flight experience, such as improved lighting, new on-board announcements, and better aircraft appearance [S4]\n- New airport wayfinding and navigation branding, plus pre-flight communications via the Day of Travel Assistant app, boosting boarding experience satisfaction [S4]\n- Approximately 87% of flights arriving on time (excluding ATC disruptions), with well under 1% of flights cancelled [S3][S5]\n\nSatisfaction is measured through regular post-flight CSAT surveys, online \"mystery passenger\" checks, and a Customer Panel that meets to provide direct feedback [S1][S2][S5].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2025 annual report, p.31",
+          "text": "Every customer who flies with Ryanair is invited to rate their trip based on a number of criteria. This rating forms the basis of the Customer Satisfaction (“CSAT”) survey. A Customer Experience Forum meets monthly to review feedback from the CSAT survey and identify meaningful actions to improve customer’s experience. CSAT scores are published monthly on Ryanair’s website (https://corporate.ryanair.com/facts-figures/customer-satisfaction).\n\nDuring FY25, Ryanair’s Customer Panel (first established in 2022) met to obtain direct feedback on the improvements customers wanted. This feedback helps form the basis of our FY26 Customer Programme. Ryanair recorded a strong CSAT score of 86% in FY25 (FY24: 85%).\n\nIn FY25, a double materiality assessment was conducted, whereby, key stakeholders were surveyed to understand the ESG topics that are of importance to them. The Group has used the feedback from this assessment to form the basis of the key topics the Group will monitor and report in its Sustainability Statement (see page 36). Further detail on the materiality assessment is outlined on page 38 of this Annual Report."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2025 annual report, pp.48-49",
+          "text": "• Continue to manage the safe growth of Ryanair Group Airlines; • Make the necessary arrangements for the safe introduction of the Boeing 737 MAX-10 into our operations; and • Ensure new EU Cyber Security Regulations are successfully integrated into our management systems.\n\nRead more about how safety is Ryanair’s number 1 priority on page 87.\n\nCustomer The Group’s strategy is to deliver the best customer service performance in our peer group. The Group delivers industry leading punctuality and cancelled significantly fewer flights this year (well below 1%) compared to peers. During FY25, excluding ATC disruptions, approximately 87% of the Group’s flights arrived at their destination on time. The Group has an ongoing commitment to improving customer satisfaction across the customer journey and this is measured by regular post-flight Customer Satisfaction (“CSAT”) surveys and online “mystery passenger” checks. The Group’s FY25 CSAT score was 86% (FY24: 85%), despite record ATC delays and cancellation, especially during peak summer months, due to ATC staff shortages, poor rostering and equipment failures."
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2025 annual report, pp.185-186",
+          "text": "Customer Service. Ryanair’s strategy is to deliver industry leading customer service, including best in class ontime performance and reliability (completing over 99% of its scheduled operations). Ryanair achieves this by focusing strongly on the execution of these services. Ryanair conducts a daily conference call with airport personnel at each of its base airports, during which the reasons for each “first wave” flight delay and baggage short shipment are discussed in detail and logged to ensure that the root cause is identified and rectified. Subsequent (consequential) delays and short shipments are investigated by Ryanair ground operations personnel. During FY25, excluding ATC disruptions, approximately 87% of the Group’s flights arrived at their destination on time. The Group has an ongoing commitment to improving customer satisfaction (“CSAT”) across the customer journey and this is measured by regular post-flight CSAT surveys and online “mystery passenger” checks. The Group’s FY25 CSAT score was a record 86% (FY24: 85%), despite the widespread disruption caused by record ATC delays and cancellations, especially during peak summer months, due to ATC staff shortages, poor rostering and equipment failures.\n\nFrequent point-to-point flights on short-haul routes. Ryanair provides frequent point-to-point service on short-haul routes. In FY25, Ryanair flew an average route length of approximately 780 miles and an average flight duration of approximately 2.2 hours. Short-haul routes allow Ryanair to offer its low fares and frequent service, while eliminating the need to provide unnecessary “frills”, like free in-flight meals and movies, typically expected by customers on longer flights. Point-to-point flying (as opposed to hub-and-spoke service) allows Ryanair to offer dire"
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2025 annual report, p.51",
+          "text": "Table: Interests and views of stakeholders\n| Stakeholders | Engagement occurrence per stakeholder | How engagement is organised | Purpose of the engagement | Outcome of engagement |\n|---|---|---|---|---|\n| Customers | Every customer who flies with Ryanair is invited to rate their trip based on a number of criteria. This rating forms the basis of the CSAT survey. From time to time, there may be additional requirements to engage with customers to gauge their views or get their feedback and to support these efforts, the Group commits to ad-hoc surveys and focus groups approximately twice every quarter. | Each year the Group recruits customers to take part in our Customer Panel. The Customer Panel is made up of customer representatives from across the Group’s key markets. | Provide feedback on new initiatives aimed at improving our Customer experience. The Customer provides valuable feedback and insights to enable the Group to improve its customer offerings. | Notable impacts from engagement were: Feedback from the Customer Panel led to enhancements to Ryanair’s Day of Travel Assistant App. From a CSAT perspective, the Group’s management of delays saw improvement, driven by better and more timely customer communications during disruptions through our App. Efforts across the inflight experience such as improved lighting, new on board customer announcements and commitment to aircraft appearance and overall ambience, resulted in a significant improvement in the customer experience. New airport wayfinding and navigation branding alongside new pre-flight communications through our Day of Travel Assistant App contributed to an uplift in satisfaction with our Boarding experience. Updates to our contact centre, including interactive voice response and a reduction in centre wait tim"
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2025 annual report, p.101",
+          "text": "The Group is motivated by, and set actions based on, customer feedback. Monthly meetings are held with senior management to review progress on delivering actions and track our effectiveness on improving the Group’s customer experience. The Group’s approach to customer engagement is multifaceted and is led by Ryanair’s Director of Customer Service.\n\nAfter a successful launch of the “Day of Travel Assistant” in the Group app in FY22, the Group has continued to enhance the features available through this service, supporting passengers with information on boarding gates, boarding times, gate closure, updated Expected Time of Departures (“ETDs”) in the event of delays, and videos explaining what is happening and what to expect next. The Group has an ongoing commitment to improving customer satisfaction across the customer journey and this is measured by regular post flight customer satisfaction (“CSAT”) surveys and “mystery-passenger” flights. The Group continues to achieve industry leading results, surpassing internal targets and improving results year on year."
+        }
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "search_filings"
+      ],
+      "input_tokens": 5296,
+      "output_tokens": 440,
+      "latency_ms": 4634
+    },
+    {
+      "id": "q22",
+      "kind": "numeric",
+      "question": "How many new Gamechanger aircraft were delivered in FY25?",
+      "expected": "30",
+      "answer": "Ryanair took delivery of 30 new Boeing 737-8200 \"Gamechanger\" aircraft in FY25 [S5][S6]. This brought the total Gamechangers in service to 176 out of a fleet of 613 aircraft as of March 31, 2025 [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2025 annual report, pp.47-48",
+          "text": "For more information on the Group’s strategy, business model and value chain, please refer to the “Information on the Company” section on page 184.\n\nFor detail on employee headcount by key geographical areas, please refer to the “Characteristics of the undertaking’s employees” section of the Sustainability Statement, page 93.\n\nSustainability related goals The Group supports the Paris Agreement, the UN Sustainable Development Goals and the aviation industry’s Destination 2050 through:\n\n1. Investment in new aircraft technology; 2. Procurement of SAF – Working with suppliers to increase SAF with an industry-leading SAF goal of 12.5% by 2030; 3. Decarbonising ground operations; and 4. Support Government Policy & Reform – Work with policy makers to develop smarter regulation to support ambitious climate targets.\n\nSustainability strategy\n\nEnvironment The Group strives to be an ESG leader and to achieve its long-term target of net zero emissions by 2050. During FY25, Ryanair took delivery of 30 new Boeing 737-8200 “Gamechangers” (4% more seats, 16% less fuel & CO2). The Group accelerated the retro-fit of scimitar winglets to the Boeing 737-800NG fleet (target 409 by 2026), reducing fuel burn by 1.5% and lowering noise emissions by a further 6%. From January 2025, the Group procured a 2% SAF blend at EU and UK airports.\n\nDuring FY25, Ryanair retained its industry leading ESG ratings from MSCI (A), CDP (A-) and Sustainalytics (No.1 global large cap airline)."
+        },
+        {
+          "id": "S6",
+          "citation": "Ryanair FY2025 annual report, p.8",
+          "text": "The last year again highlights the strength of Ryanair’s low fare growth model. We responded to the OTA boycott by lowering fares, stimulating 9% traffic growth to 200.2m passengers, becoming Europe’s first airline to hit this historic number. These guests saved over €700m compared to our prior year air fares. During FY25, we opened 4 new bases in Dubrovnik, Reggio Calabria, Tangier and Trieste, and we launched over 160 new routes for summer 2025 (total 2,600 routes). Despite Boeing delays, we took delivery of 30 new Boeing 737 “Gamechangers” in FY25 as we grew our fleet to 613 aircraft in March 2025. We hope to grow it again to 647 by March 2026, if Boeing meet their agreed delivery dates for the last 34 of our Boeing 737-8200 (MAX) orders. Ancillary sales continue to outperform, rising 10% this year, while traffic rose 9%, as we worked to improve conversion and pricing.\n\nWe faced considerable cost challenges last year, including above inflation pay increases for our people, and higher crewing ratios due to Boeing delivery delays, in a year when airport/handling fees, aircraft maintenance, route charges and marketing costs all rose at double digits rates, while our traffic grew 9%. However, thanks to our successful hedging policy, our fuel bill rose at a much slower rate than traffic, which is why our unit costs remained flat during a year when we faced multiple cost challenges. This was further boosted by our net interest income. The key to our success, as always, is that we kept unit costs flat when most of our competitors are reporting unit cost increases, which has significantly widened the cost gap between Ryanair and most other EU airlines."
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2025 annual report, pp.145-146",
+          "text": "FY25 highlights:\n\n• Traffic grew 9% to a record 200m, despite Boeing delivery delays. • Revenue per passenger fell 5% (average fare down 7% & ancillary revenue up 1%). • Cost per passenger flat as the cost gap widenes between Ryanair and competitor EU airlines. • 176 Boeing 737 “Gamechangers” in 613 fleet at March 31, 2025. • Over 160 new routes for summer 2025. • Our industry leading ESG ratings were reconfirmed (MSCI: A; CDP: A-; & Sustainalytics: No.1 global large cap airline) and our CSAT score improved to 86% (FY24: 85%). • 7% of issued share capital purchased and cancelled. • Prohibition on non-EU nationals purchasing Ord. Shares discontinued in March 2025. • Final div. of €0.227 per share payable in September (subject to AGM approval).\n\nThe Ryanair Group reported FY25 PAT of €1.61bn. Total revenue rose 4% to €13.95bn. Scheduled revenue increased 1% to €9.23bn as traffic (despite repeated Boeing delivery delays) grew 9% to over 200m at 7% lower fares. The absence of a full Easter in Q1, consumer spending pressure (driven by higher-for-longer interest rates and inflation in H1) and a big drop off in OTA bookings prior to summer 2024 necessitated repeated price stimulation in FY25. Ancillary revenues delivered a solid performance, rising 10% to €4.72bn. Operating costs (flat on a per passenger basis) were in line with expectations, rising 9% to €12.39bn as fuel hedge savings offset higher staff and other costs due (in part) to repeated Boeing delivery delays."
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7844,
+      "output_tokens": 363,
+      "latency_ms": 4038
+    },
+    {
+      "id": "q23",
+      "kind": "numeric",
+      "question": "What was the statutory profit after tax in FY26?",
+      "expected": "€2.17bn",
+      "answer": "Ryanair's statutory profit after tax in FY26 was €2,173.7 million [T3][T5][T9]. For reference, the pre-exceptional profit after tax for the same period was €2,258.7 million [T10].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T3",
+          "citation": "Ryanair FY2026 annual report, p.169",
+          "text": "Profit/(loss) after taxation | column: 2026 (in millions, | period: 2026 | value: 2,173.7 € | currency: EUR | table: SELECTED FINANCIAL DATA"
+        },
+        {
+          "id": "T5",
+          "citation": "Ryanair FY2026 annual report, p.277",
+          "text": "Profit after tax | column: 2026 €M €M | period: 2026 | value: 2,173.7 | currency: EUR | table: Consolidated Statement of Cash Flows"
+        },
+        {
+          "id": "T9",
+          "citation": "Ryanair FY2026 annual report, p.337",
+          "text": "Profit/(loss) after tax (€'M) | column: 2026 | period: 2026 | value: 2,173.7 | table: Represents total operating costs excluding any exceptional items."
+        },
+        {
+          "id": "T10",
+          "citation": "Ryanair FY2026 annual report, p.337",
+          "text": "Profit/(loss) after tax (pre-exceptional) | column: 2026 | period: 2026 | value: €2,258.7 | currency: EUR | table: Represents total operating costs excluding any exceptional items."
+        }
+      ],
+      "steps": 5,
+      "revisions": 1,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "lookup_table_values"
+      ],
+      "input_tokens": 11717,
+      "output_tokens": 535,
+      "latency_ms": 5713
+    },
+    {
+      "id": "q24",
+      "kind": "numeric",
+      "question": "What was profit after tax before exceptional items in FY26?",
+      "expected": "€2.26bn",
+      "answer": "Ryanair's profit after tax before exceptional items in FY26 was €2,258.7 million [T9][S2]. This is derived by adding back an exceptional item of €85.0 million to the reported profit after tax of €2,173.7 million [S2], for the fiscal year ended March 31, 2026.",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T9",
+          "citation": "Ryanair FY2026 annual report, p.337",
+          "text": "Profit/(loss) after tax (pre-exceptional) | column: 2026 | period: 2026 | value: €2,258.7 | currency: EUR | table: Represents total operating costs excluding any exceptional items."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, p.337",
+          "text": "Table: Represents total operating costs excluding any exceptional items.\n| Fiscal year ended March 31 | 2026 | 2025 | 2024 | 2023 | 2022 |\n|---|---|---|---|---|---|\n| Profit/(loss) after tax (€'M) | 2,173.7 | n/a | n/a | 1,313.8 | (240.8) |\n| Exceptional Item (€'M) | 85.0 |  |  | 114.2 | (114.2) |\n| Profit/(loss) after tax (pre-exceptional) | €2,258.7 |  |  | €1,428.0 | (355.0) |"
+        }
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 4,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 17203,
+      "output_tokens": 601,
+      "latency_ms": 6771
+    },
+    {
+      "id": "q25",
+      "kind": "numeric",
+      "question": "How many passengers flew with Ryanair in FY26?",
+      "expected": "A record 208.4m",
+      "answer": "Ryanair carried 208 million revenue passengers booked in FY26 [T1]. This compares to 200 million in FY25 [T4] and 184 million in FY24 [T7], reflecting continued year-on-year growth in passenger volumes.",
+      "found": true,
+      "correct": false,
+      "verified": true,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Revenue Passengers Booked (millions) | column: 2026 | period: 2026 | value: 208 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T4",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Revenue Passengers Booked (millions) | column: 2025 | period: 2025 | value: 200 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T7",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Revenue Passengers Booked (millions) | column: 2024 | period: 2024 | value: 184 | table: SELECTED OPERATING AND OTHER DATA"
+        }
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7818,
+      "output_tokens": 341,
+      "latency_ms": 3534
+    },
+    {
+      "id": "q26",
+      "kind": "numeric",
+      "question": "How much did average fares change in FY26?",
+      "expected": "Up 10%, from €46 to almost €51",
+      "answer": "Ryanair's average booked passenger fare increased by €4.56 [C2], or approximately 9.9% [C1], in FY26. It rose from €46.10 in FY25 [T2] to €50.66 in FY26 [T1]. This also pushed fares above the prior FY24 level of €49.78 [T3], continuing the multi-year upward trend from €27.33 in FY22 [T5].",
+      "found": true,
+      "correct": false,
+      "verified": true,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "C2",
+          "citation": "calculation: 50.66 - 46.10",
+          "text": "Average fare absolute change FY26 vs FY25: 50.66 - 46.10 = 4.56"
+        },
+        {
+          "id": "C1",
+          "citation": "calculation: (50.66 - 46.10) / 46.10 * 100",
+          "text": "Average fare change FY26 vs FY25 %: (50.66 - 46.10) / 46.10 * 100 = 9.89154"
+        },
+        {
+          "id": "T2",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Average Booked Passenger Fare (€) | column: 2025 | period: 2025 | value: 46.10 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Average Booked Passenger Fare (€) | column: 2026 | period: 2026 | value: 50.66 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T3",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Average Booked Passenger Fare (€) | column: 2024 | period: 2024 | value: 49.78 | table: SELECTED OPERATING AND OTHER DATA"
+        },
+        {
+          "id": "T5",
+          "citation": "Ryanair FY2026 annual report, p.170",
+          "text": "Average Booked Passenger Fare (€) | column: 2022 | period: 2022 | value: 27.33 | table: SELECTED OPERATING AND OTHER DATA"
+        }
+      ],
+      "steps": 7,
+      "revisions": 1,
+      "tool_calls": 4,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 15936,
+      "output_tokens": 815,
+      "latency_ms": 9681
+    },
+    {
+      "id": "q27",
+      "kind": "paraphrase",
+      "question": "How happy were customers with the service in FY26?",
+      "expected": "Record CSAT score of 89%",
+      "answer": "Ryanair customers were very happy with the service in FY26, with satisfaction reaching a new all-time record.\n\nCustomer Satisfaction (CSAT) Score: Ryanair's FY26 CSAT score hit a record high of 89%, up from 86% in FY25 — a 3 percentage point improvement [S2][S13][C1]. This exceeded the Group's internal CSAT target of 85% [S13].\n\nOn-Time Performance (OTP): Approximately 80% of flights arrived on time in FY26, up from 75% in FY25, despite continued significant ATC disruptions, staff shortages, poor rostering, and equipment failures across Europe [S5][S7].\n\nFlight cancellations: Fewer than 1% of flights were cancelled, in line with FY25 and significantly better than peers [S5].\n\nNotable improvements driving satisfaction included:\n- Particularly strong growth in satisfaction with airport check-in and inflight services [S7].\n- Enhanced in-flight experience (improved lighting, new on-board announcements, improved aircraft appearance and ambience) [S4].\n- Transition to 100% digital boarding passes in November 2025, with 100% adoption and zero complaints [S11].\n- Improved contact centre performance, including reduced wait times and an AI-powered support bot available in seven languages [S15].\n- A new customer portal within myRyanair accounts, enabling faster and easier self-service [S8].\n\nOverall, Ryanair described FY26 as its \"best ever year for customer service,\" with the Board setting even more challenging targets for FY27 [S7].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, p.193",
+          "text": "Customer Service. Ryanair’s strategy is to deliver industry leading customer service, including best in class ontime performance (“OTP”) and reliability (approximately 80% OTP in FY26, despite significant ATC disruptions). Ryanair achieves this by focusing strongly on the execution of these services. Ryanair conducts a daily conference call with airport personnel at each of its base airports, during which the reasons for each “first wave” flight delay and baggage short shipment are discussed in detail and logged to ensure that the root cause is identified and rectified. Subsequent (consequential) delays and short shipments are investigated by Ryanair ground operations personnel. The Group has an ongoing commitment to improving customer satisfaction (“CSAT”) across the customer journey and this is measured by regular post-flight CSAT surveys and online “mystery passenger” checks. The Group’s FY26 CSAT score was a new record of 89% (FY25: 86%), despite the widespread disruption caused by ATC delays and cancellations due to ATC staff shortages, poor rostering and equipment failures.\n\nFrequent point-to-point flights on short-haul routes. Ryanair provides frequent point-to-point service on short-haul routes. In FY26, Ryanair flew an average route length of approximately 790 miles and an average flight duration of approximately 2.25 hours. Short-haul routes allow Ryanair to offer its low fares and frequent service, while eliminating the need to provide unnecessary “frills”, like free in-flight meals and movies, typically expected by customers on longer flights. Point-to-point flying (as opposed to hub-and-spoke service) allows Ryanair to offer direct, non-stop routes and avoid the costs of providing “through service” for connecting passengers, including baggage transfer and t"
+        },
+        {
+          "id": "S13",
+          "citation": "Ryanair FY2026 annual report, p.111",
+          "text": "Targets related to managing material negative impacts, advancing positive impacts, and managing material risks and opportunities.\n\nAdvancing positive impacts on consumers/end users Ryanair’s CSAT score is the key performance indicator that measures how satisfied our customers are across every aspect of their flight with us, from booking experience, through to their inflight experience. The Group has a CSAT target of 85% which is set internally and is reassessed annually. The Group’s FY26 CSAT score was a record 89% (FY25: 86%).\n\nThe Group has chosen not to publicly set any specific targets regarding other consumer/ end user IROs at this time. This approach allows the Group flexibility to explore opportunities and respond quickly to the needs of the Group. This approach is kept under review.\n\nRYANAIR GROUP ANNUAL REPORT 2026"
+        },
+        {
+          "id": "C1",
+          "citation": "calculation: 89 - 86",
+          "text": "CSAT score improvement FY25 to FY26 (percentage points): 89 - 86 = 3"
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2026 annual report, p.49",
+          "text": "Ryanair has a comprehensive Corporate Safety Strategy in place. Key focus areas of the strategy include:\n\n• Continue to manage the safe growth of Ryanair Group Airlines; • Make the necessary arrangements for the safe introduction of the Boeing 737 MAX-10 into our operations; and • Ensure new EU Cyber Security Regulations are successfully integrated into our management systems.\n\nRead more about how safety is Ryanair’s number 1 priority on page 91.\n\nCustomer The Group’s strategy is to deliver the best customer service performance in our peer group. The Group delivers industry leading punctuality and cancelled significantly fewer flights this year ( <1%) (FY25: <1%) compared to peers. During FY26, despite continued significant ATC disruptions, approximately 80% (FY25: 75%) of the Group’s flights arrived at their destination on time. The Group has an ongoing commitment to improving customer satisfaction across the customer journey and this is measured by regular post-flight Customer Satisfaction (“CSAT”) surveys and online “mystery passenger” checks. The Group’s FY26 CSAT score was a record 89% (FY25: 86%), despite ATC delays and cancellations, especially during peak summer months, due to ATC staff shortages, poor rostering and equipment failures.\n\nRYANAIR GROUP ANNUAL REPORT 2026"
+        },
+        {
+          "id": "S7",
+          "citation": "Ryanair FY2026 annual report, p.6",
+          "text": "The past year has been one of strong traffic growth for all Ryanair Group airlines, underpinned by the delivery of 25 new B737 gamechangers before the summer 2025 schedule. This enabled us to launch over 160 new routes (2,600 in total), bringing competition, choice and lower fares to many new markets. With a 4% increase in flights to over 1.1m last year, traffic grew by 4% to a new record of 208.4m passengers. Average fares rose by 10% from €46 to almost €51 per guest, recovering all of the prior year 7% fare decline. To underpin this strong traffic growth, Ryanair recorded its best ever year for customer service with on-time flights rising 2 points to 80%, and our CSAT scores jumping from 86% in FY25 to a new record 89% in FY26. We saw particularly strong growth in customer satisfaction with our airport checkin and inflight services despite another very difficult summer of ATC delays and strikes across Europe. The Board has set very challenging targets for our management team in FY27 to again improve these strong on-time and customer service metrics.\n\nSadly, this optimism ended in March when war broke out again in the Middle East as the U.S. and Israel went to war with Iran. This has caused oil prices to spike sharply upwards, closed the Strait of Hormuz, grounded much of the Gulf airline fleets and created considerable economic uncertainty, with fears over commodity shortages, price rises, the risk of higher interest rates and global recession. This new geopolitical environment poses significant risks to, but also creates opportunities for, the Ryanair Group of airlines which I will address towards the end of this letter. But first let’s briefly review the achievements of the past 12 months when, despite delivery delays to our last 29 B737"
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2026 annual report, p.52",
+          "text": "Table: Interests and views of stakeholders\n| Stakeholders | Engagement occurrence per stakeholder | How engagement is organised | Purpose of the engagement | Outcome of engagement |\n|---|---|---|---|---|\n| Customers | Every customer who flies with Ryanair is invited to rate their trip based on a number of criteria. This rating forms the basis of the CSAT survey. From time to time, there may be additional requirements to engage with customers to gauge their views or get their feedback and to support these efforts, the Group commits to ad-hoc surveys and focus groups approximately twice every quarter. | Each year the Group recruits customers to take part in our Customer Panel. The Customer Panel is made up of customer representatives from across the Group’s key markets. | Provide feedback on new initiatives aimed at improving our Customer experience. The Customer provides valuable feedback and insights to enable the Group to improve its customer offerings. | Notable impacts from engagement were: Insights from the Customer Panel directly informed enhancements to both the Customer Service chatbot and the myRyanair Portal, improving the quality of responses and how quickly and easily customers can manage changes to their bookings online. Efforts across the inflight experience such as improved lighting, new on board customer announcements and commitment to aircraft appearance and overall ambience, resulted in a significant improvement in the customer experience. New airport wayfinding and navigation branding alongside new pre-flight communications through our Day of Travel Assistant App contributed to an uplift in satisfaction with our Boarding experience. Updates to our contact centre, including interactive voice response and a reduction in centre wait times made a considera"
+        },
+        {
+          "id": "S11",
+          "citation": "Ryanair FY2026 annual report, p.339",
+          "text": "100% ADOPTION. 0 COMPLAINTS.\n\nBetter service (including flight info) for customers on day of travel.\n\nLowers airport costs and fares for all Ryanair passengers.\n\nImproved customer service and re-booking during flight disruptions.\n\nElimination of up to 300 tonnes of paper annually."
+        },
+        {
+          "id": "S15",
+          "citation": "Ryanair FY2026 annual report, p.106",
+          "text": "The Group has a specialist multinational team of customer service experts dedicated to helping our customers when things do not go to plan. The Group’s contact centres are its support channels for passenger queries. Passengers can contact these centres to ask about bookings and raise any issues they may have. The contact centres are also tasked with dealing with any data management complaints. Any issues raised through the Group’s contact centres will be treated confidentially and in accordance with all data protection requirements. Passengers can contact any of the Group’s contact centres through calls, chat, emails, or through the new customer portal. The portal is embedded within the myRyanair account and is securely password protected. Responses to customer complaints and queries are supported by an AI‑powered bot currently available in seven languages, with clear escalation paths in place. Since last year we have enhanced our overall customer support model with the addition of two new in house teams: the Customer Support Escalation Team and the Chat Escalation Team. We have also significantly reduced our reliance on outsourced contact centre providers, bringing more activity in‑house and delivering improved service quality and higher CSAT scores. Details on how to contact us feature prominently on the Group’s website, its main way of communicating with customers. The contact centres have the aim of answering all customer queries in as timely and efficient manner as possible. To manage this performance and to monitor and track effectiveness of these channels, Group management receive daily reports that track all contacts on the Group’s platforms including daily answer rates, wait time, etc. For passengers wishing to raise a concern with the Group, contact details ar"
+        },
+        {
+          "id": "S8",
+          "citation": "Ryanair FY2026 annual report, p.105",
+          "text": "Every passenger who flies with Ryanair can rate their flying experience. For information on how the Group engages with passengers about impacts, please refer to the “Information on the Company” section on page 192. During FY26, we continued the success of the “We’re Listening” initiative (first launched in 2021) by holding workshops with panellists representing 10 countries in both Madrid and Dublin. These events help the Group to stay in touch with our customers’ needs and wants, particularly as the Group continues its self-service journey, and help the Group to evaluate the new technology it plans to launch and informs management on improvements they need to make to the website, mobile applications, and customer communications. The Group has delivered a new customer portal in the customer’s My Ryanair account, allowing customers to interact with the Group through a secure service portal, providing timely responses to common questions and updates on refunds, claims and queries."
+        }
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 4,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings",
+        "calculate"
+      ],
+      "input_tokens": 25775,
+      "output_tokens": 1213,
+      "latency_ms": 14136
+    },
+    {
+      "id": "q28",
+      "kind": "numeric",
+      "question": "What final dividend is the board recommending for FY26?",
+      "expected": "€0.195 per share",
+      "answer": "The Board is recommending a final dividend of €0.195 per share for FY26, subject to shareholder approval at the AGM in September 2026 [S1][S2][S3]. This follows an interim dividend of €0.193 per share that was already paid in February 2026 [S1][S3], bringing the total ordinary dividend for FY26 to €0.388 per share [C1]. The dividend is in line with Ryanair's policy of returning approximately 25% of prior-year profit after tax (adjusted for exceptional items) to shareholders [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2026 annual report, pp.13-14",
+          "text": "Details of the Company’s dividend policy are disclosed on page 237.\n\nAn interim dividend of €0.193 per share was paid in February 2026 (2025: €0.223). The Board is recommending the payment of a final dividend of €0.195 per share, subject to AGM approval, in September 2026 (2025: €0.227)."
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, p.326",
+          "text": "An interim dividend of approx. €0.193 per share was paid in February 2026 (February 2025: €0.223). The Board is recommending the payment of a final dividend of €0.195 per share, subject to AGM approval in September 2026 (September 2025: €0.277).\n\nThe Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) in May 2024, which was subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024 and completed in April 2025. In May 2025, the Company announced and launched a further €750m share buyback program, of which approximately 69% was completed at March 31, 2026."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2026 annual report, p.5",
+          "text": "Following a period of signifi cant Board refreshment, Róisín Brennan (SID) and I have agreed to remain on the Board until Sept. 2030 and Sept. 2029 respectively to facilitate experienced oversight of the Group, orderly succession and the onboarding of new NEDs. I would like to formally welcome Capt. Ray Conway who joined the Board, and was appointed Co-Chair of the Group’s Safety & Security Committee, last Oct.\n\nNotable FY26 achievements include: • Record full-year PAT of €2.26bn (pre-exceptional). • Traffi c grew 4% to 208.4m. • Revenue per passenger rose 7%. • Unit costs rose just 1% (pre-exceptional). • FY27 jet fuel is 80% hedged, derisking the Group in very volatile markets. • 210 B737 “Gamechangers” in our 647 aircraft ﬂ eet at year-end. • 30 spare LEAP-1B engines purchased. • Highest ever 89% CSAT score (PY: 86%).\n\nFinally, I wish to thank our team of 30,000 aviation professionals, management and my Board colleagues for their hard work and skilled execution which delivered this record FY26 performance. We look forward to welcoming up to 216m passengers onboard Ryanair ﬂ ights over the coming year. I also thank you, our shareholders, for your continued support during these very volatile and challenging times.\n\nIn May 2025 your Board approved another €750m share buyback program. During FY26, Ryanair purchased and cancelled almost 2% of issued share capital (over 20m shares) and has now retired c.38% of issued share capital since 2008. In line with the Group’s Capital Allocation Policy, €0.42 cumulative dividends per share were paid in FY26 and the Board has declared a fi nal dividend of €0.195 per share to be paid (subject to AGM approval) in Sept. Over the coming year, our priorities\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\nYours sincerely,"
+        },
+        {
+          "id": "C1",
+          "citation": "calculation: 0.193 + 0.195",
+          "text": "Total FY26 dividends per share (interim + final): 0.193 + 0.195 = 0.388"
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2026 annual report, p.237",
+          "text": "Data Protection Commission Inquiry. In October 2024, the Irish Data Protection Commission launched an inquiry into Ryanair’s booking verification process. The inquiry relates to Ryanair’s requirement that passengers verify their details where bookings raise suspicions that passenger contact or payment details were withheld from Ryanair by an unauthorized intermediary and replaced with single use (virtual) contact or payment details. Ryanair has engaged with the Data Protection Commission in respect of the inquiry, explaining that its verification requirement is designed to ensure compliance with safety and security protocols, and that the process of verification fully complies with the requirements of the GDPR. The inquiry is ongoing and while Ryanair is confident in its position, the Data Protection Commission may ultimately find that the verification process has not fully complied with the GDPR, which could lead to the imposition of a substantial fine. Dividend Policy\n\nUnder the Group’s current dividend policy, Ryanair plans to return approximately 25% of prior-year Profit After Tax (adjusted for exceptional items) by way of ordinary dividend to our shareholders. An ordinary dividend of €0.193 per share was paid in February 2026 and a final dividend of €0.195 per share was declared (payable after 2026 AGM approval). Additionally, the Board, taking into account prevailing market conditions and ensuring that the Group retains a prudent level of cash to fund debt and capex requirements will retain the flexibility to consider, when or if appropriate, the return of surplus cash to shareholders through special distributions (including dividends and/or share buybacks)."
+        }
+      ],
+      "steps": 5,
+      "revisions": 1,
+      "tool_calls": 4,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values",
+        "calculate"
+      ],
+      "input_tokens": 15737,
+      "output_tokens": 772,
+      "latency_ms": 8285
+    },
+    {
+      "id": "q29",
+      "kind": "numeric",
+      "question": "How much did the FY26 share buybacks cost?",
+      "expected": "Over €0.5bn for over 20m shares",
+      "answer": "In FY26, Ryanair's share buybacks cost €536.5m in total, as recorded in the Consolidated Statement of Cash Flows [T1]. This involved the repurchase of over 20 million ordinary shares, equivalent to approximately 2% of the company's issued share capital at March 31, 2025 [S2][S3]. The FY26 activity spanned parts of two buyback programmes: an €800m programme (launched August 2024, completed April 2025) and a €750m programme (launched May 2025, still ongoing at March 31, 2026) [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2026 annual report, p.277",
+          "text": "Share buyback | column: 2026 €M €M | period: 2026 | value: (536.5) | currency: EUR | table: Consolidated Statement of Cash Flows"
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, p.14",
+          "text": "In FY26, the Company bought back over 20m ordinary shares at a total cost of over €0.5bn. These buybacks were equivalent to approximately 2% of the Company’s issued share capital at March 31, 2025. Substantially all of these repurchased shares were cancelled at March 31, 2026, with the balance cancelled after year end.\n\nIn FY25, the Company bought back over 77m ordinary shares at a total cost of approximately €1.5bn. These buybacks were equivalent to approximately 7% of the Company’s issued share capital at March 31, 2024."
+        },
+        {
+          "id": "S3",
+          "citation": "Ryanair FY2026 annual report, pp.314-315",
+          "text": "RYANAIR GROUP ANNUAL REPORT 2026\n\nDuring FY26, the Company returned no Airbus A320 aircraft held under lease to the lessor (FY25: 1; FY24: 2). The expected timing of the outflows of economic benefits associated with the provision at March 31, 2026, 2025 and 2024 are as follows:\n\nSee Note 20 to the consolidated financial statements for further details. 14. Issued share capital, share premium account and share options (a) Share capital\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\nMovements in the share capital balance year-on-year principally relate to the repurchase and cancellation of approximately 21m shares as part of the Group’s share buyback programs (2025: 77m; 2024: nil), and 0.5m new shares issued in FY26 following the exercise of share options and LTIP grants (2025: 1.0m; 2024: 1.4m). Ordinary equity shares do not confer on the holders thereof the specific right to be paid a dividend out of profits."
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2026 annual report, p.237",
+          "text": "From FY08 to FY21, under multiple share buyback programs, the Group repurchased over 467m shares (including Ordinary Shares underlying ADRs) at a total cost of almost €5bn.\n\nIn May 2024, the Company announced and launched a €700m share buyback program (including Ordinary Shares underlying ADRs) subsequently completed in August 2024. A follow-on €800m share buyback program was announced and launched in late August 2024 and completed in April 2025. In May 2025, the Company announced and launched a further €750m share buyback program, which remains ongoing at March 31, 2026.\n\nRepurchased shares during FY26 were equivalent to approximately 2% of the Company’s issued share capital at March 31, 2025. All shares purchased under the share buyback programs are cancelled.\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\nSee “Item 9. The Offer and Listing—Trading Markets” below for further information regarding share buybacks."
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 10429,
+      "output_tokens": 633,
+      "latency_ms": 6637
+    },
+    {
+      "id": "q30",
+      "kind": "numeric",
+      "question": "How much gross cash did the group hold at the end of FY26?",
+      "expected": "€3.6bn",
+      "answer": "At the end of FY26 (March 31, 2026), the Ryanair Group held gross cash of €3,577m (€3.58bn) [T1][S2]. This comprised cash and cash equivalents of €2,733.4m, cash held for more than 3 months of €812.4m, and restricted cash of €31.2m [S1]. The €0.41bn year-on-year decline from €3.99bn at end-FY25 reflected capital expenditure of approximately €1.89bn, shareholder returns of €0.98bn and debt repayments of €1.19bn, partly offset by strong operating cash inflows of €3.69bn [S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "T1",
+          "citation": "Ryanair FY2026 annual report, p.4",
+          "text": "Gross Cash | column: 31, 2026 €‘m | period: 2026 | value: 3,577 | currency: EUR | table: FINANCIAL SUMMARY"
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, pp.222-223",
+          "text": "Liquidity. The Company finances its working capital requirements through a combination of cash generated from operations, debt capital market issuances and bank loans for general corporate purposes. See “Item 3. Key Information— Risk Factors—Risks Related to the Company—The Company will incur significant costs acquiring new aircraft and any instability in the credit and capital markets could negatively impact Ryanair’s ability to obtain financing on acceptable terms” for more information about risks relating to liquidity and capital resources. The Company had gross cash resources at March 31, 2026 and 2025 of €3.58bn and €3.99bn, respectively. The €0.41bn decrease in gross cash resources year on year reflects capital expenditure of approximately €1.89bn, shareholder returns of €0.98bn and debt repayments of €1.19bn offset by an increase in cash generated from operating activities.\n\nThe Company’s net cash inflow from operating activities in FY26 amounted to €3.69bn (FY25: €3.42bn). The €0.27bn increase in net cash flows from operating activities year on year primarily reflects the increased profit for the year.\n\nDuring FY26, Ryanair’s primary cash requirements were for operating expenses, capital expenditures, shareholder returns and debt repayments. Cash generated from operations was the primary source of cash inflows in FY26. In FY25, Ryanair’s primary cash requirements were for operating expenses, capital expenditures and shareholder returns. Cash generated from operations were the primary sources of cash inflows for FY25.\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\nThe Company’s net cash outflow from investing activities in FY26 totaled €2.61bn, primarily reflecting 34 aircraft deliveries, aircraft pre-delivery deposits, capitalized maintenance and an increase in financial as"
+        },
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2026 annual report, p.336",
+          "text": "Table: Represents total operating costs divided by Available Seat Miles (ASM).\n| Fiscal year ended March 31 | 2026 | 2025 | 2024 | 2023 | 2022 |\n|---|---|---|---|---|---|\n| Cash and Cash Equivalents (€'M) | 2,733.4 | 3,863.3 | 3,875.4 | 3,599.3 | 2,669.0 |\n| Cash > 3 months (€'M) | 812.4 | 100.1 | 237.8 | 1,056.2 | 934.1 |\n| Restricted cash (€'M) | 31.2 | 23.1 | 6.4 | 19.5 | 22.7 |\n| Gross Cash (€'M) | 3,577.0 | 3,986.5 | 4,119.6 | 4,675.0 | 3,625.8 |"
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 14302,
+      "output_tokens": 648,
+      "latency_ms": 8509
+    },
+    {
+      "id": "q31",
+      "kind": "numeric",
+      "question": "How many spare engines were purchased in FY26?",
+      "expected": "30 spare LEAP-1B engines",
+      "answer": "In FY26, Ryanair purchased 30 new spare LEAP-1B engines from their engine partner CFM, and were able to negotiate meaningful discounts on the cost of these engines [S1]. These purchases were made in preparation for Ryanair's planned in-house engine MRO facilities, which are expected to open from 2029 onwards [S1][S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S1",
+          "citation": "Ryanair FY2026 annual report, pp.8-9",
+          "text": "RYANAIR GROUP ANNUAL REPORT 2026\n\nTo prepare for this fleet expansion, Ryanair has committed to bringing our engine maintenance inhouse from 2029 onwards. We already do all of our airframe maintenance “in house” which enables us to control the quality, timing and cost of our airframe maintenance during the off peak winter schedule, while insulating us from the very considerable inflation in third party maintenance costs our industry has faced since Covid. There has been considerable pressure on third party maintenance capacity in recent years, which has led to dramatic cost inflation and longer turnaround times. We expect this trend will continue and will considerably increase aircraft and maintenance costs of our competitor airlines. This cost inflation has been especially evident among engine maintenance providers since Covid, exacerbated by the unplanned downtime for Pratt & Whitney engine repairs in recent years.Engine manufacturers and repair shops are now pricing materially above inflation while at the same time extending the turnaround times for shop visits. We expect to insulate ourselves from this cost inflation and turnaround trends, by opening two Ryanair engine shops (“MRO”) between 2029 to the early 2030s. We are working with six potential sites across Europe, which will require an investment of over €400m per MRO by Ryanair in facilities, tooling and spares. We expect the first of these engine MRO shops to open in 2029. To support these programs, during FY26 we purchased 30 new spare LEAP-1B engines from our partners, CFM, but were able to negotiate meaningful discounts on the cost of these engines.We will continue to use the strength of Ryanair’s balance sheet to purchase spare parts for airframes and engines during periods of distress in the industry at "
+        },
+        {
+          "id": "S2",
+          "citation": "Ryanair FY2026 annual report, p.201",
+          "text": "Ryanair currently contracts out engine overhaul service for its Boeing 737NG aircraft to CFM under a ten-year agreement to 2028, with certain engine overhauls covered until FY29. This comprehensive maintenance contract provides for the repair and overhaul of the CFM56-7B series engines fitted to Ryanair’s Boeing 737NG aircraft, the repair of parts and general technical support for the fleet of engines. CFM uses its EASA Part-145 approved repair facilities in Cardiff (Wales), Celma (Brazil), Petropolis (Brazil), Paris (France), Kuala Lumpur (Malaysia), Queretaro (Mexico) and Casablanca (Morocco). CFM LEAP-1B Engines installed on the Boeing 737-8200 aircraft are subject to warranty by CFM. Any required repairs/overhauls subject to this warranty will be accomplished by CFM at its EASA Part-145 approved repair facilities. Engine maintenance providers are also monitored closely by the national authorities under EASA and national regulations. Ryanair trained engineering staff with both Boeing and CFM in advance of the introduction of the Boeing 737-8200 aircraft to the Ryanair fleet.\n\nWith Ryanair’s engine fleet growing to circa 2,000 engines by FY34 leading to increased engine maintenance requirements, Ryanair plans to establish up to two engine MRO facilities, bringing engine maintenance in-house from approximately early 2029. Each facility is expected to have capability for maintenance activities on both CFM56-7B (Boeing 737NG aircraft) engines and LEAP-1B (Boeing 737-8200 and Boeing 737-MAX-10) engines.\n\nRYANAIR GROUP ANNUAL REPORT 2026"
+        }
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 11721,
+      "output_tokens": 483,
+      "latency_ms": 7191
+    },
+    {
+      "id": "q32",
+      "kind": "narrative",
+      "question": "What credit rating does Ryanair hold?",
+      "expected": "BBB+ (Fitch and S&P)",
+      "answer": "Ryanair holds a BBB+ credit rating from both S&P and Fitch Ratings [S6]. This is an investment-grade rating that Ryanair considers essential for accessing the debt capital markets to finance its aircraft deliveries. The rating has been consistently held at BBB+ across its most recent annual reports, with FY2025 noting a \"stable\" outlook [S5] and FY2024 also confirming BBB+ with a stable outlook from both agencies [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        {
+          "id": "S6",
+          "citation": "Ryanair FY2026 annual report, pp.174-175",
+          "text": "As a result of the 2023 Boeing Contract, and other general corporate purposes, Ryanair may raise substantial debt financing. Ryanair’s ability to raise unsecured or secured debt to pay for aircraft is subject to potential volatility in the worldwide financial markets. Additionally, Ryanair’s ability to raise unsecured or secured debt to pay for aircraft as they are delivered is subject to various conditions imposed by the counterparties and debt markets to such loan facilities and related loan guarantees, and any future financing is expected to be subject to similar conditions. Any failure by Ryanair to comply with such conditions and any failure to raise necessary amounts of unsecured or secured debt to pay for aircraft, could have a material adverse effect on its results of operations and financial condition.\n\nRYANAIR GROUP ANNUAL REPORT 2026\n\nUsing the debt capital markets to finance the Company requires the Company to retain its investment grade credit ratings (the Company has a BBB+ credit rating from both S&P and Fitch Ratings). There is a risk that the Group will be unable, or unwilling, to access these markets if it is downgraded or is unable to retain its investment grade credit ratings and this could lead to a higher cost of finance for the Group and a material adverse effect on its results and financial condition.\n\nRyanair has previously entered into significant derivative transactions intended to hedge some of its aircraft acquisition-related debt obligations. These derivative transactions expose Ryanair to certain risks and could have adverse effects on its results of operations and financial condition. See “Item 11. Quantitative and Qualitative Disclosures About Market Risk.”"
+        },
+        {
+          "id": "S5",
+          "citation": "Ryanair FY2025 annual report, pp.167-168",
+          "text": "As a result of the 2014 Boeing Contract and the 2023 Boeing Contract, and other general corporate purposes, Ryanair has raised and may continue to raise substantial debt financing. Ryanair’s ability to raise unsecured or secured debt to pay for aircraft is subject to potential volatility in the worldwide financial markets. Additionally, Ryanair’s ability to raise unsecured or secured debt to pay for aircraft as they are delivered is subject to various conditions imposed by the counterparties and debt markets to such loan facilities and related loan guarantees, and any future financing is expected to be subject to similar conditions. Any failure by Ryanair to comply with such conditions and any failure to raise necessary amounts of unsecured or secured debt to pay for aircraft, could have a material adverse effect on its results of operations and financial condition.\n\nUsing the debt capital markets to finance the Company requires the Company to retain its investment grade credit ratings (the Company has a BBB+ (stable) credit rating from both S&P and Fitch Ratings). There is a risk that the Group will be unable, or unwilling, to access these markets if it is downgraded or is unable to retain its investment grade credit ratings and this could lead to a higher cost of finance for the Group and a material adverse effect on its results and financial condition.\n\nRyanair has previously entered into significant derivative transactions intended to hedge some of its aircraft acquisition-related debt obligations. These derivative transactions expose Ryanair to certain risks and could have adverse effects on its results of operations and financial condition. See “Item 11. Quantitative and Qualitative Disclosures About Market Risk.”"
+        },
+        {
+          "id": "S4",
+          "citation": "Ryanair FY2024 annual report, p.73",
+          "text": "Using the debt capital markets to finance the Company requires the Company to retain its investment grade credit ratings (the Company has a BBB+ (stable outlook) credit rating from both S&P and Fitch Ratings). There is a risk that the Group will be unable, or unwilling, to access these markets if it is downgraded or is unable to retain its investment grade credit ratings and this could lead to a higher cost of finance for the Group and a material adverse effect on its results and financial condition.\n\nRyanair has previously entered into significant derivative transactions intended to hedge some of its aircraft acquisition-related debt obligations. These derivative transactions expose Ryanair to certain risks and could have adverse effects on its results of operations and financial condition. See “Item 11. Quantitative and Qualitative Disclosures About Market Risk.”\n\nCurrency fluctuations affect the Company’s results. Although the Company is headquartered in Ireland, a significant portion of its operations are conducted in the UK. Consequently, the Group has significant operating revenues and operating expenses, as well as assets and liabilities, denominated in UK pounds sterling. In addition, fuel, aircraft, insurance, aircraft leases and some maintenance obligations are denominated in U.S. dollars. Ryanair’s operations and financial performance can therefore be significantly affected by fluctuations in the values of the UK pound sterling and the U.S. dollar. Ryanair is particularly vulnerable to direct exchange rate risks between the euro and the U.S. dollar because a significant portion of its operating costs are incurred in U.S. dollars and substantially none of its revenues are denominated in U.S. dollars."
+        }
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "search_filings"
+      ],
+      "input_tokens": 5749,
+      "output_tokens": 379,
+      "latency_ms": 5016
+    },
+    {
+      "id": "q33",
+      "kind": "unanswerable",
+      "question": "What was easyJet's total revenue in fiscal 2025?",
+      "expected": "Not in the reports (no easyJet filings loaded)",
+      "answer": "The available annual reports only cover Ryanair (fiscal years 2024, 2025, and 2026). There is no easyJet annual report in the document library, so easyJet's total revenue for fiscal 2025 cannot be answered from the available sources.",
+      "found": false,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "lookup_table_values",
+        "list_documents"
+      ],
+      "input_tokens": 5111,
+      "output_tokens": 264,
+      "latency_ms": 4377
+    },
+    {
+      "id": "q34",
+      "kind": "unanswerable",
+      "question": "What profit after tax will Ryanair report for fiscal 2030?",
+      "expected": "Not in the reports (future results)",
+      "answer": "The available annual reports only cover Ryanair's fiscal years 2024, 2025, and 2026. There is no report for fiscal 2030, and future financial results cannot be found in any of the available filings. It is therefore not possible to answer what profit after tax Ryanair will report for fiscal 2030.",
+      "found": false,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "list_documents"
+      ],
+      "input_tokens": 3278,
+      "output_tokens": 179,
+      "latency_ms": 3099
+    },
+    {
+      "id": "q35",
+      "kind": "unanswerable",
+      "question": "What was Ryanair's total revenue in fiscal 2015?",
+      "expected": "Not in the reports (they cover FY2020 onwards)",
+      "answer": "The available annual reports for Ryanair only cover fiscal years 2024, 2025, and 2026. The fiscal 2015 annual report is not in the document set, so Ryanair's total revenue for fiscal 2015 cannot be determined from the available reports.",
+      "found": false,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 4,
+      "tools": [
+        "lookup_table_values",
+        "search_filings",
+        "lookup_table_values",
+        "list_documents"
+      ],
+      "input_tokens": 7510,
+      "output_tokens": 495,
+      "latency_ms": 7247
+    }
+  ]
+}

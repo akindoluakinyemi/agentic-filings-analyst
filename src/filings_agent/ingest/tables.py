@@ -150,6 +150,15 @@ def normalise(raw_rows: list[list[str | None]]) -> CleanTable | None:
             periods = [None] + [year] * (width - 1)
             table_level = True
 
+    # "Percentage of revenue" tables only put % on the first row ("Total revenues | 100 %"),
+    # leaving "Staff costs | 11" looking like €11m. A row that is 100% in every value
+    # column marks the whole table as percentages.
+    hundred = re.compile(r"^100(?:\.0+)?\s?%$")
+    if any(
+        all(hundred.match(c) for c in r[1:] if c) and any(r[1:]) for r in data_rows
+    ):
+        units = [units[0]] + [u or "%" for u in units[1:]]
+
     # A unit in the row-label column header (e.g. "€m") applies to every value column.
     if units[0]:
         units = [units[0]] + [u or units[0] for u in units[1:]]

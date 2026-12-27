@@ -26,7 +26,7 @@ from .tables import normalise
 FILENAME_RE = re.compile(r"^(?P<company>[a-z0-9-]+)_(?P<year>\d{4})$")
 BOLD_FLAG = 1 << 4
 HEADING_MAX_WORDS = 12
-PARSER_VERSION = 2  # bump when parsing changes, so `ingest` re-processes old documents
+PARSER_VERSION = 3  # bump when parsing changes, so `ingest` re-processes old documents
 
 
 def doc_meta_from_path(path: Path, page_count: int) -> DocMeta:

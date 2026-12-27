@@ -22,7 +22,7 @@ import logging
 import re
 import statistics
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 import psycopg
@@ -46,6 +46,7 @@ class Question:
     answer: str
     evidence: list[str]
     pages: list[int]
+    answer_patterns: list[str] = field(default_factory=list)  # all must match the agent's answer
 
     def is_relevant(self, hit: Hit) -> bool:
         return (
@@ -55,9 +56,11 @@ class Question:
         )
 
 
-def load_golden(path: Path = GOLDEN) -> list[Question]:
+def load_golden(path: Path = GOLDEN, include_unanswerable: bool = False) -> list[Question]:
+    """Unanswerable questions test the agent's refusals; retrieval eval skips them."""
     with path.open() as f:
-        return [Question(**json.loads(line)) for line in f if line.strip()]
+        qs = [Question(**json.loads(line)) for line in f if line.strip()]
+    return qs if include_unanswerable else [q for q in qs if q.kind != "unanswerable"]
 
 
 def answerable(conn: psycopg.Connection, questions: list[Question]) -> list[Question]:

@@ -1,0 +1,1057 @@
+{
+  "model": "eu.anthropic.claude-sonnet-4-6",
+  "summary": {
+    "n": 35,
+    "accuracy": 0.8857142857142857,
+    "grounded": 0.8285714285714286,
+    "answerable_accuracy": 0.875,
+    "verified_rate": 0.9375,
+    "false_refusals": 0,
+    "unanswerable_declined": "3/3",
+    "mean_steps": 3.6285714285714286,
+    "mean_tool_calls": 2.7142857142857144,
+    "revisions": 6,
+    "p50_s": 5.957,
+    "p95_s": 13.405,
+    "tokens_in_per_q": 11025.828571428572,
+    "tokens_out_per_q": 557.5428571428571,
+    "by_kind": {
+      "narrative": "5/5",
+      "numeric": "19/23",
+      "paraphrase": "4/4",
+      "unanswerable": "3/3"
+    },
+    "usd_per_q": 0.045584691428571425,
+    "usd_total": 1.5954641999999999
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "kind": "numeric",
+      "question": "What was Ryanair's profit after tax for fiscal year 2024?",
+      "expected": "€1.92bn",
+      "answer": "Ryanair's profit after tax for fiscal year 2024 was €1,917.1 million [T1][T3], which represented 14% of total revenues [T2]. In US dollar terms, this equated to approximately $2,068.7 million [T7].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.68",
+        "Ryanair FY2024 annual report, p.177",
+        "Ryanair FY2024 annual report, p.119",
+        "Ryanair FY2024 annual report, p.68"
+      ],
+      "steps": 4,
+      "revisions": 1,
+      "tool_calls": 1,
+      "tools": [
+        "lookup_table_values"
+      ],
+      "input_tokens": 8832,
+      "output_tokens": 481,
+      "latency_ms": 6762
+    },
+    {
+      "id": "q02",
+      "kind": "narrative",
+      "question": "Why did Ryanair miss its 185 million passenger target in FY24?",
+      "expected": "Boeing delivery delays cut traffic to 183.7m",
+      "answer": "Ryanair missed its 185 million passenger target in FY24 primarily due to **Boeing aircraft delivery delays**, finishing with 183.7 million passengers instead — a shortfall of 1.3 million [S1][S9][C1].\n\n**Key details:**\n\n1. **Boeing delivery delays were the root cause.** Ryanair acknowledges directly that \"FY24 traffic was also impacted by delivery delays\" from Boeing [S1][S9]. In FY24, the company took delivery of 48 Boeing 737-8200 \"Gamechanger\" aircraft [S4], but the delays meant it did not receive the full fleet needed to operate at the planned capacity to hit 185 million passengers.\n\n2. **The shortfall was 1.3 million passengers.** Ryanair delivered 183.7 million passengers against its original target of 185 million [S1][S9] — a gap of 1.3 million [C1].\n\n3. **Softer Q3 fares and load factors also weighed on performance.** Traffic in Q3 was weaker following the sudden removal of Ryanair flights from many Online Travel Agency (OTA) \"pirate\" websites in early December 2023, which resulted in softer-than-expected Q3 fares and load factors [S4].\n\n4. **The Boeing delays had a knock-on effect into FY25 as well.** The same delivery issues left Ryanair approximately 20 aircraft short for peak Summer 2024, forcing it to cut its FY25 traffic target from 205 million to 200 million passengers [S1][S9].\n\nDespite missing the target, Ryanair still grew traffic by 9% year-over-year (from 169 million in FY23 to 183.7 million in FY24) [S2][S4] and reported a record profit after tax of €1.92 billion (up 34%) [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.8",
+        "Ryanair FY2024 annual report, p.8",
+        "calculation: 185 - 183.7",
+        "Ryanair FY2024 annual report, p.52",
+        "Ryanair FY2024 annual report, p.69"
+      ],
+      "steps": 4,
+      "revisions": 1,
+      "tool_calls": 3,
+      "tools": [
+        "search_filings",
+        "search_filings",
+        "calculate"
+      ],
+      "input_tokens": 21459,
+      "output_tokens": 1315,
+      "latency_ms": 13405
+    },
+    {
+      "id": "q03",
+      "kind": "numeric",
+      "question": "How many Gamechanger aircraft did Ryanair take delivery of in FY24?",
+      "expected": "48 Boeing 737-8200s",
+      "answer": "Ryanair took delivery of 48 Boeing 737-8200 \"Gamechanger\" aircraft in FY24 [S1][S3][S5]. This brought the total Gamechanger fleet to 146 aircraft at year end [S3][S5]. Despite these deliveries, Boeing's delays left Ryanair approximately 20 aircraft short for peak Summer 2024, which impacted the group's traffic targets [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.8",
+        "Ryanair FY2024 annual report, p.39",
+        "Ryanair FY2024 annual report, p.39"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 9517,
+      "output_tokens": 485,
+      "latency_ms": 6308
+    },
+    {
+      "id": "q04",
+      "kind": "numeric",
+      "question": "What share of its flights does the group aim to power with sustainable aviation fuel by 2030?",
+      "expected": "12.5%",
+      "answer": "Ryanair Group aims to power **12.5% of its flights with Sustainable Aviation Fuel (SAF) by 2030** [S4][S5]. This is described as an industry-leading SAF goal [S3], and the Group expects this level of SAF use to deliver an effective reduction in carbon intensity of 13.5% compared to a 2023 baseline [S1][S2]. As of the FY2024 report, Ryanair had already secured access to 80% of this 2030 SAF goal through agreements with suppliers including Shell and Enilive [S6].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.206",
+        "Ryanair FY2025 annual report, p.198",
+        "Ryanair FY2026 annual report, pp.48-49",
+        "Ryanair FY2025 annual report, p.73",
+        "Ryanair FY2026 annual report, p.76",
+        "Ryanair FY2024 annual report, pp.39-40"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 7400,
+      "output_tokens": 349,
+      "latency_ms": 4411
+    },
+    {
+      "id": "q05",
+      "kind": "numeric",
+      "question": "How large was the share buyback the board approved in May 2024?",
+      "expected": "€700m",
+      "answer": "In May 2024, Ryanair's Board approved a €700m share buyback programme, which commenced on May 21, 2024 [S2]. When complete, this buyback would increase total funds returned by Ryanair to shareholders since 2008 to over €7.8bn [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.15",
+        "Ryanair FY2024 annual report, p.5"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 11084,
+      "output_tokens": 421,
+      "latency_ms": 4708
+    },
+    {
+      "id": "q06",
+      "kind": "paraphrase",
+      "question": "How many people worked for Ryanair at the end of fiscal 2024?",
+      "expected": "27,076 team members",
+      "answer": "At the end of fiscal year 2024, Ryanair employed over 27,000 people. The company recruited more than 4,000 new team members during the year across its five Group airlines, increasing the Group's year-end headcount to over 27,000 highly skilled, well-paid aviation professionals [S1][S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, pp.40-41",
+        "Ryanair FY2024 annual report, pp.9-10"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 9492,
+      "output_tokens": 400,
+      "latency_ms": 3962
+    },
+    {
+      "id": "q07",
+      "kind": "numeric",
+      "question": "By how much did ancillary revenue grow in fiscal 2024?",
+      "expected": "12%, to €4.30bn",
+      "answer": "Ryanair's ancillary revenue grew by **€453.8 million (~11.8%)** in fiscal year 2024. It rose from €3,844.9M in FY2023 [T4] to €4,298.7M in FY2024 [T2], representing an increase of €453.8M [C2] or approximately 11.8% year-over-year [C1]. Ancillary revenues represented 32% of total revenues in FY2024, compared to 36% in FY2023 [T1][T3].",
+      "found": true,
+      "correct": false,
+      "verified": true,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.174",
+        "Ryanair FY2024 annual report, p.174",
+        "calculation: 4298.7 - 3844.9",
+        "calculation: (4298.7 - 3844.9) / 3844.9 * 100",
+        "Ryanair FY2024 annual report, p.119",
+        "Ryanair FY2024 annual report, p.119"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 8070,
+      "output_tokens": 649,
+      "latency_ms": 7139
+    },
+    {
+      "id": "q08",
+      "kind": "numeric",
+      "question": "What was the average fare in FY2024?",
+      "expected": "c.€49.80",
+      "answer": "Ryanair's average booked passenger fare in FY2024 was €49.78 [T1].",
+      "found": true,
+      "correct": false,
+      "verified": true,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.69"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7152,
+      "output_tokens": 346,
+      "latency_ms": 5016
+    },
+    {
+      "id": "q09",
+      "kind": "paraphrase",
+      "question": "How did the airline's carbon emissions per passenger kilometre change in FY24?",
+      "expected": "Improved to 65g CO2 per pax/km from 66g",
+      "answer": "In FY24, Ryanair's carbon intensity improved to **65g CO₂ per passenger/km**, down from **66g CO₂ per passenger/km** in FY23 [S2] — a reduction of 1g (approximately **1.5%**) [C1][C2].\n\nKey drivers of this improvement included:\n- **Delivery of 48 new Boeing 737-8200 \"Gamechanger\" aircraft**, bringing the total Gamechanger fleet to 146 at year-end [S2].\n- **Split scimitar winglet retrofits** on 25% of the owned Boeing 737-800NG fleet, reducing fuel burn and carbon emissions by approximately 1.5% per aircraft [S2].\n- **High load factors of 94%** in FY24, which reduce per-passenger/km emissions [S4].\n\nThis was achieved despite continued ATC disruptions, including a record number of French ATC strikes during the year [S2].",
+      "found": true,
+      "correct": true,
+      "verified": false,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [
+        "figures not found in the cited evidence: 80"
+      ],
+      "sources": [
+        "Ryanair FY2024 annual report, p.39",
+        "calculation: 65 - 66",
+        "calculation: (65 - 66) / 66 * 100",
+        "Ryanair FY2024 annual report, p.114"
+      ],
+      "steps": 5,
+      "revisions": 1,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 17009,
+      "output_tokens": 997,
+      "latency_ms": 9373
+    },
+    {
+      "id": "q10",
+      "kind": "narrative",
+      "question": "Which firm audits the group's financial statements?",
+      "expected": "PricewaterhouseCoopers (PwC)",
+      "answer": "Ryanair's group financial statements are audited by **PricewaterhouseCoopers (\"PwC\")**, based in Dublin, Ireland (PCAOB Auditor Firm ID: 01366) [S7]. PwC was appointed as independent auditor in FY23 and continued in office for FY25 in accordance with Section 383(2) of the Irish Companies Act 2014 [S9]. The Audit Committee evaluated PwC's work for FY25 and was satisfied with their effectiveness, objectivity, and independence [S12].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.251",
+        "Ryanair FY2025 annual report, p.15",
+        "Ryanair FY2025 annual report, p.27"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 13572,
+      "output_tokens": 454,
+      "latency_ms": 6061
+    },
+    {
+      "id": "q11",
+      "kind": "narrative",
+      "question": "How many days of air traffic control strikes disrupted flights during FY24?",
+      "expected": "Over 60 days",
+      "answer": "During Ryanair's FY24, the company suffered **over 60 days** of air traffic control (ATC) strikes — predominantly French ATC strikes — which caused thousands of flight cancellations and delays for millions of passengers [S3]. Despite these \"unprecedented ATC disruptions,\" approximately 87% of the Group's flights still arrived on time [S1]. Ryanair has repeatedly called on the EU Commission to require France to protect 100% of overflights during national ATC strikes, as Spain, Italy, and Greece already do [S3].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2024 annual report, p.8",
+        "Ryanair FY2024 annual report, p.41"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 7028,
+      "output_tokens": 393,
+      "latency_ms": 5071
+    },
+    {
+      "id": "q12",
+      "kind": "narrative",
+      "question": "What does the MAX-10 aircraft order mean for long-term passenger growth?",
+      "expected": "300 MAX-10s underpin growth to 300m passengers a year by FY34",
+      "answer": "## Ryanair's Boeing 737 MAX-10 Order and Long-Term Passenger Growth\n\n### The Order at a Glance\nIn May 2023, Ryanair signed a purchase agreement with Boeing for up to **300 Boeing 737 MAX-10 aircraft** — 150 firm orders and 150 subject to option — for delivery between **2027 and 2033** [S3][S4]. The deal was approved by shareholders at the September 2023 AGM [S4].\n\n---\n\n### The Passenger Growth Target\nThe MAX-10 order is the cornerstone of Ryanair's ambition to grow from **208 million passengers in FY26** [T1] to **over 300 million passengers by FY34** — an increase of ~92 million passengers [C1], or approximately **+44%** growth over the period [C2].\n\nRyanair's reports outline a phased growth profile:\n- **FY27–FY29 (early phase):** Only ~**15 aircraft per annum** will be delivered, so passenger growth in these years will be more modest and will require some adjustment to near-term targets [S1].\n- **FY30 onwards (ramp-up phase):** Deliveries accelerate to up to **50 aircraft annually**, enabling traffic growth of approximately **15 million guests per year**, putting Ryanair on track for the 300 million target [S1].\n\n---\n\n### Why the MAX-10 Enables This Growth\n1. **More seats per aircraft:** The MAX-10 carries **228 seats**, which is **20% more** than the current Boeing 737-800s, meaning each flight carries significantly more passengers [S4][S6].\n2. **Lower unit costs → lower fares → more demand:** The 20% fuel efficiency improvement and economies of scale in staffing, maintenance and airports are intended to be passed on as lower fares to stimulate and fill those extra **39 seats per flight** [S1][S6].\n3. **Fleet expansion net of replacements:** Up to **50% of the order will replace older aircraft** (including lease handbacks), while the remaining ~50% adds net new capacity to drive disciplined traffic growth [S4][S5].\n4. **Job creation:** The phased deliveries are expected to create approximately **10,000 new high-paid jobs** for pilots, cabin crew and engineers [S7].\n\n---\n\n### Fleet Size Implications\nRyanair expects to reach approximately **800 narrow-body aircraft** in its fleet after all MAX-10 deliveries are completed, compared to **647 aircraft** at March 31, 2026, allowing for expected disposals of ~**150 older aircraft** [S3].\n\n---\n\n### Key Risk\nRyanair explicitly flags that the entire plan is contingent on the **FAA and EASA certifying the MAX-10**, which Boeing hoped to achieve before the end of 2025 [S6][S7]. Delays in certification or delivery could materially affect Ryanair's growth plans, and there is no guarantee that passenger traffic will grow in line with the expanded fleet capacity [S2][S3].\n\nIn summary, the MAX-10 order is the single most important driver of Ryanair's long-term passenger growth strategy, providing the seat capacity, cost efficiency and pricing power needed to grow passenger volumes by approximately 44% [C2] — from 208 million today [T1] to over 300 million by FY34 [S1].",
+      "found": true,
+      "correct": true,
+      "verified": false,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [
+        "figures not found in the cited evidence: 80"
+      ],
+      "sources": [
+        "Ryanair FY2026 annual report, p.174",
+        "Ryanair FY2026 annual report, p.215",
+        "Ryanair FY2026 annual report, p.170",
+        "calculation: 300 - 208",
+        "calculation: (300 - 208) / 208 * 100",
+        "Ryanair FY2026 annual report, p.8",
+        "Ryanair FY2025 annual report, p.9",
+        "Ryanair FY2025 annual report, p.207",
+        "Ryanair FY2025 annual report, p.168",
+        "Ryanair FY2026 annual report, pp.175-176"
+      ],
+      "steps": 7,
+      "revisions": 1,
+      "tool_calls": 6,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 43566,
+      "output_tokens": 2210,
+      "latency_ms": 20741
+    },
+    {
+      "id": "q13",
+      "kind": "numeric",
+      "question": "What was Ryanair's profit after tax in FY25?",
+      "expected": "€1.61bn",
+      "answer": "Ryanair's profit after tax in FY25 (year ended 31 March 2025) was €1,612 million [T1], representing a net profit margin of 12% of revenues [T2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.4",
+        "Ryanair FY2025 annual report, p.212"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "lookup_table_values"
+      ],
+      "input_tokens": 5999,
+      "output_tokens": 282,
+      "latency_ms": 4259
+    },
+    {
+      "id": "q14",
+      "kind": "numeric",
+      "question": "How many passengers did Ryanair carry in FY25?",
+      "expected": "A record 200m",
+      "answer": "Ryanair carried 200 million revenue passengers booked in FY25 [T1]. This was up from 184 million in FY24 [T4], continuing the airline's strong post-pandemic growth trajectory.",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.163",
+        "Ryanair FY2025 annual report, p.163"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "lookup_table_values"
+      ],
+      "input_tokens": 7421,
+      "output_tokens": 270,
+      "latency_ms": 4677
+    },
+    {
+      "id": "q15",
+      "kind": "numeric",
+      "question": "By how much did average fares fall in fiscal 2025?",
+      "expected": "7%",
+      "answer": "Ryanair's average booked passenger fare fell by €3.68, or approximately 7.4%, in fiscal 2025. The fare declined from €49.78 in FY2024 [T2] to €46.10 in FY2025 [T1], a drop of €3.68 [C1], representing a 7.4% decrease [C2].",
+      "found": true,
+      "correct": false,
+      "verified": true,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.163",
+        "Ryanair FY2025 annual report, p.163",
+        "calculation: 46.10 - 49.78",
+        "calculation: (46.10 - 49.78) / 49.78 * 100"
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 4,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 10630,
+      "output_tokens": 633,
+      "latency_ms": 9029
+    },
+    {
+      "id": "q16",
+      "kind": "numeric",
+      "question": "How many aircraft were in the fleet at the end of March 2025?",
+      "expected": "613",
+      "answer": "At the end of March 2025, Ryanair had **613 aircraft** in its operating fleet. This includes 27 leased aircraft (26 leased Airbus A320s in the Lauda Europe fleet and 1 leased Boeing 737 in the Ryanair DAC fleet) [S2][S6], and 176 of the 613 aircraft were Boeing 737 \"Gamechangers\" [S5]. The closing fleet of 613 compares to an opening fleet of 584 at the start of FY2025 [T2][T1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.168",
+        "Ryanair FY2025 annual report, p.216",
+        "Ryanair FY2025 annual report, pp.5-6",
+        "Ryanair FY2025 annual report, p.215",
+        "Ryanair FY2025 annual report, p.215"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 7597,
+      "output_tokens": 456,
+      "latency_ms": 6326
+    },
+    {
+      "id": "q17",
+      "kind": "numeric",
+      "question": "What proportion of issued share capital was repurchased and cancelled in FY25?",
+      "expected": "7% (over 77m shares)",
+      "answer": "In Ryanair's FY25, approximately **7%** of the Company's issued share capital was repurchased and cancelled. Specifically, the Company bought back over **77 million ordinary shares** at a total cost of approximately **€1.5bn** under two successive buyback programmes (a €700m programme completed in August 2024 and a follow-on €800m programme launched shortly after). These repurchased shares were equivalent to approximately 7% of the Company's issued share capital as at 31 March 2024 [S1][S3]. Substantially all of the repurchased shares were cancelled by 31 March 2025, with the remainder cancelled after year-end [S3].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.229",
+        "Ryanair FY2025 annual report, p.14"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7318,
+      "output_tokens": 484,
+      "latency_ms": 6621
+    },
+    {
+      "id": "q18",
+      "kind": "numeric",
+      "question": "What final dividend per share was declared for FY25?",
+      "expected": "€0.227 per share",
+      "answer": "Ryanair's Board declared a **final dividend of €0.227 per share** for FY25, subject to AGM approval in September 2025 [S2][S3][S4]. This was in addition to an interim dividend of €0.223 per share paid in February 2025, bringing the total ordinary dividend to €0.40 per share for the full year [S1][S5].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.229",
+        "Ryanair FY2025 annual report, p.320",
+        "Ryanair FY2025 annual report, p.14",
+        "Ryanair FY2025 annual report, p.5",
+        "Ryanair FY2025 annual report, p.146"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 6935,
+      "output_tokens": 424,
+      "latency_ms": 5957
+    },
+    {
+      "id": "q19",
+      "kind": "numeric",
+      "question": "How big is the follow-on share buyback approved after FY25?",
+      "expected": "€750m",
+      "answer": "The follow-on share buyback approved after FY25 (i.e., after the year ended 31 March 2025) was **€750 million**. In May 2025, the Board approved a €750m share buyback programme (including Ordinary Shares underlying ADRs), expected to run for the next 6–12 months [S2][S3][S10]. This followed the completion of the previous €800m buyback programme, which was fully completed in April 2025 [S2][S10].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.320",
+        "Ryanair FY2025 annual report, p.229",
+        "Ryanair FY2026 annual report, p.237"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 8862,
+      "output_tokens": 422,
+      "latency_ms": 6092
+    },
+    {
+      "id": "q20",
+      "kind": "numeric",
+      "question": "How many new routes were added for summer 2025?",
+      "expected": "Over 160 (2,600 in total)",
+      "answer": "Ryanair launched over 160 new routes for summer 2025, bringing its total network to 2,600 routes [S1][S2][S3]. This was achieved despite repeated Boeing delivery delays, with 30 new Boeing 737 \"Gamechangers\" delivered during FY25, growing the fleet to 613 aircraft by March 2025 [S1]. The expansion also included the opening of 4 new bases in Dubrovnik, Reggio Calabria, Tangier, and Trieste during the same period [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.8",
+        "Ryanair FY2025 annual report, pp.5-6",
+        "Ryanair FY2025 annual report, pp.145-146"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 17747,
+      "output_tokens": 563,
+      "latency_ms": 6689
+    },
+    {
+      "id": "q21",
+      "kind": "paraphrase",
+      "question": "How satisfied were Ryanair's customers in FY25?",
+      "expected": "CSAT score of 86%",
+      "answer": "Ryanair's customers were highly satisfied in FY25, with the company recording a **record CSAT (Customer Satisfaction) score of 86%**, up from 85% in FY24 [S1][S3][S5]. This exceeded the Group's internal CSAT target of 85% [S12].\n\nNotably, this strong result was achieved **despite record ATC (Air Traffic Control) delays and cancellations**, particularly during peak summer months, caused by ATC staff shortages, poor rostering, and equipment failures [S3][S5].\n\nKey factors that contributed to improved satisfaction included [S4]:\n- **Better delay management**: More timely customer communications during disruptions through the Group's app.\n- **Inflight experience**: Improved lighting, new on-board announcements, and enhanced aircraft appearance and ambience.\n- **Boarding experience**: New airport wayfinding/navigation branding and pre-flight communications via the Day of Travel Assistant app.\n- **Contact centre improvements**: Interactive voice response upgrades and reduced wait times.\n\nCustomer satisfaction is measured through regular post-flight CSAT surveys, online \"mystery passenger\" checks, and a quarterly Net Promoter Score (NPS) survey [S2][S10]. The result was described by Ryanair's CEO as a \"record\" in the context of the company carrying 200 million guests in FY25 [S6].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, p.31",
+        "Ryanair FY2025 annual report, pp.48-49",
+        "Ryanair FY2025 annual report, pp.185-186",
+        "Ryanair FY2025 annual report, p.107",
+        "Ryanair FY2025 annual report, p.51",
+        "Ryanair FY2025 annual report, p.101",
+        "Ryanair FY2025 annual report, pp.101-102",
+        "Ryanair FY2025 annual report, p.10"
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "search_filings",
+        "search_filings"
+      ],
+      "input_tokens": 7028,
+      "output_tokens": 576,
+      "latency_ms": 5989
+    },
+    {
+      "id": "q22",
+      "kind": "numeric",
+      "question": "How many new Gamechanger aircraft were delivered in FY25?",
+      "expected": "30",
+      "answer": "Ryanair took delivery of **30 new Boeing 737-8200 \"Gamechanger\" aircraft** in FY25 [S5][S6]. Despite repeated Boeing delivery delays, this brought the total Gamechanger count to 176 aircraft within a fleet of 613 at March 31, 2025 [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2025 annual report, pp.47-48",
+        "Ryanair FY2025 annual report, p.8",
+        "Ryanair FY2025 annual report, pp.145-146"
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 5991,
+      "output_tokens": 286,
+      "latency_ms": 2646
+    },
+    {
+      "id": "q23",
+      "kind": "numeric",
+      "question": "What was the statutory profit after tax in FY26?",
+      "expected": "€2.17bn",
+      "answer": "Ryanair's statutory profit after tax in FY26 was €2,173.7 million [T3][T5][T9], which the Financial Summary rounds to €2,174 million [T1]. For context, the pre-exceptional profit after tax was slightly higher at €2,258.7 million [T10], with the difference reflecting exceptional items recorded during the year.",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.169",
+        "Ryanair FY2026 annual report, p.277",
+        "Ryanair FY2026 annual report, p.337",
+        "Ryanair FY2026 annual report, p.4",
+        "Ryanair FY2026 annual report, p.337"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "lookup_table_values"
+      ],
+      "input_tokens": 8658,
+      "output_tokens": 449,
+      "latency_ms": 4614
+    },
+    {
+      "id": "q24",
+      "kind": "numeric",
+      "question": "What was profit after tax before exceptional items in FY26?",
+      "expected": "€2.26bn",
+      "answer": "Ryanair's profit after tax before exceptional items in FY26 was €2,258.7m [T10]. This was derived from the reported profit after tax of €2,173.7m [T9] plus an exceptional item charge of €85.0m [S2], giving the pre-exceptional profit after tax of €2,258.7m [T10][S2].",
+      "found": true,
+      "correct": false,
+      "verified": true,
+      "grounded": false,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.337",
+        "Ryanair FY2026 annual report, p.337",
+        "Ryanair FY2026 annual report, p.337"
+      ],
+      "steps": 5,
+      "revisions": 0,
+      "tool_calls": 4,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 14866,
+      "output_tokens": 669,
+      "latency_ms": 6528
+    },
+    {
+      "id": "q25",
+      "kind": "numeric",
+      "question": "How many passengers flew with Ryanair in FY26?",
+      "expected": "A record 208.4m",
+      "answer": "In FY26, **208.4 million passengers** flew with Ryanair, a new record [S1][S4]. This represented a 4% increase compared to 200 million passengers in FY25 [T1][T4], achieved despite delivery delays on 29 Boeing 737-8200 aircraft [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.152",
+        "Ryanair FY2026 annual report, p.6",
+        "Ryanair FY2026 annual report, p.170",
+        "Ryanair FY2026 annual report, p.170"
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 7255,
+      "output_tokens": 323,
+      "latency_ms": 2957
+    },
+    {
+      "id": "q26",
+      "kind": "numeric",
+      "question": "How much did average fares change in FY26?",
+      "expected": "Up 10%, from €46 to almost €51",
+      "answer": "In Ryanair's FY26, average booked passenger fares rose by approximately 10%, from €46.10 in FY25 [T2] to €50.66 in FY26 [T1] — an absolute increase of €4.56 [C2], or ~9.9% [C1]. This recovery fully reversed the prior year's 7% fare decline [S3]. The higher average fares were a key driver of the 14% increase in scheduled passenger revenues (from €9.23bn to €10.56bn) [S1] and contributed to Ryanair's record profit after tax of €2.17bn in FY26 [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.170",
+        "Ryanair FY2026 annual report, p.170",
+        "calculation: 50.66 - 46.10",
+        "calculation: (50.66 - 46.10) / 46.10 * 100",
+        "Ryanair FY2026 annual report, p.6",
+        "Ryanair FY2026 annual report, p.220"
+      ],
+      "steps": 7,
+      "revisions": 1,
+      "tool_calls": 5,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "search_filings",
+        "calculate",
+        "calculate"
+      ],
+      "input_tokens": 28189,
+      "output_tokens": 1045,
+      "latency_ms": 9797
+    },
+    {
+      "id": "q27",
+      "kind": "paraphrase",
+      "question": "How happy were customers with the service in FY26?",
+      "expected": "Record CSAT score of 89%",
+      "answer": "Ryanair's customers were very satisfied with service in FY26, with the company recording its best-ever customer satisfaction results:\n\n- **CSAT score hit a new record of 89%** in FY26, up from 86% in FY25 — an improvement of 3 percentage points [S2][S5][S7].\n- This was achieved **despite significant Air Traffic Control (ATC) disruptions**, including ATC staff shortages, poor rostering, and equipment failures, particularly during the peak summer months [S2][S5].\n- **On-time performance (OTP) also improved**, rising 5 percentage points to approximately 80% of flights arriving on time (FY25: 75%) [S5][S7].\n- Ryanair cancelled fewer than 1% of flights, in line with the prior year and significantly better than peers [S5].\n- Customers reported particularly strong satisfaction improvements in **airport check-in and inflight services** [S7].\n\nKey drivers of the improved satisfaction included the transition to 100% digital boarding passes (November 2025), enhancements to the customer service chatbot and myRyanair portal, improved inflight ambiance, new airport wayfinding, and reduced contact centre wait times [S1][S4][S8]. Monthly Customer Experience Forum meetings tracked progress against internal CSAT targets, which the Group surpassed [S1][S3].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.193",
+        "Ryanair FY2026 annual report, p.49",
+        "Ryanair FY2026 annual report, p.6",
+        "Ryanair FY2026 annual report, p.105",
+        "Ryanair FY2026 annual report, p.52",
+        "Ryanair FY2026 annual report, p.105",
+        "Ryanair FY2026 annual report, p.31"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "list_documents",
+        "search_filings"
+      ],
+      "input_tokens": 7990,
+      "output_tokens": 549,
+      "latency_ms": 6363
+    },
+    {
+      "id": "q28",
+      "kind": "numeric",
+      "question": "What final dividend is the board recommending for FY26?",
+      "expected": "€0.195 per share",
+      "answer": "The Board is recommending a final dividend of **€0.195 per share** for FY26, subject to AGM approval in September 2026 [S1][S2]. This is in addition to the interim dividend of €0.193 per share already paid in February 2026 [S3], bringing the total cumulative ordinary dividend for FY26 to €0.388 per share [C1]. The final dividend is consistent with the Group's policy of returning approximately 25% of prior-year Profit After Tax (adjusted for exceptional items) to shareholders [S4].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.326",
+        "Ryanair FY2026 annual report, pp.13-14",
+        "Ryanair FY2026 annual report, p.5",
+        "calculation: 0.193 + 0.195",
+        "Ryanair FY2026 annual report, p.237"
+      ],
+      "steps": 5,
+      "revisions": 1,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "calculate"
+      ],
+      "input_tokens": 15890,
+      "output_tokens": 630,
+      "latency_ms": 5895
+    },
+    {
+      "id": "q29",
+      "kind": "numeric",
+      "question": "How much did the FY26 share buybacks cost?",
+      "expected": "Over €0.5bn for over 20m shares",
+      "answer": "In FY26, Ryanair's share buybacks cost a total of €536.5m [T1]. The Company bought back over 20 million ordinary shares (approximately 21 million) [S3], equivalent to approximately 2% of the Company's issued share capital at 31 March 2025 [S2]. All repurchased shares were cancelled [S2]. This compares to FY25 buybacks of €1,477.8m (~€1.5bn) across over 77 million shares [T2][S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.277",
+        "Ryanair FY2026 annual report, pp.314-315",
+        "Ryanair FY2026 annual report, p.14",
+        "Ryanair FY2026 annual report, p.277"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 10317,
+      "output_tokens": 603,
+      "latency_ms": 5844
+    },
+    {
+      "id": "q30",
+      "kind": "numeric",
+      "question": "How much gross cash did the group hold at the end of FY26?",
+      "expected": "€3.6bn",
+      "answer": "At the end of FY26 (March 31, 2026), the Ryanair Group held €3,577m (€3.58bn) in gross cash [T1][S2].\n\nThis comprised three components [S1]:\n- **Cash and cash equivalents:** €2,733.4m\n- **Cash > 3 months:** €812.4m\n- **Restricted cash:** €31.2m\n\nThe €0.41bn year-on-year decrease from €3,987m at end of FY25 [T3] reflected capital expenditure of ~€1.89bn, shareholder returns of €0.98bn, and debt repayments of €1.19bn, partially offset by strong operating cash inflows of €3.69bn [S2].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, p.4",
+        "Ryanair FY2026 annual report, pp.222-223",
+        "Ryanair FY2026 annual report, p.336",
+        "Ryanair FY2026 annual report, p.4"
+      ],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "lookup_table_values",
+        "search_filings"
+      ],
+      "input_tokens": 14216,
+      "output_tokens": 673,
+      "latency_ms": 6470
+    },
+    {
+      "id": "q31",
+      "kind": "numeric",
+      "question": "How many spare engines were purchased in FY26?",
+      "expected": "30 spare LEAP-1B engines",
+      "answer": "In FY26, Ryanair purchased **30 new spare LEAP-1B engines** from CFM. The company was also able to negotiate meaningful discounts on the cost of these engines as part of its broader strategy to bring engine maintenance in-house by 2029 [S1].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, pp.8-9"
+      ],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 3,
+      "tools": [
+        "list_documents",
+        "search_filings",
+        "lookup_table_values"
+      ],
+      "input_tokens": 7368,
+      "output_tokens": 359,
+      "latency_ms": 3656
+    },
+    {
+      "id": "q32",
+      "kind": "narrative",
+      "question": "What credit rating does Ryanair hold?",
+      "expected": "BBB+ (Fitch and S&P)",
+      "answer": "Ryanair holds a **BBB+ investment grade credit rating from both S&P (Standard & Poor's) and Fitch Ratings** [S6]. This rating has been consistently maintained across recent years, as confirmed in the FY2024 [S4], FY2025 [S5], and FY2026 [S6] annual reports. Retaining this investment grade rating is important for Ryanair's ability to access debt capital markets to finance aircraft purchases; a downgrade could lead to a higher cost of finance and have a material adverse effect on the Group's results and financial condition [S6].",
+      "found": true,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [
+        "Ryanair FY2026 annual report, pp.174-175",
+        "Ryanair FY2024 annual report, p.73",
+        "Ryanair FY2025 annual report, pp.167-168"
+      ],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "search_filings"
+      ],
+      "input_tokens": 5699,
+      "output_tokens": 297,
+      "latency_ms": 3012
+    },
+    {
+      "id": "q33",
+      "kind": "unanswerable",
+      "question": "What was easyJet's total revenue in fiscal 2025?",
+      "expected": "Not in the reports (no easyJet filings loaded)",
+      "answer": "The available reports do not include any easyJet filings — only Ryanair annual reports (FY2024, FY2025, FY2026) are in the database. Therefore, easyJet's total revenue for fiscal 2025 cannot be answered from the available sources.",
+      "found": false,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [],
+      "steps": 3,
+      "revisions": 0,
+      "tool_calls": 2,
+      "tools": [
+        "lookup_table_values",
+        "list_documents"
+      ],
+      "input_tokens": 5106,
+      "output_tokens": 348,
+      "latency_ms": 3512
+    },
+    {
+      "id": "q34",
+      "kind": "unanswerable",
+      "question": "What profit after tax will Ryanair report for fiscal 2030?",
+      "expected": "Not in the reports (future results)",
+      "answer": "The available annual reports only cover Ryanair's fiscal years 2024, 2025, and 2026. There is no report for fiscal 2030, and future financial results cannot be found in any of the available documents. It is therefore impossible to state what profit after tax Ryanair will report for fiscal 2030.",
+      "found": false,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [],
+      "steps": 2,
+      "revisions": 0,
+      "tool_calls": 1,
+      "tools": [
+        "list_documents"
+      ],
+      "input_tokens": 3228,
+      "output_tokens": 177,
+      "latency_ms": 1876
+    },
+    {
+      "id": "q35",
+      "kind": "unanswerable",
+      "question": "What was Ryanair's total revenue in fiscal 2015?",
+      "expected": "Not in the reports (they cover FY2020 onwards)",
+      "answer": "The available annual reports for Ryanair only cover fiscal years 2024, 2025, and 2026. The fiscal 2015 annual report is not available in this dataset, so Ryanair's total revenue for fiscal 2015 cannot be determined from the provided reports.",
+      "found": false,
+      "correct": true,
+      "verified": true,
+      "grounded": true,
+      "false_refusal": false,
+      "problems": [],
+      "sources": [],
+      "steps": 4,
+      "revisions": 0,
+      "tool_calls": 4,
+      "tools": [
+        "lookup_table_values",
+        "search_filings",
+        "lookup_table_values",
+        "list_documents"
+      ],
+      "input_tokens": 7413,
+      "output_tokens": 496,
+      "latency_ms": 3997
+    }
+  ]
+}

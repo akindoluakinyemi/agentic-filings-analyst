@@ -96,13 +96,18 @@ def test_relevance_requires_right_report_and_all_evidence():
 
 
 def test_golden_set_is_well_formed():
-    qs = load_golden()
+    qs = load_golden(include_unanswerable=True)
     assert len(qs) >= 30
     assert len({q.id for q in qs}) == len(qs)
     for q in qs:
         assert q.question.endswith("?")
-        assert q.evidence and all(re.compile(p) for p in q.evidence)
-        assert q.kind in {"numeric", "narrative", "paraphrase"}
+        assert q.kind in {"numeric", "narrative", "paraphrase", "unanswerable"}
+        if q.kind == "unanswerable":
+            assert not q.evidence and not q.answer_patterns
+        else:
+            assert q.evidence and all(re.compile(p) for p in q.evidence)
+            assert q.answer_patterns and all(re.compile(p) for p in q.answer_patterns)
+    assert all(q.kind != "unanswerable" for q in load_golden())
 
 
 # --- end to end (needs pgvector) ---------------------------------------------

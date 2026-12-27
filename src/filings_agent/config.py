@@ -19,6 +19,10 @@ class Settings:
     embed_provider: str = os.getenv("EMBED_PROVIDER", "bedrock")
     embed_dim: int = int(os.getenv("EMBED_DIM", "1024"))  # must match chunks.embedding
     aws_region: str = os.getenv("AWS_REGION", "eu-west-1")
+    # Agent model: a Bedrock inference profile id (`aws bedrock list-inference-profiles`).
+    # The eu.* profiles keep requests inside EU regions.
+    llm_model: str = os.getenv("LLM_MODEL", "eu.anthropic.claude-sonnet-5-5")
+    agent_max_steps: int = int(os.getenv("AGENT_MAX_STEPS", "8"))
 
 
 settings = Settings()

@@ -1,4 +1,4 @@
-.PHONY: setup db reset-db migrate test sample ingest embed eval psql down
+.PHONY: setup db reset-db migrate test sample ingest embed eval ask eval-agent psql down
 
 setup:            ## create venv and install
 	python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
@@ -26,6 +26,14 @@ embed:            ## embed new/changed chunks (EMBED_PROVIDER=bedrock by default
 
 eval:             ## retrieval metrics on eval/golden.jsonl
 	.venv/bin/python -m filings_agent.evaluate --show-misses
+
+ask:              ## ask the agent: make ask Q="How did Ryanair's profit change from FY24 to FY26?"
+	.venv/bin/python -m filings_agent.agent "$(Q)" --trace
+
+# Prices: Claude Sonnet 5.5 via an eu.* (in-region) profile, USD per 1M tokens. Check the
+# Bedrock pricing page and adjust if they change or you switch LLM_MODEL.
+eval-agent:       ## answer accuracy on all golden questions (~35 agent runs, roughly $1)
+	.venv/bin/python -m filings_agent.evaluate_agent --price-in 2.20 --price-out 11.00
 
 psql:
 	docker exec -it filings-db psql -U filings -d filings

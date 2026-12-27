@@ -136,3 +136,13 @@ def test_fused_fy_columns_are_split():
     t = normalise([["", "FY25 FY26"], ["Load factor", "93% 94%"]])
     assert t.periods == [None, 2025, 2026]
     assert t.rows[0] == ["Load factor", "93%", "94%"]
+
+
+def test_percentage_of_revenue_table_gets_percent_unit():
+    t = normalise(COST_MIX)
+    assert t.units == [None, "%", "%", "%"]  # "Operating profit/(loss) | 15" is 15%, not €15
+
+
+def test_kpi_table_with_some_percent_rows_is_not_all_percent():
+    t = normalise(OPERATING_DATA + [["Average fare (€)", "49.78", "41.12", "27.33 37.65", "37.46"]])
+    assert t.units == [None, None, None, None, None, None]
