@@ -5,6 +5,8 @@ An agentic RAG analyst for company annual reports. Ask questions like
 answer with page-level citations, where every number comes from the filing
 itself, not from the model's memory.
 
+**Live demo:** https://agentic-filings-analyst.streamlit.app/
+
 **Status:** Complete. Ingestion, hybrid retrieval, a verified tool-using agent (LangGraph + Claude on Amazon Bedrock) and a serverless AWS deployment (Terraform), evaluated on a golden set over Ryanair's FY2024–FY2026 annual reports (900+ pages).
 
 | Answer accuracy | Figures verified against sources | Out-of-scope questions refused | Cost / latency per question |
