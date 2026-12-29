@@ -5,7 +5,11 @@ An agentic RAG analyst for company annual reports. Ask questions like
 answer with page-level citations, where every number comes from the filing
 itself, not from the model's memory.
 
-**Status:** Week 3 of 4. Ingestion, hybrid retrieval and a verified tool-using agent (LangGraph + Claude on Bedrock), evaluated on a golden set over Ryanair's FY2024–FY2026 annual reports (900+ pages).
+**Status:** Complete. Ingestion, hybrid retrieval, a verified tool-using agent (LangGraph + Claude on Amazon Bedrock) and a serverless AWS deployment (Terraform), evaluated on a golden set over Ryanair's FY2024–FY2026 annual reports (900+ pages).
+
+| Answer accuracy | Figures verified against sources | Out-of-scope questions refused | Cost / latency per question |
+|---|---|---|---|
+| **94%** (33/35) | **100%** | **3/3** | **$0.05 · 6 s** (p50) |
 
 ## Architecture
 
@@ -44,7 +48,7 @@ Requires Python 3.11+ and Docker.
 ```bash
 make setup     # venv + install
 make db        # Postgres 16 + pgvector on localhost:5432
-make test      # 81 tests; set TEST_DATABASE_URL to also run the database tests
+make test      # 93 tests; set TEST_DATABASE_URL to also run the database tests
 ```
 
 Add annual reports to `data/raw/`, named `<company>_<fiscal_year>.pdf`:
@@ -189,7 +193,70 @@ Patterns accept the reported value at any precision: FY24 ancillary growth passe
 full run scored four exact, correct answers as wrong because the patterns only accepted
 the rounded form; the rule was then applied to every numeric question, not just those four.
 
-Results: _run `make eval-agent` and add them here._
+### Results
+
+Claude Sonnet 4.6 (`eu.anthropic.claude-sonnet-4-6`), 35 questions, one run on the final code:
+
+| Metric | Result |
+|---|---|
+| Accuracy | **94%** (33/35): narrative 5/5, paraphrase 4/4, numeric 21/23, unanswerable 3/3 |
+| Grounded (correct and every figure traced to a source) | 94% |
+| Answers passing verification | 100% (5 revisions triggered along the way) |
+| False refusals | 0 |
+| Steps / tool calls per question | 3.8 / 2.8 |
+| Latency | p50 5.9 s, p95 14.1 s |
+| Tokens / cost per question | 12.1k in, 0.6k out, **$0.049** |
+
+The two misses aren't invented numbers (both passed verification): FY26 passengers was
+answered as "208 million" from a table rounded to millions where the text says 208.4m, and
+the FY26 fare change was computed as 9.9% from the booked-passenger fare where the report's
+headline says 10%. The patterns were deliberately not widened again to absorb them.
+
+Model note: new AWS accounts can't call the newest Claude models until they build usage
+history, so the agent runs on Sonnet 4.6; `LLM_MODEL` switches it.
+
+## Deployment (week 4)
+
+```
+Browser ─► Streamlit Community Cloud (UI, holds the API key server-side)
+              │ HTTPS + X-API-Key
+              ▼
+        Lambda function URL ─► Lambda (FastAPI + agent, container image from ECR)
+                                 │  inside a VPC, no internet access
+                                 ├─► RDS PostgreSQL 16 + pgvector (private to Lambda + your IP)
+                                 └─► Bedrock via VPC endpoint (Claude, Titan embeddings)
+        S3: the PDFs, linked from citations with presigned URLs that open the cited page
+        CloudWatch: one JSON log line per question · query_log table · /stats endpoint
+```
+
+| Decision | Why |
+|---|---|
+| Lambda + function URL | Pay per request, nothing when idle; no servers to patch |
+| VPC endpoint instead of a NAT gateway | Lambda only needs Bedrock and Postgres; an endpoint is ~4× cheaper and keeps traffic on AWS's network |
+| Database reachable only from Lambda and one IP | Data loads from your laptop; nothing else can connect |
+| API key + daily query cap (counted in Postgres) | A leaked key can't run up a bill |
+| Budget alert on spend *before* credits | Warns while credits are being used, not after they're gone |
+| `db-push` copies the local database | Moves chunks, embeddings and tables to RDS without re-embedding |
+| Least-privilege IAM | Lambda can call two models and read one bucket prefix, nothing else |
+| Everything in Terraform | One command up, one command down |
+
+Approximate monthly cost while deployed (eu-west-1): RDS db.t4g.micro + 20 GB ≈ $15,
+VPC endpoint ≈ $8, RDS public IPv4 ≈ $4, Lambda/S3/ECR/logs < $1: **≈ $27/month**, plus
+about $0.05 per question. `make infra-down` removes everything; `make deploy` brings it
+back in about 15 minutes with the same data.
+
+### Deploying
+
+Needs Terraform, Docker and an AWS CLI profile (`aws configure`).
+
+```bash
+make my-ip                                   # -> put it in infra/terraform.tfvars
+cp infra/terraform.tfvars.example infra/terraform.tfvars
+make deploy                                  # Terraform, image, PDFs, database, smoke test
+make ui-secrets                              # paste into Streamlit Cloud -> Secrets
+```
+
+Code change: `make redeploy`. Your IP changed: update `my_ip_cidr`, `make infra-up`.
 
 ## Project layout
 
@@ -214,6 +281,10 @@ src/filings_agent/
     llm.py                       Bedrock Converse client; scripted model for tests
     __main__.py                  `python -m filings_agent.agent "question"`
   evaluate_agent.py              answer accuracy, grounding, refusals, tokens, cost
+  api.py                         FastAPI app + Lambda handler: /ask /documents /stats /health
+infra/                           Terraform: VPC, RDS, S3, ECR, Lambda, IAM, endpoint, alerts
+ui/app.py                        Streamlit UI
+Dockerfile                       Lambda image (runtime deps only, no PDF parser)
 eval/golden.jsonl                35 questions: evidence + answer patterns, 3 unanswerable
 .github/workflows/ci.yml         lint + tests, including end-to-end search on pgvector
 tests/                           synthetic report fixture, real-table regressions, retrieval tests
@@ -237,4 +308,4 @@ The remaining year-less numbers are mostly tables where no year applies
 - [x] **Week 1:** ingestion (parse, chunk, tables to SQL, Postgres)
 - [x] **Week 2:** embeddings (Bedrock Titan V2), hybrid retrieval, golden question set, baseline metrics
 - [x] **Week 3:** LangGraph agent, tools (search, table lookup, calculator), verifier, answer eval
-- [ ] **Week 4:** AWS via Terraform (S3, SQS, Lambda, RDS, Bedrock), Streamlit UI, CI evals
+- [x] **Week 4:** AWS via Terraform (VPC, RDS + pgvector, S3, ECR, Lambda, Bedrock endpoint), Streamlit UI, monitoring

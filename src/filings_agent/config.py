@@ -21,8 +21,14 @@ class Settings:
     aws_region: str = os.getenv("AWS_REGION", "eu-west-1")
     # Agent model: a Bedrock inference profile id (`aws bedrock list-inference-profiles`).
     # The eu.* profiles keep requests inside EU regions.
-    llm_model: str = os.getenv("LLM_MODEL", "eu.anthropic.claude-sonnet-5-5")
+    llm_model: str = os.getenv("LLM_MODEL", "eu.anthropic.claude-sonnet-4-6")
     agent_max_steps: int = int(os.getenv("AGENT_MAX_STEPS", "8"))
+    # API (week 4)
+    api_key: str = os.getenv("API_KEY", "")                 # empty = no auth (local dev only)
+    max_queries_per_day: int = int(os.getenv("MAX_QUERIES_PER_DAY", "100"))
+    price_in_per_m: float = float(os.getenv("PRICE_IN_PER_M", "3.30"))    # USD, Sonnet 4.6 eu.*
+    price_out_per_m: float = float(os.getenv("PRICE_OUT_PER_M", "16.50"))
+    pdf_bucket: str = os.getenv("PDF_BUCKET", "")           # S3 bucket with raw/<doc_id>.pdf
 
 
 settings = Settings()

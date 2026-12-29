@@ -6,3 +6,11 @@ data/raw/*.pdf
 data/processed/*
 !data/processed/.gitkeep
 .pytest_cache/
+
+# Terraform: state holds secrets (DB password, API key); keep it off GitHub
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/terraform.tfvars
+# Streamlit secrets
+ui/.streamlit/secrets.toml

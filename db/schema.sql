@@ -42,11 +42,14 @@ CREATE INDEX IF NOT EXISTS chunks_embedding_idx ON chunks USING hnsw (embedding 
 -- Inverse document frequency per word, for keyword ranking. Postgres ranking
 -- (ts_rank) ignores how rare a word is, so "year" counted as much as "EBITDA".
 -- BM25-style IDF fixes that. Refreshed at the end of every ingest run.
-CREATE MATERIALIZED VIEW IF NOT EXISTS lexeme_idf AS
+-- Derived data, so it's rebuilt on every migration. The table inside ts_stat is
+-- schema-qualified because pg_restore runs with an empty search_path.
+DROP MATERIALIZED VIEW IF EXISTS lexeme_idf;
+CREATE MATERIALIZED VIEW lexeme_idf AS
 SELECT word,
-       ln(1 + ((SELECT count(*) FROM chunks) - ndoc + 0.5) / (ndoc + 0.5)) AS idf
-FROM ts_stat('SELECT tsv FROM chunks');
-CREATE UNIQUE INDEX IF NOT EXISTS lexeme_idf_word ON lexeme_idf (word);
+       ln(1 + ((SELECT count(*) FROM public.chunks) - ndoc + 0.5) / (ndoc + 0.5)) AS idf
+FROM ts_stat('SELECT tsv FROM public.chunks');
+CREATE UNIQUE INDEX lexeme_idf_word ON lexeme_idf (word);
 
 CREATE TABLE IF NOT EXISTS doc_tables (
     table_id      TEXT PRIMARY KEY,          -- {doc_id}_p{page}_t{n}
@@ -76,3 +79,22 @@ CREATE TABLE IF NOT EXISTS table_cells (
 -- `fiscal_year` is the report a number came from; `period` is the year it describes.
 -- A 2024 report also restates 2023 and 2022, which lets the agent cross-check years.
 CREATE INDEX IF NOT EXISTS cells_lookup_idx ON table_cells (company, period, row_label);
+
+-- One row per API request: the observability record (latency, tokens, cost, outcome)
+-- and the source for the daily query cap.
+CREATE TABLE IF NOT EXISTS query_log (
+    id            BIGSERIAL PRIMARY KEY,
+    ts            TIMESTAMPTZ NOT NULL DEFAULT now(),
+    question      TEXT NOT NULL,
+    model         TEXT,
+    found         BOOLEAN,
+    verified      BOOLEAN,
+    steps         INT,
+    revisions     INT,
+    input_tokens  INT,
+    output_tokens INT,
+    latency_ms    INT,
+    cost_usd      NUMERIC(10, 6),
+    error         TEXT
+);
+CREATE INDEX IF NOT EXISTS query_log_ts_idx ON query_log (ts);
